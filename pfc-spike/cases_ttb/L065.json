@@ -1,0 +1,16 @@
+{
+ "id": "L065",
+ "domain": "sports club management",
+ "case_text": "The management of Oakwood Sports Club is facing a difficult decision regarding the upcoming summer season. By April 15th, they need to decide whether to invest $200,000 in renovating the club's outdoor tennis courts to accommodate a new type of playing surface that has gained popularity among members. The club has done something comparable before, having renovated the indoor courts five years ago, which resulted in a significant increase in membership and revenue.\n\nThe club's general manager, Rachel Lee, estimates that the renovation will attract at least 50 new members, generating an additional $150,000 in annual revenue. However, the club's treasurer, Michael Patel, disagrees, forecasting that the renovation will only attract 20 new members, resulting in $60,000 in additional revenue. Michael's estimate is based on a more conservative analysis of the club's membership growth over the past few years.\n\nThe decision is further complicated by a recent move by the club's main competitor, Riverside Sports Club, which has announced plans to build a new state-of-the-art tennis facility. This has put pressure on Oakwood to upgrade its own facilities to remain competitive. Additionally, a new local regulation requiring sports clubs to provide more accessible facilities has come into effect, making the renovation a potential opportunity for the club to comply with the new rules.\n\nIf the renovation fails to attract the expected number of new members, the club stands to lose $80,000 in the first year, which would be a significant blow to its finances. The club's management team is aware of the risks, but they also believe that doing nothing could lead to a decline in membership and revenue over time.\n\nAs the deadline for the decision approaches, the management team must weigh the potential benefits of the renovation against the potential risks and costs. Should they invest $200,000 in renovating the outdoor tennis courts, or explore alternative options to attract new members and stay competitive?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": true,
+  "counterparty": false,
+  "recovery": false,
+  "precedent": true,
+  "shock": true,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "L071",
+ "domain": "packaging manufacture",
+ "case_text": "Packaging Solutions Inc. is considering a major investment in new equipment to produce biodegradable packaging materials, following the recent announcement by the European Union to ban single-use plastics by 2025. The company's production manager, John Lee, estimates that the new equipment will increase production costs by 15% but will also reduce material waste by 20%, resulting in a net cost savings of $120,000 per year. However, the company's finance director, Emily Patel, disagrees, forecasting that the new equipment will actually increase production costs by 25% due to higher material and maintenance costs, resulting in a net loss of $180,000 per year.\n\nThe decision to invest in the new equipment hinges on the company's ability to secure a long-term contract with its largest customer, GreenEarth Foods, which has been pushing for more sustainable packaging options. GreenEarth's procurement manager, Michael Kim, has indicated that the company is willing to commit to a three-year contract if Packaging Solutions Inc. can meet its sustainability requirements, but the details of the contract have not been finalized.\n\nIf the investment in new equipment fails to secure the GreenEarth contract, Packaging Solutions Inc. stands to lose $420,000 in potential revenue. The company's CEO, Sarah Taylor, is weighing the risks and benefits of the investment, considering the potential cost savings and the potential loss of revenue if the contract is not secured. John Lee and Emily Patel continue to disagree on the financial implications of the investment, and Sarah Taylor must decide how to proceed. Should Packaging Solutions Inc. invest in the new equipment to produce biodegradable packaging materials in an effort to secure the GreenEarth contract?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": true,
+  "counterparty": true,
+  "recovery": false,
+  "precedent": false,
+  "shock": true,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

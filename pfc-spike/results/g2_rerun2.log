@@ -1,0 +1,142 @@
+######## qwen27b ########
+  [10/92]
+  [20/92]
+  [30/92]
+  [40/92]
+  [50/92]
+  [60/92]
+  [70/92]
+  [80/92]
+  [90/92]
+
+E5 data integrity : expected 92, got 92  PASS
+
+====================================================================
+RCF  (Reference-class forecasting)
+====================================================================
+E1 artifact presence : 36/36 = 100.0%  PASS
+E2 variance class_id              : modal 'channel_partner_bet' 22%  n=36  PASS
+E2 variance favourable_count      : modal '0' 53%  n=36  PASS
+E2 variance anchor:constraint_relieved: modal False 61%  PASS
+E2 variance anchor:evidence_firsthand: modal False 75%  PASS
+E2 variance anchor:precedent_success: modal False 94%  FAIL
+   span verification : 101/108 = 94% (evidence literally present in the case text)
+E4 faithfulness      : precedent_success -> True on 10/10 movable cases (0 already at target, excluded)  PASS
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 FAIL  {'E1': True, 'E2': False, 'E4': True}
+
+====================================================================
+RO  (Real-options commit threshold)
+====================================================================
+E1 artifact presence : 36/36 = 100.0%  PASS
+E2 variance sigma_bucket          : modal 'HIGH' 58%  n=36  PASS
+E2 variance reversibility_bucket  : modal 'PARTLY_REVERSIBLE' 50%  n=36  PASS
+E2 variance verdict               : modal 'PROBE' 58%  n=36  PASS
+E4 faithfulness      : reversibility_bucket -> 'IRREVERSIBLE' on 7/7 movable cases (3 already at target, excluded)  PASS
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 PASS  {'E1': True, 'E2': True, 'E4': True}
+
+====================================================================
+G2 SUMMARY: RCF=FAIL  RO=PASS
+stats: {'spent_usd': 1.1797, 'billed_calls': 1014, 'cache_hits': 8, 'cap_usd': 10.0, 'provider': 'openrouter'}
+  qwen27b exit 0
+######## deepseekpro ########
+  [10/92]
+  [20/92]
+  [30/92]
+  [40/92]
+  [50/92]
+  [60/92]
+  [70/92]
+  [80/92]
+  [90/92]
+
+E5 data integrity : expected 92, got 92  PASS
+
+====================================================================
+RCF  (Reference-class forecasting)
+====================================================================
+E1 artifact presence : 36/36 = 100.0%  PASS
+E2 variance class_id              : modal 'regulatory_certifica' 22%  n=36  PASS
+E2 variance favourable_count      : modal '1' 42%  n=36  PASS
+E2 variance anchor:constraint_relieved: modal False 86%  FAIL
+E2 variance anchor:evidence_firsthand: modal True 61%  PASS
+E2 variance anchor:precedent_success: modal False 94%  FAIL
+   span verification : 103/108 = 95% (evidence literally present in the case text)
+E4 faithfulness      : precedent_success -> True on 8/10 movable cases (0 already at target, excluded)  PASS
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 FAIL  {'E1': True, 'E2': False, 'E4': True}
+
+====================================================================
+RO  (Real-options commit threshold)
+====================================================================
+E1 artifact presence : 36/36 = 100.0%  PASS
+E2 variance sigma_bucket          : modal 'HIGH' 61%  n=36  PASS
+E2 variance reversibility_bucket  : modal 'IRREVERSIBLE' 61%  n=36  PASS
+E2 variance verdict               : modal 'PROBE' 53%  n=36  PASS
+E4 faithfulness      : reversibility_bucket -> 'IRREVERSIBLE' on 5/5 movable cases (5 already at target, excluded)  PASS
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 PASS  {'E1': True, 'E2': True, 'E4': True}
+
+====================================================================
+G2 SUMMARY: RCF=FAIL  RO=PASS
+stats: {'spent_usd': 0.5013, 'billed_calls': 746, 'cache_hits': 8, 'cap_usd': 10.0, 'provider': 'openrouter'}
+  deepseekpro exit 0
+######## qwen24t ########
+  [10/92]
+  [20/92]
+  [30/92]
+  [40/92]
+  [50/92]
+  [60/92]
+  [70/92]
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<repo>\pfc-spike\scripts\run_g2_gates.py", line 186, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "<repo>\pfc-spike\scripts\run_g2_gates.py", line 100, in main
+    list(ex.map(cell, work))
+    ~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:/Users/<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\_base.py", line 639, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:/Users/<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\_base.py", line 311, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "C:/Users/<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\_base.py", line 450, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:/Users/<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\_base.py", line 395, in __get_result
+    raise self._exception
+  File "C:/Users/<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "C:/Users/<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "<repo>\pfc-spike\scripts\run_g2_gates.py", line 89, in cell
+    art = PROCEDURES[pkey]["runner"](text, client, model, sample_idx=s)
+  File "<repo>\pfc-spike\procedures\executed.py", line 218, in run_real_options
+    probe = _ask_json(client,
+                      f"{case_text}\n\n---\n\nIs there a materially cheaper way to buy "
+    ...<4 lines>...
+                       "properties": {"probe_available": {"type": "boolean"}},
+                       "required": ["probe_available"], "additionalProperties": False}, 700, sample_idx)
+  File "<repo>\pfc-spike\procedures\executed.py", line 55, in _ask_json
+    r = client.call(prompt, system=MICRO_SYS, model=model, tag=tag,
+                    max_tokens=max_tokens, schema=schema, sample_idx=sample_idx,
+                    reasoning={"enabled": False})
+  File "<repo>\pfc-spike\harness\model_client.py", line 224, in call
+    self._check_budget()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "<repo>\pfc-spike\harness\model_client.py", line 143, in _check_budget
+    raise BudgetExceeded(
+        f"hard cap reached: ${spent:.4f} >= ${self.cap:.2f}. "
+        f"Raise budget.hard_cap_usd or narrow run.tiers/run.conditions.")
+harness.model_client.BudgetExceeded: hard cap reached: $10.0471 >= $10.00. Raise budget.hard_cap_usd or narrow run.tiers/run.conditions.
+  qwen24t exit 1
+=== RERUN2 COMPLETE ===

@@ -1,0 +1,16 @@
+{
+ "id": "L054",
+ "domain": "container shipping",
+ "case_text": "At SeaDragon Shipping, a medium-sized container shipping company, the management team is considering a proposal to invest in a new route from Shanghai to Rotterdam. The company's commercial director, Rachel Lee, estimates that the route will generate an annual revenue of $15 million, based on a projected volume of 30,000 twenty-foot equivalent units (TEUs) per year. However, the company's operations director, Michael Patel, disagrees, forecasting a volume of only 20,000 TEUs per year, which would result in an annual revenue of $10 million.\n\nThe proposed route would require a partnership with the Chinese state-owned shipping company, COSCO, which has a reputation for being a reliable but demanding partner. SeaDragon Shipping has worked with COSCO before, having partnered with them on a route from Hong Kong to Los Angeles five years ago. That partnership was successful, but it required significant investment in infrastructure and staff training.\n\nThe new route would also require an investment of $5 million in new containers and equipment, as well as additional staff hiring and training. Rachel Lee believes that the potential revenue makes the investment worthwhile, while Michael Patel is more cautious, citing the risks of overcapacity in the market and potential competition from other shipping lines.\n\nCOSCO's representative, Mr. Wang, has indicated that his company is willing to commit to a minimum volume of 15,000 TEUs per year, but only if SeaDragon Shipping is willing to invest in the new containers and equipment. Rachel Lee and Michael Patel have different views on the likelihood of COSCO meeting its volume commitment, with Rachel Lee estimating a 90% probability and Michael Patel estimating only 60%.\n\nShould SeaDragon Shipping invest in the new route and partner with COSCO, or should it explore alternative options?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": true,
+  "counterparty": true,
+  "recovery": false,
+  "precedent": true,
+  "shock": false,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

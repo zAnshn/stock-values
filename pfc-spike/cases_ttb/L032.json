@@ -1,0 +1,16 @@
+{
+ "id": "L032",
+ "domain": "car dealership group",
+ "case_text": "The Silverton Car Dealership Group is considering whether to invest $1.2 million in renovating its downtown showroom to showcase electric vehicles. The group's management team is divided on the issue, with Sales Director, Emily Chen, forecasting a 15% increase in sales if the renovation goes ahead, while Financial Director, David Lee, estimates that the increase will be only 5%. Both agree that the investment could be recovered if the plan fails, as the renovated space could be resold or redeployed for other uses. The group has successfully renovated one of its other showrooms in the past, resulting in a 10% increase in sales.\n\nThe renovation would require the downtown showroom to be closed for six weeks, resulting in an estimated loss of $200,000 in sales. If the renovation is successful, the group expects to break even within two years. However, if the forecasted increase in sales does not materialize, the group stands to lose $500,000. The decision must be made by the end of the month, as the contractor is only available to start work on February 1st.\n\nEmily Chen believes that the growing demand for electric vehicles justifies the investment, while David Lee is concerned that the market may not be ready for such a significant shift. The group's CEO, Rachel Patel, has asked the management team to weigh the potential benefits against the potential risks and make a recommendation. The money invested in the renovation could be recovered, as the group has a track record of selling or repurposing its assets. The group has renovated several showrooms in the past, and while the outcomes have varied, they have always been able to recover their investment.\n\nThe management team must now decide whether to proceed with the renovation, and the decision must be made by January 31st. Should the Silverton Car Dealership Group invest $1.2 million in renovating its downtown showroom to showcase electric vehicles?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": true,
+  "counterparty": false,
+  "recovery": true,
+  "precedent": true,
+  "shock": false,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

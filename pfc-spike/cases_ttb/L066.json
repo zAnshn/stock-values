@@ -1,0 +1,16 @@
+{
+ "id": "L066",
+ "domain": "commercial fishing",
+ "case_text": "North Atlantic Fisheries, a commercial fishing company, is considering a proposal to partner with seafood processor, Royal Catch, to supply frozen cod to the European market. The company's CEO, James Wilson, believes this partnership could increase revenue by $1.2 million annually, based on a guaranteed minimum purchase of 500 tons of cod per year at $2,400 per ton. Royal Catch's procurement manager, Maria Rodriguez, has assured Wilson that they will commit to the partnership for at least three years, provided North Atlantic Fisheries can meet their quality and quantity requirements.\n\nThe company's operations manager, Tom Harris, is concerned about the feasibility of meeting Royal Catch's demands, citing the need for significant investments in new fishing gear and storage facilities to maintain the required quality standards. Harris estimates that these investments would total $750,000. However, the company's financial controller, Emily Lee, points out that North Atlantic Fisheries has successfully supplied frozen fish to a similar customer in the past, and she believes that the partnership with Royal Catch could be just as profitable.\n\nLee notes that the company would need to allocate a larger portion of its fishing quota to cod, which might affect its ability to supply other customers. She suggests that the company could consider hiring a consultant to assess the potential risks and opportunities of the partnership, at a cost of $30,000. Harris is opposed to this idea, arguing that the company has enough in-house expertise to make an informed decision.\n\nJames Wilson is weighing the potential benefits of the partnership against the potential risks and costs. He must decide whether to accept Royal Catch's proposal, decline it, or gather more information before making a decision. Should North Atlantic Fisheries accept the partnership proposal from Royal Catch, decline it, or spend $30,000 to gather more information before deciding?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": false,
+  "counterparty": true,
+  "recovery": false,
+  "precedent": true,
+  "shock": false,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

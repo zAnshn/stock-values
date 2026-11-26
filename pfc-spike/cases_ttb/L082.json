@@ -1,0 +1,16 @@
+{
+ "id": "L082",
+ "domain": "civil construction",
+ "case_text": "Bridgestone Construction is nearing completion of a large highway project for the state government, with a final payment of $10 million due upon completion. However, the project's success depends on the timely delivery of specialized asphalt from supplier, Rocksolid Materials, owned by Rachel Lee. The project must be finished by June 15th to meet the government's deadline. \n\nBridgestone's project manager, John Taylor, estimates that the asphalt will be delivered on time, citing Rocksolid's reliable track record. In contrast, Bridgestone's logistics manager, Emily Patel, forecasts a two-week delay due to recent supply chain disruptions caused by the severe storms that hit the region last month. Emily's forecast is based on her analysis of Rocksolid's current inventory levels and transportation capacity.\n\nIf the asphalt is not delivered on time, Bridgestone will lose $1.2 million in penalties and delayed payment. However, the equipment and materials invested in the project can be recovered, resold, or redeployed to other projects, minimizing the potential loss. The recent announcement by competitor, Atlas Construction, to expand its operations in the region has put pressure on Bridgestone to maintain its reputation for timely completion.\n\nThe state government's new environmental regulations, which came into effect last quarter, have also increased the complexity of the project, making it even more crucial to meet the deadline. Rachel Lee has assured John Taylor that she will do everything in her power to meet the deadline, but Emily Patel remains skeptical.\n\nGiven the conflicting estimates and the recent external events, Bridgestone's management must decide whether to negotiate a backup supply agreement with an alternative supplier or rely on Rocksolid Materials to deliver the asphalt on time. Should Bridgestone's management negotiate a backup supply agreement with an alternative supplier by May 25th to mitigate the risk of delay?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": true,
+  "counterparty": true,
+  "recovery": true,
+  "precedent": false,
+  "shock": true,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

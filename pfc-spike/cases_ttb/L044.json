@@ -1,0 +1,16 @@
+{
+ "id": "L044",
+ "domain": "independent media",
+ "case_text": "At IndieMedia Inc, a small independent publishing house, the editorial team is considering a proposal to launch a new quarterly magazine focused on sustainable living. The team has until March 15th to decide whether to greenlight the project, as the first issue would need to be printed and distributed by June 1st to coincide with World Environment Day. The magazine's editor, Rachel Lee, estimates that the initial investment of $200,000 could generate $350,000 in revenue in the first year, based on a projected circulation of 10,000 copies per issue. However, the company's financial director, David Patel, disagrees, forecasting that the magazine will only break even at best, citing the high production costs and the competitive market.\n\nThe decision is crucial, as the money invested in the magazine could be recovered and redeployed to other projects if it fails. IndieMedia Inc has successfully launched a similar magazine in the past, the now-defunct \"EcoLife\", which ran for five years before being discontinued due to declining ad revenue. The recent announcement by competitor GreenTimes Magazine to shift its focus to digital-only content has created an opportunity for IndieMedia Inc to fill the gap in the print market. Additionally, the newly introduced carbon tax regulation is expected to increase demand for sustainable living content.\n\nRachel Lee believes that the new magazine will appeal to the growing demographic of environmentally conscious consumers, while David Patel is concerned that the market is too niche and the competition too fierce. The success of the project depends on securing a partnership with eco-friendly retailer, Whole Foods Market, which has expressed interest in distributing the magazine in their stores. The company has the option to resell the magazine's content online or license it to other publishers if the print edition is not successful. With the deadline looming, the editorial team must weigh the risks and potential rewards of launching the new magazine. Should IndieMedia Inc proceed with launching the sustainable living magazine by June 1st?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": true,
+  "counterparty": true,
+  "recovery": true,
+  "precedent": true,
+  "shock": true,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

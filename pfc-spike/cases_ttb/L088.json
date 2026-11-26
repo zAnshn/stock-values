@@ -1,0 +1,16 @@
+{
+ "id": "L088",
+ "domain": "regional telecoms",
+ "case_text": "Regional Telecoms Inc, a provider of telecommunications services to rural areas, is considering an investment in a new fibre optic network to improve its internet services. The company's CEO, Emily Chen, believes that the new network will increase customer satisfaction and attract new customers, leading to increased revenue. The estimated cost of the new network is $15 million, which will be funded through a combination of loans and internal cash reserves.\n\nThe company's finance director, David Lee, estimates that the new network will generate an additional $2.5 million in revenue per year, based on a forecast of 10,000 new customers. However, the company's marketing director, Rachel Patel, disagrees with this estimate, forecasting only 5,000 new customers and an additional $1.25 million in revenue per year. Rachel believes that the market is more saturated than David thinks, and that the new network will not have as big an impact on customer numbers.\n\nBoth David and Rachel agree that the new network will reduce the company's operating costs by $500,000 per year, due to the more efficient technology. The company's current revenue is $50 million per year, and its operating profit is $10 million per year. Emily Chen has asked the company's management team to consider the investment in the new fibre optic network, and to decide whether to proceed with the project.\n\nThe company's management team must weigh the potential benefits of the new network against its costs, and consider the different estimates of its impact on revenue. David Lee's estimate suggests that the new network will pay for itself within 6 years, while Rachel Patel's estimate suggests that it will take 12 years to break even. The decision to invest in the new fibre optic network is a significant one for Regional Telecoms Inc, and the management team must consider the potential risks and rewards carefully. Should Regional Telecoms Inc invest in the new fibre optic network?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": true,
+  "counterparty": false,
+  "recovery": false,
+  "precedent": false,
+  "shock": false,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

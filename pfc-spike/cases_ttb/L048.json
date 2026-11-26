@@ -1,0 +1,16 @@
+{
+ "id": "L048",
+ "domain": "contract biotech",
+ "case_text": "At Biogenix Contract Manufacturing, a leading contract biotech firm, CEO Rachel Lee is considering a proposal from her business development team to partner with pharmaceutical company, NovaMed, to produce a novel monoclonal antibody. The proposed partnership would require Biogenix to dedicate one of its production lines to NovaMed's product, which would generate $1.2 million in annual revenue for the next three years. However, this would also mean forgoing other potential contracts that could be worth up to $1.8 million per year. \n\nNovaMed's CEO, Dr. Eric Thompson, has expressed enthusiasm for the partnership, but has also emphasized that his company requires a high level of quality control and flexibility in the production process. Biogenix's production team, led by Vice President of Operations, Michael Patel, has expressed concerns about meeting these requirements, citing the need for significant investments in equipment and personnel training. \n\nBiogenix's CFO, Emily Chen, has pointed out that the partnership would also require the company to take on additional inventory and supply chain risks, which could be mitigated by negotiating a higher revenue share or securing a commitment from NovaMed to purchase a minimum quantity of product. Dr. Thompson has indicated that NovaMed is willing to consider such proposals, but has not made any firm commitments. \n\nMeanwhile, Biogenix's sales team, led by Vice President of Sales, David Kim, is pushing for the company to pursue other contract opportunities that could generate higher revenue, albeit with lower margins. They argue that the NovaMed partnership would tie up valuable production capacity and limit the company's ability to pursue more lucrative deals. \n\nRachel Lee must weigh the potential benefits of the NovaMed partnership against the potential risks and opportunities that the company would be forgoing. Should Biogenix proceed with the partnership with NovaMed, or explore alternative contract opportunities?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": false,
+  "counterparty": true,
+  "recovery": false,
+  "precedent": false,
+  "shock": false,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

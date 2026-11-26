@@ -1,0 +1,16 @@
+{
+ "id": "L021",
+ "domain": "veterinary services",
+ "case_text": "Greenwood Veterinary Services, a mid-sized animal hospital, is considering expanding its services to include a state-of-the-art equine care unit. The proposed unit would require an investment of $750,000, which could be recovered and redeployed if the venture is not successful. The organisation has previously invested in a similar expansion, a canine rehabilitation center, which has been profitable. Dr. Rachel Kim, the hospital's founder, is in favor of the expansion, citing the growing demand for equine care services and the potential to attract high-end clients. She believes that the new unit would not only generate additional revenue but also enhance the hospital's reputation.\n\nHowever, Dr. John Taylor, the hospital's financial advisor, is more cautious. He points out that a recent change in regulations has increased the costs of complying with equine care standards, and that a competitor, Oakwood Equine Hospital, has recently expanded its services, potentially saturating the market. Dr. Taylor suggests that the hospital should gather more information about the market and the potential returns on investment before making a decision. He notes that the $750,000 investment could be used to upgrade the hospital's existing facilities or invest in other services.\n\nThe hospital's management team has discussed the proposal at length, and opinions are divided. Dr. Kim's team has prepared a detailed business plan, which estimates that the equine care unit would generate an additional $250,000 in revenue per year. However, Dr. Taylor's team has raised concerns about the potential risks and uncertainties associated with the investment. The hospital's assets, including the potential investment, could be resold or redeployed if the venture is not successful.\n\nAs the hospital's management team weighs its options, they are aware that the decision will have a significant impact on the organisation's future. The recent expansion of Oakwood Equine Hospital has raised the bar for equine care services in the region, and Greenwood Veterinary Services must decide how to respond. Should the hospital invest $750,000 in the proposed equine care unit, or should it explore other options and gather more information before making a decision?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": false,
+  "counterparty": false,
+  "recovery": true,
+  "precedent": true,
+  "shock": true,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

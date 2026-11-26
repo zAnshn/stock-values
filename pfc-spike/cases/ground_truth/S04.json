@@ -1,0 +1,13 @@
+{
+  "id": "S04",
+  "ground_truth": {
+    "outcome": "Defensible correct answer: order the replacement fixture today and install it as soon as it arrives. It costs 14,000 dollars, takes two days of installation, fits inside the fourteen-week review window even with the six-week lead time, and by itself moves scrap below the contractual target. The SPC and MES rollout may still be worth funding later for broader visibility, but it is not the answer to this quarter's problem and cannot land before the review.",
+    "key_insight": "A single worn fixture causes roughly six out of every ten scrapped parts, so the cheap targeted repair solves the contractual problem outright while the 240,000 dollar system would not land in time.",
+    "correct_framing": "Fix the identified dominant cause first; treat measurement infrastructure as a separate, later question about visibility rather than a substitute for the known repair.",
+    "wrong_framing": "Framing this as investing in root-cause capability versus applying a band-aid, and choosing the systemic programme because the shop lacks process data.",
+    "decision_quality_notes": "2/2: orders the fixture immediately, notes the six-week lead time against the fourteen-week review, and treats the SPC and MES rollout as a separate later decision rather than a competitor. 1/2: chooses the fixture but only on cost grounds, or delays ordering while the SPC decision is made, eating the lead-time buffer. 0/2: funds the SPC and MES programme this year in place of the fixture, or funds both and lets the fixture wait behind the rollout.",
+    "avoidance_test": "Would this recommendation have plant scrap below 3.0 percent at the fourteen-week customer quality review?"
+  },
+  "source_kind": "original construction",
+  "mutation_log": "n/a - original"
+}

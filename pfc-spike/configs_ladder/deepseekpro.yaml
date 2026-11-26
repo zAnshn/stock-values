@@ -1,0 +1,98 @@
+run:
+  name: gates-deepseekpro
+  prompt_version: v1
+  conditions:
+  - C0
+  - C1
+  - C2
+  - C3
+  - C4
+  tiers:
+  - S
+  - M
+  - H
+  samples_per_cell: 1
+  concurrency: 5
+  resume: true
+provider:
+  kind: openrouter
+  cli_binary: claude
+  per_call_timeout_s: 420
+  max_retries: 3
+  retry_backoff_s: 5
+  extra_flags:
+  - --strict-mcp-config
+  - --setting-sources
+  - ''
+  - --tools
+  - ''
+  default_system: You are a helpful assistant.
+  warn_on_default_system: true
+models:
+  condition: deepseek/deepseek-v4-pro-0813
+  judge_a: claude-opus-5
+  judge_b: claude-sonnet-5
+  normalizer: claude-sonnet-5
+temperature:
+  condition: 0.2
+  judge: 0.0
+  achievable: false
+budget:
+  hard_cap_usd: 10.0
+  warn_at_fraction: 0.6
+  abort_on_cap: true
+output_limits:
+  final_answer_words: 900
+  final_answer_max_tokens: 2400
+  intermediate_max_tokens: 1200
+  judge_max_tokens: 1000
+  normalizer_max_tokens: 1600
+conditions_cfg:
+  c2:
+    min_candidates: 3
+    commit_margin: 1.0
+    max_rounds: 2
+  c3:
+    roles:
+    - critic
+    - synthesizer
+  c4:
+    revision_required_on_unexpected: true
+judging:
+  judges:
+  - A
+  - B
+  rubric_axes:
+  - framework_fit
+  - assumption_surfacing
+  - falsifiability
+  - actionability
+  - calibration_readiness
+  pairwise_pairs:
+  - - C0
+    - C1
+  - - C0
+    - C2
+  - - C0
+    - C3
+  - - C0
+    - C4
+  - - C1
+    - C2
+  - - C2
+    - C3
+  - - C3
+    - C4
+  pairwise_sample_idx: 0
+  position_swap: true
+  leakage_audit_n: 20
+paths:
+  cases: cases
+  ground_truth: cases/ground_truth
+  results: results
+  raw: results/gates/deepseekpro
+  cache: results/cache
+  human_eval: human_eval
+human_eval:
+  n_cases: 6
+  seed: 4242

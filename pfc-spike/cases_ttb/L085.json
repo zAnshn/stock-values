@@ -1,0 +1,16 @@
+{
+ "id": "L085",
+ "domain": "specialty retail",
+ "case_text": "Green Earth Outfitters, a specialty retailer of outdoor gear and apparel, is considering whether to open a new store in a downtown location. The company's management team, led by CEO, Rachel Lee, is weighing the potential benefits and drawbacks of the investment. The new store would require an initial investment of $750,000, which would be used to secure the lease, design and build out the space, and purchase initial inventory. If the store is not successful, Green Earth Outfitters could recover approximately $400,000 of the initial investment by reselling the inventory and equipment, and subletting the lease. However, the company would still lose $350,000.\n\nThe company's CFO, Michael Patel, is strongly in favor of opening the new store, citing the potential for increased brand visibility and sales. He believes that the downtown location would attract a new customer base and help to drive growth for the company. On the other hand, the company's COO, Emily Chen, is more cautious, expressing concerns about the high rent and competition in the area. She thinks that the company should focus on optimizing its existing stores before expanding into new markets.\n\nThe money invested in the new store could be recovered, resold, or redeployed if the venture is not successful. Green Earth Outfitters has a strong track record of managing its assets effectively, and the company is confident that it could find alternative uses for the funds if the new store does not perform as expected. Rachel Lee, Michael Patel, and Emily Chen are discussing the potential risks and benefits of the investment, and they are considering different scenarios and outcomes.\n\nAs they weigh their options, they are considering the potential impact on the company's overall financial performance. The new store would require significant upfront costs, but it could also generate substantial revenue and profits if it is successful. Rachel Lee, Michael Patel, and Emily Chen are carefully evaluating the potential risks and benefits, and they are trying to make an informed decision about whether to move forward with the new store. Should Green Earth Outfitters open the new store in the downtown location?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": false,
+  "counterparty": false,
+  "recovery": true,
+  "precedent": false,
+  "shock": false,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

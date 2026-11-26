@@ -1,0 +1,16 @@
+{
+ "id": "L058",
+ "domain": "food processing",
+ "case_text": "Greenfield Foods, a mid-sized food processing company, is considering whether to renew its contract with its long-time supplier, BerryBest, for the upcoming year. The contract is set to expire on January 15th, and a decision must be made by December 31st to ensure a seamless transition. Greenfield Foods has worked with BerryBest for over a decade and has successfully renewed their contract several times in the past, including a similar renewal two years ago.\n\nRecently, the introduction of the new Food Safety Modernization Act has led to increased scrutiny of food processing companies, and Greenfield Foods' CEO, Emily Chen, is keenly aware of the need to maintain high standards. One of Greenfield Foods' main competitors, SunnySide Foods, has also recently announced a major expansion of its operations, which may impact the market dynamics.\n\nGreenfield Foods' procurement manager, David Lee, is in favor of renewing the contract with BerryBest, citing the reliable quality of their produce and the established relationship. However, the company's CFO, Rachel Patel, is concerned about the potential risks of relying on a single supplier and has suggested exploring alternative options. If the contract renewal fails, Greenfield Foods stands to lose $250,000 in potential revenue due to the disruption in supply.\n\nBerryBest's owner, Michael Brown, has assured Greenfield Foods that his company is committed to meeting the new regulatory requirements and has already implemented necessary changes to ensure compliance. Greenfield Foods has done comparable contract renewals before, and the team is confident in their ability to negotiate a favorable agreement.\n\nAs the deadline approaches, Emily Chen must decide whether to renew the contract with BerryBest or explore alternative suppliers. Should Greenfield Foods renew its contract with BerryBest by December 31st?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": false,
+  "counterparty": true,
+  "recovery": false,
+  "precedent": true,
+  "shock": true,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "L050",
+ "domain": "municipal services",
+ "case_text": "The City of Greenwood's Department of Public Works is considering a proposal to upgrade the stormwater management system in the downtown area. The current system is outdated and has caused occasional flooding during heavy rainfall, which has led to complaints from local businesses and residents. The proposed upgrade would involve installing new drainage pipes and pumps, as well as creating a small park to help absorb excess water. The total cost of the project is estimated to be $1.2 million, which would be funded through a combination of municipal bonds and grants from the state government.\n\nDeputy Director of Public Works, Maria Rodriguez, is in favor of the upgrade, citing the need to protect public safety and prevent property damage. She notes that the city has successfully completed a similar project in the past, upgrading the stormwater management system in the nearby neighborhood of Oakwood, which has resulted in a significant reduction in flooding incidents. However, she also acknowledges that the proposed upgrade would require the acquisition of a small parcel of land currently owned by a private developer, which could be a complex and time-consuming process.\n\nOn the other hand, City Councilor, John Lee, is concerned about the cost of the project and its potential impact on the city's budget. He suggests that the city should prioritize other infrastructure projects, such as repairing potholed roads and upgrading public transportation. He also notes that the city's residents may not be willing to tolerate the disruption caused by the construction, which could last for several months.\n\nThe city's engineer, Michael Chen, has estimated that the upgrade would reduce the risk of flooding by 70%, but would also increase the city's maintenance costs by $50,000 per year. He recommends that the city consider a phased approach, upgrading the most critical parts of the system first and then evaluating the effectiveness of the upgrade before proceeding with the rest of the project.\n\nShould the City of Greenwood proceed with the proposed upgrade to the stormwater management system, or explore alternative solutions to address the flooding issue?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": false,
+  "counterparty": false,
+  "recovery": false,
+  "precedent": true,
+  "shock": false,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

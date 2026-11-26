@@ -1,0 +1,16 @@
+{
+ "id": "L015",
+ "domain": "commercial insurance",
+ "case_text": "At Nova Insurance, a mid-sized commercial insurer, the underwriting team is debating how to handle the potential risks associated with a new policy for Omega Shipping, a large cargo ship operator. The policy would provide coverage for Omega's fleet of 20 ships against damage or loss due to accidents or natural disasters. The estimated annual premium for this policy is $1.2 million. \n\nThe team is split on the potential risks of this policy, with Underwriting Manager, Rachel Lee, estimating that the expected loss ratio for this policy would be around 60%, while Actuary, Michael Patel, forecasts a much higher loss ratio of 80%. Rachel's estimate is based on industry averages and Omega's good safety record, while Michael's estimate takes into account the recent increase in pirate attacks in the Gulf of Aden, which could pose a significant risk to Omega's ships. \n\nThe pirate attacks have become more frequent and brazen since the recent withdrawal of international naval patrols from the area. Just last month, a competitor, Atlas Insurance, suffered a major loss when one of its insured ships was hijacked and held for ransom. \n\nIf Nova Insurance decides to offer the policy to Omega and the loss ratio turns out to be as high as Michael predicts, the company could lose up to $960,000 in a single year. On the other hand, if Rachel's estimate is correct, Nova could earn a significant profit from the policy. \n\nThe decision on whether to offer the policy to Omega rests on the assessment of the potential risks and the ability of Nova to accurately price the policy to account for those risks. The policy would be written with Omega's CEO, James Reed, who has a reputation for being a tough negotiator. \n\nShould Nova Insurance offer the policy to Omega Shipping, and if so, at what price, or should the company decline the opportunity due to the potential risks involved?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": true,
+  "counterparty": true,
+  "recovery": false,
+  "precedent": false,
+  "shock": true,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

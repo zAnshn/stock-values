@@ -1,0 +1,56 @@
+=== STAGE 1: C0,C1,C2 ===
+[client] resumed prior spend: $0.2247 over 350 billed calls
+[runner] 2 cases x 3 conditions x 1 samples = 6 cells
+[runner] provider=cli concurrency=5 out=<repo>\pfc-spike\results\raw\runs.jsonl
+[1/6] S01/C0/s0 ok $0.000 0.0s
+[2/6] S02/C0/s0 ok $0.053 50.5s
+[3/6] S02/C1/s0 ok $0.073 62.5s
+[4/6] S02/C2/s0 ok $0.095 73.8s
+[5/6] S01/C1/s0 ok $0.088 78.7s
+[6/6] S01/C2/s0 ok $0.120 103.0s
+
+=== RUN COMPLETE ===
+cells attempted  : 6
+  ok             : 6
+  failed         : 0
+  not started    : 0
+skipped (resume) : 0
+model calls      : 359 billed, 1 cache hits
+cost             : $0.6533 of $150.00 cap
+wall time        : 103.0s
+output           : <repo>\pfc-spike\results\raw\runs.jsonl
+=== STAGE 2: C3 ===
+[client] resumed prior spend: $0.6533 over 359 billed calls
+[runner] 2 cases x 1 conditions x 1 samples = 2 cells
+[runner] provider=cli concurrency=5 out=<repo>\pfc-spike\results\raw\runs.jsonl
+[1/2] S01/C3/s0 ok $0.402 315.9s
+[2/2] S02/C3/s0 ok $0.434 359.7s
+
+=== RUN COMPLETE ===
+cells attempted  : 2
+  ok             : 2
+  failed         : 0
+  not started    : 0
+skipped (resume) : 0
+model calls      : 365 billed, 4 cache hits
+cost             : $1.4893 of $150.00 cap
+wall time        : 359.7s
+output           : <repo>\pfc-spike\results\raw\runs.jsonl
+=== STAGE 3: C4 ===
+[client] resumed prior spend: $1.4893 over 365 billed calls
+[runner] 2 cases x 1 conditions x 1 samples = 2 cells
+[runner] provider=cli concurrency=5 out=<repo>\pfc-spike\results\raw\runs.jsonl
+[1/2] S02/C4/s0 ok $0.142 91.2s
+[2/2] S01/C4/s0 ok $0.157 100.6s
+
+=== RUN COMPLETE ===
+cells attempted  : 2
+  ok             : 2
+  failed         : 0
+  not started    : 0
+skipped (resume) : 0
+model calls      : 371 billed, 8 cache hits
+cost             : $1.7888 of $150.00 cap
+wall time        : 100.6s
+output           : <repo>\pfc-spike\results\raw\runs.jsonl
+=== SMOKE COMPLETE ===

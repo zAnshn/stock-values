@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets. Never commit.
+.env
+
+# Content-hash cache: pure derived data, ~49 MB, regenerates on demand.
+results/cache/
+
+# Full transport logs: every request and response verbatim, ~161 MB across 13 files.
+# Excluded from the archive for size, NOT discarded - they remain on disk, and the
+# accounting they carry is preserved in results/cost_summary.json (per provider and
+# model: calls, cost, input and output tokens, error counts).
+# NOTE: the budget meter in ModelClient reads these to recover prior spend. A fresh
+# clone therefore starts its meter at zero, which is correct for a new run.
+**/calls.jsonl
+
+# Stale backups from the duplicate-writer incident (superseded by the deduped files).
+results/raw/*.bak.jsonl

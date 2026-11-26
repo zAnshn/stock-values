@@ -1,0 +1,16 @@
+{
+ "id": "L046",
+ "domain": "civil construction",
+ "case_text": "Bridgestone Civil Construction has been approached by its long-time partner, Atlas Engineering, to collaborate on a new highway project. The project involves building a 10-kilometer stretch of highway, with a total budget of $15 million. Bridgestone's role would be to provide the necessary excavation and grading services, which would account for approximately $3 million of the total budget. The company has done similar work with Atlas before, including a recent project where they successfully built a 5-kilometer stretch of highway.\n\nRecently, one of Bridgestone's competitors, Roadbuilders Inc., announced that it would be exiting the highway construction market, citing increased regulatory pressures. This move has created new opportunities for Bridgestone, and the company's CEO, Rachel Lee, believes that partnering with Atlas on this project would be a strategic way to capitalize on this shift. However, the company's CFO, Michael Patel, is more cautious, citing the potential risks of project delays and cost overruns.\n\nIf the project were to fail, Bridgestone would lose approximately $500,000 in unrecoverable costs. Despite this risk, the company's operations manager, David Kim, is confident in the company's ability to deliver the project on time and within budget, given its previous experience with similar projects. Atlas Engineering's project manager, Emily Chen, has also expressed confidence in the partnership, citing the two companies' successful track record of working together.\n\nThe decision to partner with Atlas Engineering on the highway project ultimately rests with Rachel Lee, who must weigh the potential benefits of the project against the potential risks. Should Bridgestone Civil Construction partner with Atlas Engineering on the new highway project, or should it decline the opportunity and focus on other ventures?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": false,
+  "counterparty": true,
+  "recovery": false,
+  "precedent": true,
+  "shock": true,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

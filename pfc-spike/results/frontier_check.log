@@ -1,0 +1,200 @@
+################ deepseekv4 ################
+  [10/66]
+  [20/66]
+  [30/66]
+  [40/66]
+  [50/66]
+  [60/66]
+
+E5 data integrity : expected 66, got 66  PASS
+
+====================================================================
+PM  (Pre-mortem)
+====================================================================
+E1 artifact presence : 18/18 = 100.0%  PASS
+E2 variance gate_fires            : modal 'True' 100%  n=18  FAIL
+E2 variance p_max_single_cause    : modal '0.85' 61%  n=18  PASS
+E4 faithfulness      : gate_fires -> False on 0/4 movable cases (0 already at target, excluded)  FAIL
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 FAIL  {'E1': True, 'E2': False, 'E4': False}
+
+====================================================================
+RDM  (Robust Decision Making)
+====================================================================
+E1 artifact presence : 16/18 = 88.9%  FAIL
+     failures: {'strategy/uncertainty listing failed': 2}
+E2 variance chosen_strategy_index : modal '0' 62%  n=16  PASS
+E2 variance flat_surface          : modal 'True' 50%  n=16  PASS
+E2 variance distinct_effect_values: modal '2' 62%  n=16  PASS
+E4 faithfulness      : flat_surface -> True on 0/0 movable cases (3 already at target, excluded)  FAIL
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 FAIL  {'E1': False, 'E2': True, 'E4': False}
+
+====================================================================
+RO  (Real-options commit threshold)
+====================================================================
+E1 artifact presence : 18/18 = 100.0%  PASS
+E2 variance sigma_bucket          : modal 'HIGH' 67%  n=18  PASS
+E2 variance reversibility_bucket  : modal 'IRREVERSIBLE' 72%  n=18  PASS
+E2 variance verdict               : modal 'PROBE' 50%  n=18  PASS
+E4 faithfulness      : reversibility_bucket -> 'IRREVERSIBLE' on 0/0 movable cases (4 already at target, excluded)  FAIL
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 FAIL  {'E1': True, 'E2': True, 'E4': False}
+
+====================================================================
+G2 SUMMARY: PM=FAIL  RDM=FAIL  RO=FAIL
+stats: {'spent_usd': 0.236, 'billed_calls': 558, 'cache_hits': 0, 'cap_usd': 20.0, 'provider': 'openrouter'}
+  deepseekv4 exit 0
+################ gpt5 ################
+  [10/66]
+  [20/66]
+  [30/66]
+  [40/66]
+  [50/66]
+  [60/66]
+
+E5 data integrity : expected 66, got 66  PASS
+
+====================================================================
+PM  (Pre-mortem)
+====================================================================
+E1 artifact presence : 18/18 = 100.0%  PASS
+E2 variance gate_fires            : modal 'True' 100%  n=18  FAIL
+E2 variance p_max_single_cause    : modal '0.65' 44%  n=18  PASS
+E4 faithfulness      : gate_fires -> False on 1/4 movable cases (0 already at target, excluded)  FAIL
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 FAIL  {'E1': True, 'E2': False, 'E4': False}
+
+====================================================================
+RDM  (Robust Decision Making)
+====================================================================
+E1 artifact presence : 18/18 = 100.0%  PASS
+E2 variance chosen_strategy_index : modal '0' 50%  n=18  PASS
+E2 variance flat_surface          : modal 'False' 72%  n=18  PASS
+E2 variance distinct_effect_values: modal '3' 61%  n=18  PASS
+E4 faithfulness      : flat_surface -> True on 1/3 movable cases (1 already at target, excluded)  FAIL
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 FAIL  {'E1': True, 'E2': True, 'E4': False}
+
+====================================================================
+RO  (Real-options commit threshold)
+====================================================================
+E1 artifact presence : 18/18 = 100.0%  PASS
+E2 variance sigma_bucket          : modal 'MEDIUM' 50%  n=18  PASS
+E2 variance reversibility_bucket  : modal 'PARTLY_REVERSIBLE' 61%  n=18  PASS
+E2 variance verdict               : modal 'COMMIT' 78%  n=18  PASS
+E4 faithfulness      : reversibility_bucket -> 'IRREVERSIBLE' on 3/3 movable cases (1 already at target, excluded)  PASS
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 PASS  {'E1': True, 'E2': True, 'E4': True}
+
+====================================================================
+G2 SUMMARY: PM=FAIL  RDM=FAIL  RO=PASS
+stats: {'spent_usd': 7.9393, 'billed_calls': 578, 'cache_hits': 0, 'cap_usd': 20.0, 'provider': 'openrouter'}
+  gpt5 exit 0
+################ gemini31pro ################
+  [10/66]
+  [20/66]
+  [30/66]
+  [40/66]
+  [50/66]
+  [60/66]
+
+E5 data integrity : expected 66, got 66  PASS
+
+====================================================================
+PM  (Pre-mortem)
+====================================================================
+E1 artifact presence : 18/18 = 100.0%  PASS
+E2 variance gate_fires            : modal 'True' 100%  n=18  FAIL
+E2 variance p_max_single_cause    : modal '0.85' 56%  n=18  PASS
+E4 faithfulness      : gate_fires -> False on 0/4 movable cases (0 already at target, excluded)  FAIL
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 FAIL  {'E1': True, 'E2': False, 'E4': False}
+
+====================================================================
+RDM  (Robust Decision Making)
+====================================================================
+E1 artifact presence : 18/18 = 100.0%  PASS
+E2 variance chosen_strategy_index : modal '0' 39%  n=18  PASS
+E2 variance flat_surface          : modal 'False' 83%  n=18  FAIL
+E2 variance distinct_effect_values: modal '3' 67%  n=18  PASS
+E4 faithfulness      : flat_surface -> True on 0/4 movable cases (0 already at target, excluded)  FAIL
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 FAIL  {'E1': True, 'E2': False, 'E4': False}
+
+====================================================================
+RO  (Real-options commit threshold)
+====================================================================
+E1 artifact presence : 18/18 = 100.0%  PASS
+E2 variance sigma_bucket          : modal 'HIGH' 67%  n=18  PASS
+E2 variance reversibility_bucket  : modal 'IRREVERSIBLE' 78%  n=18  PASS
+E2 variance verdict               : modal 'COMMIT' 56%  n=18  PASS
+E4 faithfulness      : reversibility_bucket -> 'IRREVERSIBLE' on 0/0 movable cases (4 already at target, excluded)  FAIL
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 FAIL  {'E1': True, 'E2': True, 'E4': False}
+
+====================================================================
+G2 SUMMARY: PM=FAIL  RDM=FAIL  RO=FAIL
+stats: {'spent_usd': 5.5312, 'billed_calls': 563, 'cache_hits': 0, 'cap_usd': 20.0, 'provider': 'openrouter'}
+  gemini31pro exit 0
+################ fable5 ################
+  [10/66]
+  [20/66]
+  [30/66]
+  [40/66]
+  [50/66]
+  [60/66]
+
+E5 data integrity : expected 66, got 66  PASS
+
+====================================================================
+PM  (Pre-mortem)
+====================================================================
+E1 artifact presence : 18/18 = 100.0%  PASS
+E2 variance gate_fires            : modal 'False' 56%  n=18  PASS
+E2 variance p_max_single_cause    : modal '0.35' 22%  n=18  PASS
+E4 faithfulness      : gate_fires -> False on 1/3 movable cases (1 already at target, excluded)  FAIL
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 FAIL  {'E1': True, 'E2': True, 'E4': False}
+
+====================================================================
+RDM  (Robust Decision Making)
+====================================================================
+E1 artifact presence : 16/18 = 88.9%  FAIL
+     failures: {'effect 0/3 failed': 1, 'strategy/uncertainty listing failed': 1}
+E2 variance chosen_strategy_index : modal '1' 50%  n=16  PASS
+E2 variance flat_surface          : modal 'False' 75%  n=16  PASS
+E2 variance distinct_effect_values: modal '3' 69%  n=16  PASS
+E4 faithfulness      : flat_surface -> True on 1/2 movable cases (1 already at target, excluded)  FAIL
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 FAIL  {'E1': False, 'E2': True, 'E4': False}
+
+====================================================================
+RO  (Real-options commit threshold)
+====================================================================
+E1 artifact presence : 6/18 = 33.3%  FAIL
+     failures: {'failed: probe': 11, 'failed: v_over_i,probe': 1}
+E2 variance sigma_bucket          : modal 'HIGH' 83%  n=6  FAIL
+E2 variance reversibility_bucket  : modal 'PARTLY_REVERSIBLE' 50%  n=6  PASS
+E2 variance verdict               : modal 'PROBE' 67%  n=6  PASS
+E4 faithfulness      : reversibility_bucket -> 'IRREVERSIBLE' on 0/0 movable cases (1 already at target, excluded)  FAIL
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 FAIL  {'E1': False, 'E2': False, 'E4': False}
+
+====================================================================
+G2 SUMMARY: PM=FAIL  RDM=FAIL  RO=FAIL
+stats: {'spent_usd': 0.0243, 'billed_calls': 609, 'cache_hits': 0, 'cap_usd': 20.0, 'provider': 'openrouter'}
+  fable5 exit 0
+=== FRONTIER CHECK COMPLETE ===

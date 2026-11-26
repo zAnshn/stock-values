@@ -1,0 +1,16 @@
+{
+ "id": "L045",
+ "domain": "commercial agriculture",
+ "case_text": "Greenfield Farms, a commercial agricultural company, is considering a significant investment in a new irrigation system for its 500-acre cornfield in Nebraska. The system, which would be supplied by AgriTech Inc., would allow for more efficient water usage and potentially increase crop yields by 15%. The total cost of the system would be $750,000, which could be recovered and resold if the project does not meet expectations. Greenfield Farms has installed similar irrigation systems in the past, including a $500,000 system for its wheat field in Kansas two years ago, which has been successful.\n\nThe new system would be designed and installed by AgriTech's lead engineer, Rachel Lee, who has a reputation for delivering high-quality work. However, Greenfield Farms' farm manager, John Davis, is concerned about the potential risks associated with the new technology and the reliance on AgriTech for maintenance and support. He believes that the company should exercise caution and consider alternative options.\n\nOn the other hand, Greenfield Farms' CEO, Emily Chen, is keen to move forward with the project, citing the potential benefits to the company's bottom line and its commitment to sustainable farming practices. She notes that the company has a long-standing relationship with AgriTech and has been impressed with their work in the past.\n\nThe decision needs to be made by December 15th, as the new irrigation system would need to be installed before the next planting season. If the project goes ahead, AgriTech would require a 20% deposit upfront, with the balance payable over the next 12 months. Greenfield Farms' CFO, Michael Patel, has confirmed that the company has the necessary funds available and that the investment would not impact its cash flow.\n\nShould Greenfield Farms proceed with the purchase and installation of the new irrigation system from AgriTech Inc., or should it explore alternative options or delay the decision?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": false,
+  "counterparty": true,
+  "recovery": true,
+  "precedent": true,
+  "shock": false,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

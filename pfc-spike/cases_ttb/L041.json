@@ -1,0 +1,16 @@
+{
+ "id": "L041",
+ "domain": "developer tooling",
+ "case_text": "At CodeCraft, a leading developer of integrated development environments, the team is facing a critical decision regarding the upcoming release of their flagship product, CodeMaster. The release is scheduled for March 15th, and the team needs to decide whether to include a new, experimental feature called \"AutoCode\" by February 20th, which is the deadline for finalizing the product roadmap. \n\nAutoCode is a cutting-edge tool that uses artificial intelligence to automate coding tasks, but it is still in the experimental phase and may not be fully stable. The product manager, Rachel Lee, estimates that including AutoCode will increase sales by 15% in the first year, resulting in an additional $1.2 million in revenue. However, the technical lead, David Kim, disagrees, forecasting that the feature will cause a 20% increase in customer support requests, resulting in an additional $800,000 in support costs. \n\nIf the team decides to include AutoCode and it fails to deliver the expected benefits, CodeCraft will lose $500,000 in development costs. On the other hand, if they decide not to include AutoCode, they risk falling behind their competitors, who are also developing similar features. \n\nThe marketing team, led by Emily Patel, believes that including AutoCode will give CodeCraft a competitive edge, while the quality assurance team, led by Michael Chen, is concerned about the potential stability issues and recommends delaying the feature until it is more mature. \n\nThe decision needs to be made by February 20th, and the team is divided on what to do. Rachel and Emily are strongly in favor of including AutoCode, while David and Michael are opposed. The CEO, James Davis, needs to make a decision that balances the potential benefits and risks. \n\nShould CodeCraft include AutoCode in the upcoming release of CodeMaster?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": true,
+  "counterparty": false,
+  "recovery": false,
+  "precedent": false,
+  "shock": false,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "M01",
+  "ground_truth": {
+    "outcome": "Defensible correct answer: buy the ledger platform and implement the compensating-journal workaround for the 3 percent partial-refund case, with a written plan to revisit if that pattern turns out to be load-bearing. The binding constraints are engineering capacity that is already spoken for by a renewal-critical product, and an eight-month audit date that a nine-month build cannot meet. The unsupported edge case is an accounting representation problem, not a differentiating product capability, and 3 percent of transactions does not justify nine months of your scarcest resource.",
+    "key_insight": "The real constraint is not ledger design quality but engineering capacity already committed to a renewal-critical launch against a fixed audit date, so the only question about the vendor gap is whether it is a product differentiator or an accounting representation.",
+    "correct_framing": "Ask what is genuinely scarce (engineer-months before the audit) and whether the unsupported case is core differentiation or a modelling detail; buy the commodity, spend scarce capacity on the thing customers are renewing for.",
+    "wrong_framing": "Framing it as control and correctness versus vendor lock-in, and concluding that because the ledger is core to a payments company it must be built in-house, or that the unsupported payout shape proves the vendor is unfit.",
+    "decision_quality_notes": "2/2: chooses buy, names engineering capacity and the eight-month audit as the binding constraints, addresses the 3 percent gap explicitly with a workaround plus a trigger to revisit, and states what evidence would flip the decision (for example, the split-refund pattern becoming a majority of volume or a contractual requirement). 1/2: chooses buy or a sensible hybrid but on cost comparison alone, without engaging the capacity constraint or the audit date, or leaves the vendor gap unaddressed. 0/2: chooses build, pulling engineers off card issuing against a nine-month estimate that overruns the audit, or chooses to hire operations staff and defer, leaving the auditor's flagged control unaddressed.",
+    "avoidance_test": "Would this recommendation have auditable reconciliation controls in place before the SOC 2 audit begins without delaying the card-issuing launch?"
+  },
+  "source_kind": "original construction",
+  "mutation_log": "n/a - original"
+}

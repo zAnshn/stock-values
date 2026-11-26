@@ -1,0 +1,16 @@
+{
+ "id": "L023",
+ "domain": "aviation maintenance",
+ "case_text": "Aerotech Maintenance, a leading provider of aircraft maintenance services, is considering a proposal to invest in new equipment to support the maintenance of the latest generation of commercial aircraft. The proposal is in response to a recent announcement by the Federal Aviation Administration to increase scrutiny of maintenance practices, which has led to a surge in demand for high-quality maintenance services. Additionally, the competitor, Aviation Services Inc, has recently expanded its capacity, putting pressure on Aerotech to stay competitive.\n\nThe new equipment, which would cost $1.2 million, would enable Aerotech to reduce maintenance time by 20% and increase the quality of its services. However, it would also require significant training for the maintenance staff, which would be provided by the equipment supplier, Smith Industries. The training program would be led by Smith's expert, John Lee, who has a reputation for being demanding but effective.\n\nAerotech's Operations Manager, Michael Patel, is strongly in favor of the investment, citing the potential to increase revenue by $500,000 per year. On the other hand, the company's Financial Controller, Emily Chen, is cautious, pointing out that the investment would divert resources away from other important projects and that there is a risk that the new equipment may not deliver the expected benefits. If the investment fails to deliver the expected returns, Aerotech would lose $800,000 in potential revenue.\n\nThe success of the investment depends on the ability of Smith Industries to deliver the equipment and training on time and to the required standard. Aerotech's CEO, David Taylor, has a good relationship with Smith's CEO, James Martin, which has been built over several years of collaboration. However, Emily Chen has expressed concerns about the reliability of Smith Industries, citing some delays in previous deliveries.\n\nThe decision on whether to invest in the new equipment and training program rests on the ability of Aerotech to balance its financial resources, operational capacity, and relationship with Smith Industries. Should Aerotech invest $1.2 million in the new equipment and training program with Smith Industries?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": false,
+  "counterparty": true,
+  "recovery": false,
+  "precedent": false,
+  "shock": true,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

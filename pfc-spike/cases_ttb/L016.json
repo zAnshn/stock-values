@@ -1,0 +1,16 @@
+{
+ "id": "L016",
+ "domain": "regional telecoms",
+ "case_text": "Regional Telecoms Inc, a mid-sized telecommunications provider, is considering whether to invest in a new cell tower in a rural area to improve coverage for its customers. The tower would be built on land owned by local farmer, Jed Thompson, who has agreed to lease the land to Regional Telecoms for $10,000 per year. The cost of building the tower would be $500,000, which could be recovered and resold if the project is not successful. Additionally, the equipment used for the tower could be redeployed to other locations if needed.\n\nRegional Telecoms has built several cell towers in the past, including one in a similar rural area last year, which has been successful in increasing customer satisfaction and revenue. The company's CEO, Emily Lee, believes that this new tower would have a similar positive impact. However, the company's CFO, David Kim, is concerned about the potential risks, including the possibility that the tower may not attract enough new customers to justify the investment. If the tower fails to attract new customers, Regional Telecoms estimates that it would lose $200,000 in revenue per year.\n\nJed Thompson has stated that he is willing to commit to a 5-year lease, which would provide Regional Telecoms with a stable and predictable cost structure. The company's engineers have also confirmed that the technical requirements for the tower can be met, and that the equipment needed is readily available. Regional Telecoms has a good relationship with Jed Thompson, having worked with him on previous projects, and is confident that he will fulfill his obligations under the lease.\n\nEmily Lee and David Kim have discussed the project at length, and while they have different views on the potential risks and benefits, they both agree that the decision is critical to the company's future growth and success. The money invested in the tower could be recovered and used for other projects if the tower is not successful, which reduces the risk of the investment. \n\nShould Regional Telecoms invest in the new cell tower on Jed Thompson's land?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": false,
+  "counterparty": true,
+  "recovery": true,
+  "precedent": true,
+  "shock": false,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

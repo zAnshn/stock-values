@@ -1,0 +1,16 @@
+{
+ "id": "L014",
+ "domain": "municipal services",
+ "case_text": "The municipal services department of Greenwood City Council is considering how to respond to the recent announcement by the national government to increase funding for green infrastructure projects. The department's manager, Rachel Lee, is weighing the pros and cons of investing in a new energy-efficient street lighting system versus upgrading the existing stormwater drainage network. The city's residents have been complaining about frequent flooding during heavy rainfall, but the new street lighting system could reduce energy consumption by 20% and lower greenhouse gas emissions.\n\nThe council's finance team, led by David Kim, estimates that the cost of implementing the new street lighting system would be around $1.5 million, while the stormwater drainage upgrade would require an investment of $2.2 million. However, the city's engineering team, led by Maria Rodriguez, disagrees with these estimates, suggesting that the actual cost of the street lighting system could be closer to $1.8 million due to the need for additional infrastructure upgrades. Maria also believes that the stormwater drainage upgrade could be done for $1.9 million if they use a new, more efficient design.\n\nRachel is also considering the potential impact of a recent move by a competitor city, Oakdale, which has announced plans to invest heavily in green infrastructure. If Greenwood City Council does not respond, it may be seen as falling behind in terms of sustainability and environmental responsibility. The city's residents are already expecting improvements in these areas, and Rachel is concerned that not delivering could damage the council's reputation.\n\nThe council's budget for infrastructure projects is limited, and Rachel needs to make a decision about how to allocate the available funds. David and Maria have different views on which project to prioritize, and Rachel must weigh the competing demands and uncertain costs. Should the Greenwood City Council invest in the new energy-efficient street lighting system or upgrade the existing stormwater drainage network?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": true,
+  "counterparty": false,
+  "recovery": false,
+  "precedent": false,
+  "shock": true,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

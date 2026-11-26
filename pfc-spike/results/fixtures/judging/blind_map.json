@@ -1,0 +1,34 @@
+{
+  "generated_by": "judge/normalize.py",
+  "note": "PRIVATE. Used only when resolving blinded results back to conditions. Never shown to a judge.",
+  "labels": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "by_case": {
+    "H01": {
+      "A": "C4",
+      "B": "C3",
+      "C": "C0",
+      "D": "C1",
+      "E": "C2"
+    },
+    "M01": {
+      "A": "C0",
+      "B": "C1",
+      "C": "C4",
+      "D": "C2",
+      "E": "C3"
+    },
+    "S01": {
+      "A": "C2",
+      "B": "C0",
+      "C": "C1",
+      "D": "C3",
+      "E": "C4"
+    }
+  }
+}

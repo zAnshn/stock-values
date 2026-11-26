@@ -1,0 +1,16 @@
+{
+ "id": "L033",
+ "domain": "language-learning platform",
+ "case_text": "LinguaFusion, a leading language-learning platform, is considering expanding its operations to cater to the growing demand for online education in the wake of the COVID-19 pandemic. The company's CEO, Rachel Kim, is weighing the pros and cons of investing $1.2 million in developing a new course module focused on business English. The module is expected to attract a large number of corporate clients, but there are differing opinions on its potential return on investment. \n\nThe company's finance director, Michael Patel, estimates that the new module will generate an additional $2.5 million in revenue in the first year, while the marketing director, Emily Chen, forecasts a more modest $1.8 million. Emily's forecast is based on her analysis of the market shift towards more specialized language courses, whereas Michael's estimate is driven by the recent move by competitor, LanguageLab, to offer similar courses. \n\nLinguaFusion has developed similar course modules before, including a successful Spanish language course launched last year. If the business English module fails to gain traction, the company can recover and redeploy the investment, potentially selling the developed content to other educational platforms or using it as a loss leader to attract new customers. However, if the module fails, the company stands to lose $750,000 in potential revenue. \n\nThe recent introduction of stricter data protection regulations in the EU has also created uncertainty around the potential demand for online courses. Rachel is aware that the company needs to make a decision that balances the potential upside with the potential risks. The $1.2 million investment is not insignificant, but it could be recovered and resold if the module is not successful. \n\nGiven the differing estimates and the potential risks, should Rachel proceed with investing $1.2 million in the new business English course module, or should she consider alternative options, such as conducting further market research or exploring partnerships with other educational platforms?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": true,
+  "counterparty": false,
+  "recovery": true,
+  "precedent": true,
+  "shock": true,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

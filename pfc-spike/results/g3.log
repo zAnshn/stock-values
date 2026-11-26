@@ -1,0 +1,203 @@
+=== G3 GENERATION (llama-3.3-70b, 5 arms x 18 cases x 2 samples) ===
+  [20/180]
+  [40/180]
+  [60/180]
+  [80/180]
+  [100/180]
+  [120/180]
+  [140/180]
+  [160/180]
+  [180/180]
+
+[g3] 180 cells in 301s
+     transport failures: 0   procedure failures: 0   (reported separately by design)
+     {'spent_usd': 0.3909, 'billed_calls': 1340, 'cache_hits': 0, 'cap_usd': 10.0, 'provider': 'openrouter'}
+-> gen exit 0  (180 rows)
+=== G3 GROUND-TRUTH SCORING ===
+[gt] ground truth loaded for 18 case(s) from <repo>\pfc-spike\cases\ground_truth
+[gt] fields passed to the scorer: outcome, key_insight, correct_framing, wrong_framing, decision_quality_notes, avoidance_test
+[gt] fields withheld (provenance): source_kind, mutation_log - dropped at load, asserted absent from every prompt
+[1/180] ground_truth H01/A0/s1 ok $0.016 6.1s
+[2/180] ground_truth H01/A1/s0 ok $0.017 6.1s
+[3/180] ground_truth H01/A0/s0 ok $0.015 6.9s
+[4/180] ground_truth H01/C/s0 ok $0.018 7.5s
+[5/180] ground_truth H01/A1/s1 ok $0.017 5.4s
+[6/180] ground_truth H01/A2/s0 ok $0.017 6.0s
+[7/180] ground_truth H02/A2r/s0 ok $0.016 6.9s
+[8/180] ground_truth H01/A2/s1 ok $0.017 7.1s
+[9/180] ground_truth H02/A1/s0 ok $0.017 6.8s
+[10/180] ground_truth H01/C/s1 ok $0.018 6.6s
+[11/180] ground_truth H01/A2r/s0 ok $0.018 7.2s
+[12/180] ground_truth H02/A2r/s1 ok $0.016 6.7s
+[13/180] ground_truth H02/A0/s0 ok $0.018 6.3s
+[14/180] ground_truth H03/A0/s0 ok $0.019 6.6s
+[15/180] ground_truth H02/A1/s1 ok $0.019 6.2s
+[16/180] ground_truth H01/A2r/s1 ok $0.018 7.4s
+[17/180] ground_truth H03/A2r/s0 ok $0.017 6.3s
+[18/180] ground_truth H02/A2/s0 ok $0.017 6.9s
+[19/180] ground_truth H02/C/s0 ok $0.018 7.1s
+[20/180] ground_truth H02/A0/s1 ok $0.019 7.1s
+[21/180] ground_truth H02/A2/s1 ok $0.017 9.3s
+[22/180] ground_truth H03/A1/s0 ok $0.019 9.4s
+[23/180] ground_truth H04/A0/s0 ok $0.017 6.3s
+[24/180] ground_truth H03/A1/s1 ok $0.020 7.6s
+[25/180] ground_truth H02/C/s1 ok $0.018 6.5s
+[26/180] ground_truth H03/C/s1 ok $0.019 6.8s
+[27/180] ground_truth H03/A2/s0 ok $0.018 6.4s
+[28/180] ground_truth H03/A2/s1 ok $0.018 6.1s
+[29/180] ground_truth H04/A0/s1 ok $0.017 6.3s
+[30/180] ground_truth H04/A2/s0 ok $0.017 5.9s
+[31/180] ground_truth H04/A2r/s0 ok $0.018 7.1s
+[32/180] ground_truth H03/A2r/s1 ok $0.019 8.1s
+[33/180] ground_truth H04/C/s0 ok $0.019 6.8s
+[34/180] ground_truth H04/A1/s1 ok $0.018 6.9s
+[35/180] ground_truth H05/A0/s0 ok $0.017 7.5s
+[36/180] ground_truth H04/C/s1 ok $0.019 6.5s
+[37/180] ground_truth H04/A2/s1 ok $0.017 5.8s
+[38/180] ground_truth H04/A1/s0 ok $0.018 7.1s
+[39/180] ground_truth H03/A0/s1 ok $0.019 6.9s
+[40/180] ground_truth H05/A2r/s0 ok $0.017 6.4s
+[41/180] ground_truth H05/A0/s1 ok $0.007 7.7s
+[42/180] ground_truth H03/C/s0 ok $0.019 6.8s
+[43/180] ground_truth H05/A1/s1 ok $0.019 6.9s
+[44/180] ground_truth H05/A1/s0 ok $0.018 7.7s
+[45/180] ground_truth H05/A2/s0 ok $0.018 6.9s
+[46/180] ground_truth H04/A2r/s1 ok $0.018 6.6s
+[47/180] ground_truth H06/A0/s0 ok $0.018 6.7s
+[48/180] ground_truth H05/A2r/s1 ok $0.017 6.1s
+[49/180] ground_truth H05/C/s0 ok $0.019 6.8s
+[50/180] ground_truth H06/A2r/s0 ok $0.018 7.3s
+[51/180] ground_truth H06/A1/s0 ok $0.018 6.9s
+[52/180] ground_truth H05/C/s1 ok $0.020 7.2s
+[53/180] ground_truth H06/A0/s1 ok $0.018 6.3s
+[54/180] ground_truth H06/A2/s0 ok $0.018 7.7s
+[55/180] ground_truth H06/A2r/s1 ok $0.018 6.5s
+[56/180] ground_truth H06/C/s1 ok $0.020 7.0s
+[57/180] ground_truth H06/A2/s1 ok $0.017 6.3s
+[58/180] ground_truth M01/A2r/s0 ok $0.016 5.9s
+[59/180] ground_truth H06/A1/s1 ok $0.019 6.7s
+[60/180] ground_truth H05/A2/s1 ok $0.018 6.9s
+[61/180] ground_truth M01/A0/s1 ok $0.016 5.9s
+[62/180] ground_truth M01/A0/s0 ok $0.006 6.7s
+[63/180] ground_truth M01/A1/s0 ok $0.017 6.6s
+[64/180] ground_truth M02/A0/s0 ok $0.016 6.5s
+[65/180] ground_truth M01/A2r/s1 ok $0.016 10.8s
+[66/180] ground_truth M01/A2/s0 ok $0.016 6.9s
+[67/180] ground_truth M01/A1/s1 ok $0.018 7.2s
+[68/180] ground_truth M02/A1/s0 ok $0.017 6.5s
+[69/180] ground_truth M01/A2/s1 ok $0.016 6.5s
+[70/180] ground_truth M02/A0/s1 ok $0.016 6.3s
+[71/180] ground_truth M02/A2/s0 ok $0.016 6.2s
+[72/180] ground_truth M01/C/s1 ok $0.019 7.3s
+[73/180] ground_truth M02/A2r/s0 ok $0.016 7.1s
+[74/180] ground_truth M02/A2/s1 ok $0.016 6.4s
+[75/180] ground_truth M01/C/s0 ok $0.019 6.4s
+[76/180] ground_truth M02/A2r/s1 ok $0.017 6.5s
+[77/180] ground_truth M02/C/s0 ok $0.017 6.3s
+[78/180] ground_truth M03/A0/s0 ok $0.016 7.3s
+[79/180] ground_truth H06/C/s0 ok $0.019 6.4s
+[80/180] ground_truth M03/A0/s1 ok $0.016 6.9s
+[81/180] ground_truth M02/A1/s1 ok $0.017 7.0s
+[82/180] ground_truth M02/C/s1 ok $0.017 6.6s
+[83/180] ground_truth M03/A1/s0 ok $0.016 7.0s
+[84/180] ground_truth M03/A2/s0 ok $0.015 6.1s
+[85/180] ground_truth M03/C/s0 ok $0.017 6.9s
+[86/180] ground_truth M03/A2r/s0 ok $0.016 7.1s
+[87/180] ground_truth M03/C/s1 ok $0.019 8.3s
+[88/180] ground_truth M04/A0/s0 ok $0.015 5.8s
+[89/180] ground_truth M04/A2r/s0 ok $0.016 6.8s
+[90/180] ground_truth M03/A2/s1 ok $0.015 6.2s
+[91/180] ground_truth M04/A2/s0 ok $0.016 6.4s
+[92/180] ground_truth M03/A2r/s1 ok $0.016 6.8s
+[93/180] ground_truth M03/A1/s1 ok $0.017 7.1s
+[94/180] ground_truth M04/A2r/s1 ok $0.017 7.1s
+[95/180] ground_truth M04/A0/s1 ok $0.016 6.4s
+[96/180] ground_truth M04/A2/s1 ok $0.017 6.0s
+[97/180] ground_truth M05/A0/s0 ok $0.017 7.1s
+[98/180] ground_truth M04/C/s1 ok $0.018 6.7s
+[99/180] ground_truth M05/A2r/s0 ok $0.016 7.0s
+[100/180] ground_truth M04/A1/s1 ok $0.018 7.9s
+[101/180] ground_truth M05/A1/s0 ok $0.017 6.9s
+[102/180] ground_truth M05/C/s0 ok $0.016 7.7s
+[103/180] ground_truth M04/C/s0 ok $0.018 6.4s
+[104/180] ground_truth M04/A1/s0 ok $0.018 7.2s
+[105/180] ground_truth M05/A2r/s1 ok $0.016 6.9s
+[106/180] ground_truth M05/C/s1 ok $0.017 6.2s
+[107/180] ground_truth M05/A0/s1 ok $0.016 6.1s
+[108/180] ground_truth M06/A1/s0 ok $0.017 7.0s
+[109/180] ground_truth M05/A2/s0 ok $0.017 8.2s
+[110/180] ground_truth M05/A2/s1 ok $0.017 6.9s
+[111/180] ground_truth M06/A1/s1 ok $0.017 6.5s
+[112/180] ground_truth M06/A2/s0 ok $0.016 9.3s
+[113/180] ground_truth M06/A2r/s1 ok $0.017 6.9s
+[114/180] ground_truth M06/A0/s1 ok $0.019 7.1s
+[115/180] ground_truth M06/A2/s1 ok $0.016 6.5s
+[116/180] ground_truth M06/A2r/s0 ok $0.016 6.6s
+[117/180] ground_truth M05/A1/s1 ok $0.017 6.7s
+[118/180] ground_truth S01/A2/s0 ok $0.017 7.0s
+[119/180] ground_truth M06/A0/s0 ok $0.018 5.9s
+[120/180] ground_truth S01/A1/s0 ok $0.022 11.1s
+[121/180] ground_truth M06/C/s1 ok $0.017 6.6s
+[122/180] ground_truth S01/A0/s0 ok $0.016 7.4s
+[123/180] ground_truth S01/A2r/s1 ok $0.016 6.1s
+[124/180] ground_truth S01/A2r/s0 ok $0.017 6.9s
+[125/180] ground_truth S01/C/s1 ok $0.017 6.4s
+[126/180] ground_truth S02/A0/s0 ok $0.015 6.9s
+[127/180] ground_truth M06/C/s0 ok $0.017 6.8s
+[128/180] ground_truth S02/A2r/s0 ok $0.014 6.6s
+[129/180] ground_truth S02/A0/s1 ok $0.015 6.2s
+[130/180] ground_truth S01/A2/s1 ok $0.026 15.4s
+[131/180] ground_truth S01/A0/s1 ok $0.016 6.3s
+[132/180] ground_truth S02/C/s0 ok $0.017 11.6s
+[133/180] ground_truth S02/A2/s1 ok $0.014 6.8s
+[134/180] ground_truth S03/A0/s0 ok $0.014 6.3s
+[135/180] ground_truth S02/A2r/s1 ok $0.016 6.5s
+[136/180] ground_truth S01/A1/s1 ok $0.016 6.2s
+[137/180] ground_truth S02/A1/s1 ok $0.027 17.6s
+[138/180] ground_truth S02/C/s1 ok $0.016 6.8s
+[139/180] ground_truth S03/A2r/s0 ok $0.015 6.6s
+[140/180] ground_truth S01/C/s0 ok $0.018 7.0s
+[141/180] ground_truth S02/A1/s0 ok $0.016 6.7s
+[142/180] ground_truth S02/A2/s0 ok $0.016 8.2s
+[143/180] ground_truth S03/A0/s1 ok $0.015 6.3s
+[144/180] ground_truth S03/A2r/s1 ok $0.015 6.2s
+[145/180] ground_truth S03/A1/s1 ok $0.016 6.4s
+[146/180] ground_truth S03/A2/s0 ok $0.016 7.1s
+[147/180] ground_truth S04/A2r/s0 ok $0.014 6.7s
+[148/180] ground_truth S03/A1/s0 ok $0.018 7.1s
+[149/180] ground_truth S03/C/s1 ok $0.017 7.1s
+[150/180] ground_truth S04/A2/s0 ok $0.015 7.3s
+[151/180] ground_truth S03/A2/s1 ok $0.015 6.1s
+[152/180] ground_truth S04/A0/s1 ok $0.016 6.7s
+[153/180] ground_truth S04/A2r/s1 ok $0.006 6.9s
+[154/180] ground_truth S05/A0/s0 ok $0.014 6.1s
+[155/180] ground_truth S04/A2/s1 ok $0.006 6.3s
+[156/180] ground_truth S04/A0/s0 ok $0.016 6.2s
+[157/180] ground_truth S05/A2r/s0 ok $0.015 7.3s
+[158/180] ground_truth S05/A1/s0 ok $0.015 9.5s
+[159/180] ground_truth S05/A0/s1 ok $0.005 5.7s
+[160/180] ground_truth S05/A2/s0 ok $0.015 6.1s
+[161/180] ground_truth S05/C/s0 ok $0.017 6.5s
+[162/180] ground_truth S05/A2r/s1 ok $0.015 6.8s
+[163/180] ground_truth S04/A1/s1 ok $0.016 7.2s
+[164/180] ground_truth S04/A1/s0 ok $0.015 6.2s
+[165/180] ground_truth S05/A2/s1 ok $0.015 6.5s
+[166/180] ground_truth S06/A1/s0 ok $0.017 7.0s
+[167/180] ground_truth S05/C/s1 ok $0.017 7.3s
+[168/180] ground_truth S06/A2r/s0 ok $0.016 7.4s
+[169/180] ground_truth S06/A0/s0 ok $0.015 7.0s
+[170/180] ground_truth S04/C/s1 ok $0.017 6.7s
+[171/180] ground_truth S05/A1/s1 ok $0.017 6.8s
+[172/180] ground_truth S06/C/s0 ok $0.016 6.6s
+[173/180] ground_truth S06/A0/s1 ok $0.015 7.0s
+[174/180] ground_truth S04/C/s0 ok $0.018 7.6s
+[175/180] ground_truth S03/C/s0 ok $0.018 7.0s
+[176/180] ground_truth S06/A2r/s1 ok $0.021 12.1s
+[177/180] ground_truth S06/A2/s0 ok $0.015 6.7s
+[178/180] ground_truth S06/A2/s1 ok $0.015 6.7s
+[179/180] ground_truth S06/A1/s1 ok $0.017 6.7s
+[180/180] ground_truth S06/C/s1 ok $0.017 7.3s
+[gt] wrote 180 record(s) -> results\g3\ground_truth_scores.jsonl  (errors: 0, cancelled: 0, degenerate auto-0: 0, skipped for missing ground truth: 0)
+[gt]   concurrency: 4, wall 319.2s
+-> score exit 0  (180 rows)
+=== G3 COMPLETE ===

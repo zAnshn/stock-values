@@ -1,0 +1,16 @@
+{
+ "id": "L056",
+ "domain": "water utility",
+ "case_text": "AquaServe, a water utility company, is facing a critical decision regarding the replacement of its aging water treatment plant. The current plant is nearing the end of its lifespan, and the company needs to decide whether to invest in a new, more efficient plant or to upgrade the existing one. The decision must be made by the end of the month, as the plant's condition is deteriorating rapidly and any further delay could lead to a complete shutdown, resulting in a loss of $1.2 million per day.\n\nThe company's engineering team, led by John Lee, estimates that upgrading the existing plant would cost around $15 million and take approximately 6 months to complete. On the other hand, the finance team, led by Emily Patel, forecasts that building a new plant would cost around $25 million, but would take only 3 months to complete and would increase the plant's efficiency by 20%. However, Emily's team also warns that the new plant would require significant changes to the company's operations, which could lead to unforeseen challenges.\n\nAquaServe has replaced a similar plant before, about 5 years ago, when they upgraded their wastewater treatment facility. The project was completed on time and within budget, but the company has since faced increased regulatory scrutiny, particularly after the recent introduction of stricter water quality standards by the Environmental Protection Agency.\n\nThe decision is further complicated by the fact that AquaServe's main competitor, HydroCorp, recently announced plans to build a new, state-of-the-art water treatment plant, which could potentially attract some of AquaServe's customers. John and Emily have fundamentally different views on the best course of action, with John emphasizing the cost savings of upgrading the existing plant and Emily pushing for the long-term benefits of a new, more efficient plant.\n\nAs the deadline for the decision approaches, the company's management team must weigh the competing estimates and forecasts, and consider the potential risks and benefits of each option. Should AquaServe upgrade its existing water treatment plant or invest in a new, more efficient one?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": true,
+  "counterparty": false,
+  "recovery": false,
+  "precedent": true,
+  "shock": true,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

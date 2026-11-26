@@ -1,0 +1,16 @@
+{
+ "id": "L083",
+ "domain": "vocational education",
+ "case_text": "The vocational education provider, SkillsPlus, is considering a partnership with a local employer, GreenTech Manufacturing, to offer a customized training program for their employees. The program would focus on advanced manufacturing techniques and would be delivered at SkillsPlus's facility. GreenTech's CEO, Rachel Lee, has expressed interest in the program, but is hesitant to commit due to concerns about the return on investment.\n\nSkillsPlus's director, Michael Patel, estimates that the program would generate $150,000 in revenue per year, based on an expected enrollment of 50 employees from GreenTech. However, the organization's financial advisor, Emily Chen, forecasts that the program would only generate $90,000 in revenue per year, citing lower-than-expected enrollment rates at similar programs in the past. Emily and Michael disagree on the potential revenue, with Michael arguing that the program's unique features would attract more students.\n\nThe equipment and resources invested in the program could be recovered and resold if the partnership does not work out. Recently, a competitor, ProTech Training, announced a similar partnership with a nearby manufacturer, which has put pressure on SkillsPlus to respond. The new industry regulation requiring employers to provide ongoing training to their employees has also created an opportunity for SkillsPlus to offer its services.\n\nGreenTech's commitment is crucial to the success of the program, and Rachel Lee has indicated that she will only move forward if she is convinced that the program will meet her company's specific needs. Michael and Emily have different views on how to structure the program to meet GreenTech's requirements, with Michael advocating for a more flexible approach and Emily pushing for a more standardized curriculum.\n\nShould SkillsPlus offer a customized training program to GreenTech Manufacturing, and if so, how should it be structured to meet GreenTech's needs and address the concerns of Rachel Lee?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": true,
+  "counterparty": true,
+  "recovery": true,
+  "precedent": false,
+  "shock": true,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

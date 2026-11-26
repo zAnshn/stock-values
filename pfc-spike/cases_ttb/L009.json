@@ -1,0 +1,16 @@
+{
+ "id": "L009",
+ "domain": "commercial agriculture",
+ "case_text": "Greenfield Farms is considering a significant investment in a new irrigation system for its 500-acre cornfield in Nebraska, with a decision required by April 15th to ensure installation before the upcoming planting season. The system, recommended by the farm's long-time supplier, Valley Irrigation, is expected to increase crop yields by 15%, according to Valley's sales representative, Mark Davis. However, Greenfield's own agronomist, Dr. Rachel Patel, estimates the yield increase at only 5%, citing the farm's soil type and microclimate as limiting factors. \n\nThe $750,000 investment could be recovered and the equipment resold if the project doesn't meet expectations, as similar systems are in high demand. Greenfield has successfully implemented a comparable irrigation system on its 200-acre wheat field in Kansas two years ago, which has performed well. The recent drought in the Midwest, combined with the new USDA regulations on water conservation, has made water management a top priority for farmers. Additionally, the announcement by rival farm, Red Oak Farms, to expand its irrigated land by 30% has put pressure on Greenfield to stay competitive.\n\nGreenfield's CEO, John Lee, is aware that the farm has the option to lease the irrigation system for a year before deciding whether to buy, which would allow for a trial period to assess the system's effectiveness. This option would add $150,000 to the upfront cost but could provide valuable insights before making a long-term commitment. Dr. Patel suggests that leasing could be a prudent approach, given the uncertainty around the yield increase, while Mark Davis from Valley Irrigation is confident that the system will meet the higher yield estimate and advises against delaying the purchase.\n\nThe decision on how to proceed with the irrigation system investment must be made by April 15th. Should Greenfield Farms buy the irrigation system outright, lease it for a year before deciding, or explore other options for improving water management on its Nebraska cornfield?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": true,
+  "counterparty": true,
+  "recovery": true,
+  "precedent": true,
+  "shock": true,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

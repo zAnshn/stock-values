@@ -1,0 +1,16 @@
+{
+ "id": "L037",
+ "domain": "regional logistics",
+ "case_text": "Regional Logistics Inc. is considering expanding its warehouse capacity in the Midwest by leasing a new facility. The company has done something comparable before, having successfully expanded its operations in the Northeast two years ago. The new lease would require an upfront investment of $500,000 to cover security deposits and initial setup costs. If the expansion fails to generate sufficient revenue, the company estimates it would lose $200,000. \n\nThe lease agreement needs to be signed by October 15th to ensure timely occupancy and avoid delays in serving the growing customer base. John Lee, the CEO, is in favor of the expansion, citing the increasing demand for logistics services in the region. He believes that the new facility would enable the company to better serve its existing customers and attract new ones. \n\nOn the other hand, Emily Patel, the CFO, is more cautious. She points out that while the company has expanded successfully in the past, the Midwest market is more competitive, and there are no guarantees of success. She suggests that the company should focus on optimizing its existing operations before investing in new capacity. \n\nThe company's operations team, led by Michael Kim, has already identified a suitable location for the new facility and has estimated the necessary investment and potential returns. According to their analysis, the new facility would generate an additional $1.2 million in revenue per year, with operating costs of $800,000. \n\nJohn Lee and Emily Patel have discussed the proposal with the board, and now it's time to make a decision. The board needs to decide whether to proceed with the lease agreement by October 15th. Should Regional Logistics Inc. sign the lease agreement and expand its warehouse capacity in the Midwest?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": false,
+  "counterparty": false,
+  "recovery": false,
+  "precedent": true,
+  "shock": false,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

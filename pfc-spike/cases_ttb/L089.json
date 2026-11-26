@@ -1,0 +1,16 @@
+{
+ "id": "L089",
+ "domain": "hotel group operations",
+ "case_text": "The hotel group, Azure Hospitality, is facing a challenging situation with its recently launched loyalty program, Azure Rewards. The program was designed to increase customer retention and drive revenue growth, but its adoption has been slower than expected. The group's CEO, Rachel Lee, is considering two different strategies to boost the program's performance. \n\nThe first option is to invest $1.2 million in a targeted marketing campaign, which would focus on promoting the program's benefits to existing customers. The group's marketing director, Michael Patel, estimates that this campaign would increase program enrollment by 20% and drive an additional $3 million in revenue over the next year. However, the group's financial controller, Emily Chen, is skeptical about the campaign's effectiveness and estimates that it would only increase enrollment by 10% and drive an additional $1.5 million in revenue.\n\nThe recent launch of a similar loyalty program by competitor, Golden Hotels, has put additional pressure on Azure Hospitality to act quickly. Golden Hotels' program has been heavily promoted and has already attracted a significant number of customers. If Azure Hospitality fails to improve its program's performance, it risks losing $2.5 million in revenue over the next year.\n\nThe group's operations director, David Kim, suggests an alternative strategy, which would involve partnering with a third-party loyalty program provider to offer more competitive rewards and benefits. He estimates that this partnership would increase program enrollment by 30% and drive an additional $4 million in revenue over the next year. However, this option would require significant changes to the program's infrastructure and would likely involve higher operational costs.\n\nRachel Lee must now decide whether to invest in the marketing campaign, pursue the partnership with the third-party provider, or explore other options. What should she do?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": true,
+  "counterparty": false,
+  "recovery": false,
+  "precedent": false,
+  "shock": true,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

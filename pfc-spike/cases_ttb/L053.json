@@ -1,0 +1,16 @@
+{
+ "id": "L053",
+ "domain": "hotel group operations",
+ "case_text": "The Azure Hotel Group is considering a proposal to invest $1.2 million in renovating its flagship property in downtown Manhattan, with the goal of attracting more high-end business clients. The renovation would need to be completed by January 15th, in time for the annual industry conference, which typically generates significant revenue for the hotel. If the renovation is not completed on time, the hotel stands to lose $750,000 in potential revenue.\n\nThe proposal has been put forth by the hotel's general manager, Rachel Lee, who believes that the renovation is necessary to stay competitive in the market. However, the group's CFO, Michael Patel, is hesitant to approve the investment, citing concerns about the potential return on investment. He notes that the hotel's current occupancy rates are already high, and that the renovation may not generate enough additional revenue to justify the cost.\n\nThe renovation plan includes updating the hotel's lobby, restaurants, and meeting spaces, as well as installing new energy-efficient systems. The contractor, Smith Construction, has agreed to complete the work within the required timeframe, but only if the contract is signed by November 1st. If the Azure Hotel Group decides not to proceed with the renovation, the $1.2 million investment could be recovered and redeployed in other areas of the business, such as marketing or staff training.\n\nRachel and Michael have differing views on the proposal, with Rachel emphasizing the importance of staying competitive and Michael focusing on the potential financial risks. The decision ultimately rests with the hotel group's CEO, Emily Chen, who must weigh the potential benefits of the renovation against the potential costs. If the renovation fails to generate sufficient additional revenue, the hotel group could resell the newly installed equipment or redeploy the staff trained to work with the new systems.\n\nThe deadline for making a decision is October 25th, and Emily must consider the views of her team members, as well as the potential risks and benefits of the proposal. Should she approve the $1.2 million investment in renovating the flagship property, or explore alternative options for attracting high-end business clients?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": false,
+  "counterparty": true,
+  "recovery": true,
+  "precedent": false,
+  "shock": false,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

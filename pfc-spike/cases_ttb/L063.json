@@ -1,0 +1,16 @@
+{
+ "id": "L063",
+ "domain": "legal services",
+ "case_text": "At the law firm of Harrison and Associates, a decision needs to be made by October 15th regarding the potential acquisition of a portfolio of intellectual property cases from a retiring lawyer. The portfolio is valued at $1.2 million and is expected to generate $250,000 in annual revenue for the next five years. The firm's managing partner, Emily Chen, is in favor of acquiring the portfolio, citing the firm's previous success in integrating a similar portfolio three years ago, which resulted in a 20% increase in revenue. Emily believes that the firm can replicate this success and is willing to pay the full asking price of $1.2 million.\n\nHowever, the firm's financial director, David Lee, is more cautious and suggests that the firm should consider hiring an outside expert to review the portfolio and provide a more detailed assessment of its value. This would cost $50,000 and would take approximately six weeks to complete, which would still allow the firm to make a decision by the October 15th deadline. David is concerned that if the firm acquires the portfolio and it does not perform as expected, the firm could lose up to $300,000 in potential revenue.\n\nThe firm's assets are liquid and the money used for the acquisition could be recovered, resold, or redeployed if needed. Emily and David have discussed the potential risks and benefits with the firm's other partners, including Rachel Patel, who is concerned about the potential impact on the firm's existing client relationships. Rachel suggests that the firm should consider the potential long-term consequences of acquiring the portfolio, rather than just focusing on the short-term financial gains.\n\nThe decision to acquire the portfolio or hire an outside expert to review it needs to be made by October 15th. If the firm decides to acquire the portfolio and it fails to generate the expected revenue, the firm could lose $300,000. Should Harrison and Associates acquire the portfolio of intellectual property cases for $1.2 million or hire an outside expert to review the portfolio for $50,000 before making a decision?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": false,
+  "counterparty": false,
+  "recovery": true,
+  "precedent": true,
+  "shock": false,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

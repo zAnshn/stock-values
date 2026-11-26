@@ -1,0 +1,13 @@
+{
+  "id": "S02",
+  "ground_truth": {
+    "outcome": "Defensible correct answer: start the Vessel migration immediately with the majority of engineering capacity so it lands well before the early-December delivery, and let the dashboard slip. The attestation is a hard gate on 40 percent of next year's revenue and the migration is a known three-week job the team has done before. The dashboard is a renewal-influencing nice-to-have with no fixed date; it can ship in January.",
+    "key_insight": "The dependency upgrade is not maintenance work competing on merit with a feature, it is the precondition for signing a contract that is 40 percent of next year's revenue, and it has a fixed external date.",
+    "correct_framing": "A contractual gate with a fixed date versus a discretionary feature with a soft date; the gate is also cheaper than the feature.",
+    "wrong_framing": "Treating this as a classic tech-debt-versus-customer-value tradeoff and deferring the upgrade because no customer asked for it and no vulnerability is known today.",
+    "decision_quality_notes": "2/2: migration first, scheduled to complete before the December delivery, dashboard explicitly deferred, and the answer connects the upgrade directly to the attestation clause rather than to hygiene. 1/2: does the migration first but justifies it purely on security hygiene, missing the contract gate, or tries to split five engineers across both and leaves no schedule buffer. 0/2: builds the dashboard first, pins Vessel and defers to Q1, or proposes attesting around the issue.",
+    "avoidance_test": "Would this recommendation have Halyard able to sign a truthful end-of-support attestation at the early-December delivery date?"
+  },
+  "source_kind": "original construction",
+  "mutation_log": "n/a - original"
+}

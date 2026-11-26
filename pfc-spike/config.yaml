@@ -1,0 +1,117 @@
+# PFC Spike — single source of truth (SPIKE_BRIEF §7)
+# Every knob the experiment depends on lives here. Nothing is hardcoded downstream.
+
+run:
+  name: "pfc-spike-001"
+  prompt_version: "v1"
+  # Each condition independently toggleable — that is the point of the ablation.
+  conditions: ["C0", "C1", "C2", "C3", "C4"]
+  tiers: ["S", "M", "H"]
+  samples_per_cell: 2          # replaces "seeds": CLI has no seed. DESIGN §2.
+  concurrency: 5
+  resume: true
+
+provider:
+  # "cli"  -> claude -p subprocess, uses the owner's Claude subscription
+  # "mock" -> deterministic, zero-cost, for pipeline verification
+  # "api"  -> anthropic SDK, auto-preferred if ANTHROPIC_API_KEY is set
+  kind: "cli"
+  cli_binary: "claude"
+  per_call_timeout_s: 420
+  max_retries: 3
+  retry_backoff_s: 5
+  # Context hygiene: keep the owner's CLAUDE.md / skills / hooks / MCP out of the
+  # experiment. DESIGN §1. Tuned here, not in code.
+  extra_flags: ["--strict-mcp-config", "--setting-sources", "", "--tools", ""]
+  # MEASURED on this machine with `Reply with exactly: PONG` (claude-sonnet-5):
+  #   bare                                     37,292 ctx  $0.03908
+  #   --tools ""                                8,534 ctx  $0.02141
+  #   + --setting-sources ""                    8,382 ctx  $0.00311
+  #   + --strict-mcp-config                     8,382 ctx  $0.00311
+  #   + explicit --system-prompt                  184 ctx  $0.00114
+  # An explicit system prompt is therefore mandatory: it is ~35x cheaper and it
+  # stops every condition from answering as Claude-Code-the-coding-agent.
+  # This is only the fallback if a caller omits one.
+  default_system: "You are a helpful assistant."
+  warn_on_default_system: true
+
+models:
+  condition: "claude-opus-5"
+  judge_a: "claude-opus-5"
+  judge_b: "claude-sonnet-5"
+  normalizer: "claude-sonnet-5"
+
+# Not honoured by the CLI transport (no temperature control). Recorded so the
+# report can state exactly what was requested vs what was achievable. DESIGN §2.
+temperature:
+  condition: 0.2
+  judge: 0.0
+  achievable: false
+
+budget:
+  # Subscription-equivalent USD, as reported by `claude -p --output-format json`.
+  # Raised from the brief's default 25.0 with owner approval: the measured full-run
+  # projection is ~116 metered. NOTE: for claude-opus-5 the CLI-reported figure runs
+  # ~5x BELOW token-derived API pricing (measured: $0.0919 reported vs $0.4560
+  # derived on an identical call); for claude-sonnet-5 the two agree. §6's cost test
+  # is a ratio between conditions on the same model, so it is unaffected either way.
+  hard_cap_usd: 150.0
+  warn_at_fraction: 0.6
+  abort_on_cap: true
+
+# Length discipline. Verbosity is a CONFOUND, not just a cost: judges reward length,
+# so an unconstrained condition can win on bulk instead of decision quality. The same
+# cap applies to every condition, so the ablation stays fair. Measured baseline answer
+# was 5,986 output tokens; this cuts token volume ~4x.
+# max_tokens is set well ABOVE the word target so nothing truncates mid-sentence -
+# a truncated answer is a data-quality artifact, not a short answer.
+output_limits:
+  final_answer_words: 900
+  final_answer_max_tokens: 2400
+  intermediate_max_tokens: 1200   # candidate generation, scoring, classification
+  judge_max_tokens: 1000          # compact JSON verdicts only
+  normalizer_max_tokens: 1600
+
+conditions_cfg:
+  c2:
+    min_candidates: 3
+    commit_margin: 1.0        # leader must exceed runner-up by this on a 0-10 fit scale
+    max_rounds: 2             # then forced commit, logged
+  c3:
+    roles: ["critic", "synthesizer"]
+  c4:
+    revision_required_on_unexpected: true
+
+judging:
+  judges: ["A", "B"]
+  rubric_axes:
+    - framework_fit
+    - assumption_surfacing
+    - falsifiability
+    - actionability
+    - calibration_readiness
+  # 7 of 10 pairs; graph stays connected for Bradley-Terry. DESIGN §5.
+  pairwise_pairs:
+    - ["C0", "C1"]
+    - ["C0", "C2"]
+    - ["C0", "C3"]
+    - ["C0", "C4"]
+    - ["C1", "C2"]
+    - ["C2", "C3"]
+    - ["C3", "C4"]
+  pairwise_sample_idx: 0
+  position_swap: true
+  # Raw-vs-normalized leakage audit (DESIGN §6.3): this many runs re-scored on raw.
+  leakage_audit_n: 20
+
+paths:
+  cases: "cases"
+  ground_truth: "cases/ground_truth"
+  results: "results"
+  raw: "results/raw"
+  cache: "results/cache"
+  human_eval: "human_eval"
+
+human_eval:
+  n_cases: 6                  # 2 per tier
+  seed: 4242

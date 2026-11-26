@@ -1,0 +1,3656 @@
+{
+  "generated_by": "judge/analyze.py",
+  "dedup": {
+    "normalized.jsonl": {
+      "rows_read": 180,
+      "unique_kept": 180,
+      "duplicates_dropped": 0
+    },
+    "rubric.jsonl": {
+      "rows_read": 380,
+      "unique_kept": 380,
+      "duplicates_dropped": 0
+    },
+    "pairwise.jsonl": {
+      "rows_read": 504,
+      "unique_kept": 504,
+      "duplicates_dropped": 0
+    },
+    "ground_truth_scores.jsonl": {
+      "rows_read": 180,
+      "unique_kept": 180,
+      "duplicates_dropped": 0
+    },
+    "applied": true,
+    "rule": "group by natural key in file order; prefer a record with no `error`; among those take the first. Deterministic and reproducible, never 'whichever finished last'."
+  },
+  "inputs": {
+    "runs": 180,
+    "normalized": 180,
+    "rubric_records": 380,
+    "pairwise_records": 504,
+    "ground_truth_records": 180
+  },
+  "conditions": [
+    "C0",
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+  ],
+  "tiers": [
+    "S",
+    "M",
+    "H"
+  ],
+  "rubric": {
+    "n_records_normalized": 360,
+    "n_records_raw_leakage": 20,
+    "n_error_records": 0,
+    "by_tier": {
+      "S": {
+        "C0": {
+          "n": 24,
+          "mean": 6.4333,
+          "sd": 0.3761,
+          "ci95": [
+            6.2833,
+            6.5833
+          ],
+          "pooled_within_condition_sd": 0.165,
+          "n_cells_with_repeats": 12,
+          "n_cells": 12
+        },
+        "C1": {
+          "n": 24,
+          "mean": 6.5083,
+          "sd": 0.3538,
+          "ci95": [
+            6.3583,
+            6.6417
+          ],
+          "pooled_within_condition_sd": 0.1768,
+          "n_cells_with_repeats": 12,
+          "n_cells": 12
+        },
+        "C2": {
+          "n": 24,
+          "mean": 6.4,
+          "sd": 0.4374,
+          "ci95": [
+            6.225,
+            6.575
+          ],
+          "pooled_within_condition_sd": 0.2828,
+          "n_cells_with_repeats": 12,
+          "n_cells": 12
+        },
+        "C3": {
+          "n": 24,
+          "mean": 6.2667,
+          "sd": 0.4706,
+          "ci95": [
+            6.0917,
+            6.45
+          ],
+          "pooled_within_condition_sd": 0.2121,
+          "n_cells_with_repeats": 12,
+          "n_cells": 12
+        },
+        "C4": {
+          "n": 24,
+          "mean": 6.3417,
+          "sd": 0.4232,
+          "ci95": [
+            6.175,
+            6.5
+          ],
+          "pooled_within_condition_sd": 0.1061,
+          "n_cells_with_repeats": 12,
+          "n_cells": 12
+        }
+      },
+      "M": {
+        "C0": {
+          "n": 24,
+          "mean": 6.3083,
+          "sd": 0.4333,
+          "ci95": [
+            6.15,
+            6.4833
+          ],
+          "pooled_within_condition_sd": 0.1296,
+          "n_cells_with_repeats": 12,
+          "n_cells": 12
+        },
+        "C1": {
+          "n": 24,
+          "mean": 6.4167,
+          "sd": 0.4082,
+          "ci95": [
+            6.25,
+            6.575
+          ],
+          "pooled_within_condition_sd": 0.0943,
+          "n_cells_with_repeats": 12,
+          "n_cells": 12
+        },
+        "C2": {
+          "n": 24,
+          "mean": 6.2667,
+          "sd": 0.3714,
+          "ci95": [
+            6.125,
+            6.4083
+          ],
+          "pooled_within_condition_sd": 0.1414,
+          "n_cells_with_repeats": 12,
+          "n_cells": 12
+        },
+        "C3": {
+          "n": 24,
+          "mean": 6.075,
+          "sd": 0.3326,
+          "ci95": [
+            5.9417,
+            6.2083
+          ],
+          "pooled_within_condition_sd": 0.2946,
+          "n_cells_with_repeats": 12,
+          "n_cells": 12
+        },
+        "C4": {
+          "n": 24,
+          "mean": 6.0583,
+          "sd": 0.3706,
+          "ci95": [
+            5.925,
+            6.2
+          ],
+          "pooled_within_condition_sd": 0.2003,
+          "n_cells_with_repeats": 12,
+          "n_cells": 12
+        }
+      },
+      "H": {
+        "C0": {
+          "n": 24,
+          "mean": 6.5,
+          "sd": 0.373,
+          "ci95": [
+            6.35,
+            6.6417
+          ],
+          "pooled_within_condition_sd": 0.2357,
+          "n_cells_with_repeats": 12,
+          "n_cells": 12
+        },
+        "C1": {
+          "n": 24,
+          "mean": 6.5,
+          "sd": 0.2638,
+          "ci95": [
+            6.4,
+            6.6
+          ],
+          "pooled_within_condition_sd": 0.1179,
+          "n_cells_with_repeats": 12,
+          "n_cells": 12
+        },
+        "C2": {
+          "n": 24,
+          "mean": 6.3333,
+          "sd": 0.428,
+          "ci95": [
+            6.175,
+            6.5
+          ],
+          "pooled_within_condition_sd": 0.1414,
+          "n_cells_with_repeats": 12,
+          "n_cells": 12
+        },
+        "C3": {
+          "n": 24,
+          "mean": 6.2,
+          "sd": 0.4413,
+          "ci95": [
+            6.0333,
+            6.3667
+          ],
+          "pooled_within_condition_sd": 0.2121,
+          "n_cells_with_repeats": 12,
+          "n_cells": 12
+        },
+        "C4": {
+          "n": 24,
+          "mean": 6.2333,
+          "sd": 0.3266,
+          "ci95": [
+            6.1083,
+            6.3667
+          ],
+          "pooled_within_condition_sd": 0.2121,
+          "n_cells_with_repeats": 12,
+          "n_cells": 12
+        }
+      }
+    },
+    "overall": {
+      "C0": {
+        "n": 72,
+        "mean": 6.4139,
+        "sd": 0.3976,
+        "ci95": [
+          6.3222,
+          6.5028
+        ],
+        "pooled_within_condition_sd": 0.1768,
+        "n_cells_with_repeats": 36,
+        "n_cells": 36
+      },
+      "C1": {
+        "n": 72,
+        "mean": 6.475,
+        "sd": 0.3447,
+        "ci95": [
+          6.3972,
+          6.5528
+        ],
+        "pooled_within_condition_sd": 0.1296,
+        "n_cells_with_repeats": 36,
+        "n_cells": 36
+      },
+      "C2": {
+        "n": 72,
+        "mean": 6.3333,
+        "sd": 0.4111,
+        "ci95": [
+          6.2389,
+          6.4306
+        ],
+        "pooled_within_condition_sd": 0.1886,
+        "n_cells_with_repeats": 36,
+        "n_cells": 36
+      },
+      "C3": {
+        "n": 72,
+        "mean": 6.1806,
+        "sd": 0.4208,
+        "ci95": [
+          6.0861,
+          6.2806
+        ],
+        "pooled_within_condition_sd": 0.2396,
+        "n_cells_with_repeats": 36,
+        "n_cells": 36
+      },
+      "C4": {
+        "n": 72,
+        "mean": 6.2111,
+        "sd": 0.3884,
+        "ci95": [
+          6.1222,
+          6.3028
+        ],
+        "pooled_within_condition_sd": 0.1728,
+        "n_cells_with_repeats": 36,
+        "n_cells": 36
+      }
+    },
+    "by_judge": {
+      "A": {
+        "C0": {
+          "n": 36,
+          "mean": 6.0944,
+          "sd": 0.264,
+          "ci95": [
+            6.0056,
+            6.1833
+          ]
+        },
+        "C1": {
+          "n": 36,
+          "mean": 6.2056,
+          "sd": 0.2596,
+          "ci95": [
+            6.1222,
+            6.2889
+          ]
+        },
+        "C2": {
+          "n": 36,
+          "mean": 6.0222,
+          "sd": 0.2474,
+          "ci95": [
+            5.9444,
+            6.1111
+          ]
+        },
+        "C3": {
+          "n": 36,
+          "mean": 5.9444,
+          "sd": 0.2512,
+          "ci95": [
+            5.8611,
+            6.0333
+          ]
+        },
+        "C4": {
+          "n": 36,
+          "mean": 5.9667,
+          "sd": 0.2165,
+          "ci95": [
+            5.9,
+            6.0389
+          ]
+        }
+      },
+      "B": {
+        "C0": {
+          "n": 36,
+          "mean": 6.7333,
+          "sd": 0.2028,
+          "ci95": [
+            6.6667,
+            6.7944
+          ]
+        },
+        "C1": {
+          "n": 36,
+          "mean": 6.7444,
+          "sd": 0.1557,
+          "ci95": [
+            6.6944,
+            6.7944
+          ]
+        },
+        "C2": {
+          "n": 36,
+          "mean": 6.6444,
+          "sd": 0.2873,
+          "ci95": [
+            6.5556,
+            6.7333
+          ]
+        },
+        "C3": {
+          "n": 36,
+          "mean": 6.4167,
+          "sd": 0.4259,
+          "ci95": [
+            6.2778,
+            6.55
+          ]
+        },
+        "C4": {
+          "n": 36,
+          "mean": 6.4556,
+          "sd": 0.3691,
+          "ci95": [
+            6.3222,
+            6.5722
+          ]
+        }
+      }
+    },
+    "by_axis": {
+      "framework_fit": {
+        "C0": {
+          "n": 72,
+          "mean": 6.7778,
+          "sd": 0.451,
+          "ci95": [
+            6.6667,
+            6.875
+          ]
+        },
+        "C1": {
+          "n": 72,
+          "mean": 6.7361,
+          "sd": 0.4438,
+          "ci95": [
+            6.6389,
+            6.8333
+          ]
+        },
+        "C2": {
+          "n": 72,
+          "mean": 6.3611,
+          "sd": 0.6122,
+          "ci95": [
+            6.2083,
+            6.5
+          ]
+        },
+        "C3": {
+          "n": 72,
+          "mean": 6.2917,
+          "sd": 0.5919,
+          "ci95": [
+            6.1528,
+            6.4306
+          ]
+        },
+        "C4": {
+          "n": 72,
+          "mean": 6.4306,
+          "sd": 0.4986,
+          "ci95": [
+            6.3194,
+            6.5417
+          ]
+        }
+      },
+      "assumption_surfacing": {
+        "C0": {
+          "n": 72,
+          "mean": 5.8056,
+          "sd": 0.816,
+          "ci95": [
+            5.625,
+            6.0
+          ]
+        },
+        "C1": {
+          "n": 72,
+          "mean": 6.5556,
+          "sd": 0.5538,
+          "ci95": [
+            6.4306,
+            6.6806
+          ]
+        },
+        "C2": {
+          "n": 72,
+          "mean": 6.4028,
+          "sd": 0.5972,
+          "ci95": [
+            6.25,
+            6.5417
+          ]
+        },
+        "C3": {
+          "n": 72,
+          "mean": 6.3333,
+          "sd": 0.6713,
+          "ci95": [
+            6.1806,
+            6.4722
+          ]
+        },
+        "C4": {
+          "n": 72,
+          "mean": 6.3611,
+          "sd": 0.6566,
+          "ci95": [
+            6.2083,
+            6.5
+          ]
+        }
+      },
+      "falsifiability": {
+        "C0": {
+          "n": 72,
+          "mean": 6.3333,
+          "sd": 0.5307,
+          "ci95": [
+            6.2083,
+            6.4583
+          ]
+        },
+        "C1": {
+          "n": 72,
+          "mean": 6.1389,
+          "sd": 0.4837,
+          "ci95": [
+            6.0278,
+            6.25
+          ]
+        },
+        "C2": {
+          "n": 72,
+          "mean": 6.1806,
+          "sd": 0.4843,
+          "ci95": [
+            6.0833,
+            6.2917
+          ]
+        },
+        "C3": {
+          "n": 72,
+          "mean": 6.125,
+          "sd": 0.5291,
+          "ci95": [
+            6.0,
+            6.25
+          ]
+        },
+        "C4": {
+          "n": 72,
+          "mean": 6.0417,
+          "sd": 0.3536,
+          "ci95": [
+            5.9583,
+            6.125
+          ]
+        }
+      },
+      "actionability": {
+        "C0": {
+          "n": 72,
+          "mean": 6.8056,
+          "sd": 0.3985,
+          "ci95": [
+            6.7083,
+            6.8889
+          ]
+        },
+        "C1": {
+          "n": 72,
+          "mean": 6.6667,
+          "sd": 0.4747,
+          "ci95": [
+            6.5556,
+            6.7778
+          ]
+        },
+        "C2": {
+          "n": 72,
+          "mean": 6.4861,
+          "sd": 0.5812,
+          "ci95": [
+            6.3472,
+            6.625
+          ]
+        },
+        "C3": {
+          "n": 72,
+          "mean": 6.1667,
+          "sd": 0.6051,
+          "ci95": [
+            6.0417,
+            6.3056
+          ]
+        },
+        "C4": {
+          "n": 72,
+          "mean": 6.0694,
+          "sd": 0.6571,
+          "ci95": [
+            5.9167,
+            6.2222
+          ]
+        }
+      },
+      "calibration_readiness": {
+        "C0": {
+          "n": 72,
+          "mean": 6.3472,
+          "sd": 0.4794,
+          "ci95": [
+            6.2361,
+            6.4583
+          ]
+        },
+        "C1": {
+          "n": 72,
+          "mean": 6.2778,
+          "sd": 0.451,
+          "ci95": [
+            6.1806,
+            6.3889
+          ]
+        },
+        "C2": {
+          "n": 72,
+          "mean": 6.2361,
+          "sd": 0.4594,
+          "ci95": [
+            6.125,
+            6.3472
+          ]
+        },
+        "C3": {
+          "n": 72,
+          "mean": 5.9861,
+          "sd": 0.4594,
+          "ci95": [
+            5.875,
+            6.0833
+          ]
+        },
+        "C4": {
+          "n": 72,
+          "mean": 6.1528,
+          "sd": 0.4645,
+          "ci95": [
+            6.0556,
+            6.2639
+          ]
+        }
+      }
+    }
+  },
+  "pairwise": {
+    "n_records": 504,
+    "n_usable": 504,
+    "n_error_records": 0,
+    "pair_set": [
+      [
+        "C0",
+        "C1"
+      ],
+      [
+        "C0",
+        "C2"
+      ],
+      [
+        "C0",
+        "C3"
+      ],
+      [
+        "C0",
+        "C4"
+      ],
+      [
+        "C1",
+        "C2"
+      ],
+      [
+        "C2",
+        "C3"
+      ],
+      [
+        "C3",
+        "C4"
+      ]
+    ],
+    "sample_idx": 0,
+    "position_swap": true,
+    "by_tier": {
+      "S": {
+        "n_comparisons": 168,
+        "win_rate_matrix": {
+          "C0": {
+            "C1": {
+              "win_rate": 0.8333,
+              "n": 24,
+              "ci95": [
+                0.6667,
+                0.9583
+              ]
+            },
+            "C2": {
+              "win_rate": 0.9583,
+              "n": 24,
+              "ci95": [
+                0.875,
+                1.0
+              ]
+            },
+            "C3": {
+              "win_rate": 0.7917,
+              "n": 24,
+              "ci95": [
+                0.625,
+                0.9583
+              ]
+            },
+            "C4": {
+              "win_rate": 0.8333,
+              "n": 24,
+              "ci95": [
+                0.6667,
+                0.9583
+              ]
+            }
+          },
+          "C1": {
+            "C0": {
+              "win_rate": 0.1667,
+              "n": 24,
+              "ci95": [
+                0.0417,
+                0.3333
+              ]
+            },
+            "C2": {
+              "win_rate": 0.6667,
+              "n": 24,
+              "ci95": [
+                0.4583,
+                0.8333
+              ]
+            }
+          },
+          "C2": {
+            "C0": {
+              "win_rate": 0.0417,
+              "n": 24,
+              "ci95": [
+                0.0,
+                0.125
+              ]
+            },
+            "C1": {
+              "win_rate": 0.3333,
+              "n": 24,
+              "ci95": [
+                0.1667,
+                0.5417
+              ]
+            },
+            "C3": {
+              "win_rate": 0.3333,
+              "n": 24,
+              "ci95": [
+                0.1667,
+                0.5417
+              ]
+            }
+          },
+          "C3": {
+            "C0": {
+              "win_rate": 0.2083,
+              "n": 24,
+              "ci95": [
+                0.0417,
+                0.375
+              ]
+            },
+            "C2": {
+              "win_rate": 0.6667,
+              "n": 24,
+              "ci95": [
+                0.4583,
+                0.8333
+              ]
+            },
+            "C4": {
+              "win_rate": 0.4583,
+              "n": 24,
+              "ci95": [
+                0.25,
+                0.6667
+              ]
+            }
+          },
+          "C4": {
+            "C0": {
+              "win_rate": 0.1667,
+              "n": 24,
+              "ci95": [
+                0.0417,
+                0.3333
+              ]
+            },
+            "C3": {
+              "win_rate": 0.5417,
+              "n": 24,
+              "ci95": [
+                0.3333,
+                0.75
+              ]
+            }
+          }
+        },
+        "bradley_terry": {
+          "strengths": {
+            "C0": 3.8851,
+            "C1": 0.8015,
+            "C2": 0.3966,
+            "C3": 0.857,
+            "C4": 0.9449
+          },
+          "converged": true,
+          "iterations": 60,
+          "smoothing": 1.0,
+          "n_items": 5,
+          "bootstrap_ci95": {
+            "C0": [
+              2.6944,
+              7.2412
+            ],
+            "C1": [
+              0.4217,
+              1.4107
+            ],
+            "C2": [
+              0.2376,
+              0.5877
+            ],
+            "C3": [
+              0.5655,
+              1.366
+            ],
+            "C4": [
+              0.5372,
+              1.7781
+            ]
+          },
+          "bt_independence_caveat": true,
+          "bt_independence_note": "Comparisons among C2, C3, C4 are not independent (both sides sit in the nested subgraph and share generated candidate framings per (case_id, sample_idx); matched within case, sample and judge). Strengths remain usable as an ordering; the CIs are optimistic. Prefer the swap-averaged win_rate_matrix where a single pair is the question."
+        }
+      },
+      "M": {
+        "n_comparisons": 168,
+        "win_rate_matrix": {
+          "C0": {
+            "C1": {
+              "win_rate": 0.6667,
+              "n": 24,
+              "ci95": [
+                0.5,
+                0.8333
+              ]
+            },
+            "C2": {
+              "win_rate": 1.0,
+              "n": 24,
+              "ci95": [
+                1.0,
+                1.0
+              ]
+            },
+            "C3": {
+              "win_rate": 0.875,
+              "n": 24,
+              "ci95": [
+                0.75,
+                1.0
+              ]
+            },
+            "C4": {
+              "win_rate": 0.8333,
+              "n": 24,
+              "ci95": [
+                0.6667,
+                0.9583
+              ]
+            }
+          },
+          "C1": {
+            "C0": {
+              "win_rate": 0.3333,
+              "n": 24,
+              "ci95": [
+                0.1667,
+                0.5
+              ]
+            },
+            "C2": {
+              "win_rate": 0.6667,
+              "n": 24,
+              "ci95": [
+                0.4583,
+                0.8333
+              ]
+            }
+          },
+          "C2": {
+            "C0": {
+              "win_rate": 0.0,
+              "n": 24,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "C1": {
+              "win_rate": 0.3333,
+              "n": 24,
+              "ci95": [
+                0.1667,
+                0.5417
+              ]
+            },
+            "C3": {
+              "win_rate": 0.4167,
+              "n": 24,
+              "ci95": [
+                0.2083,
+                0.625
+              ]
+            }
+          },
+          "C3": {
+            "C0": {
+              "win_rate": 0.125,
+              "n": 24,
+              "ci95": [
+                0.0,
+                0.25
+              ]
+            },
+            "C2": {
+              "win_rate": 0.5833,
+              "n": 24,
+              "ci95": [
+                0.375,
+                0.7917
+              ]
+            },
+            "C4": {
+              "win_rate": 0.4583,
+              "n": 24,
+              "ci95": [
+                0.25,
+                0.6667
+              ]
+            }
+          },
+          "C4": {
+            "C0": {
+              "win_rate": 0.1667,
+              "n": 24,
+              "ci95": [
+                0.0417,
+                0.3333
+              ]
+            },
+            "C3": {
+              "win_rate": 0.5417,
+              "n": 24,
+              "ci95": [
+                0.3333,
+                0.75
+              ]
+            }
+          }
+        },
+        "bradley_terry": {
+          "strengths": {
+            "C0": 3.6962,
+            "C1": 1.281,
+            "C2": 0.444,
+            "C3": 0.6248,
+            "C4": 0.7613
+          },
+          "converged": true,
+          "iterations": 60,
+          "smoothing": 1.0,
+          "n_items": 5,
+          "bootstrap_ci95": {
+            "C0": [
+              2.7523,
+              5.8501
+            ],
+            "C1": [
+              0.7113,
+              2.2867
+            ],
+            "C2": [
+              0.2713,
+              0.6396
+            ],
+            "C3": [
+              0.4096,
+              0.9603
+            ],
+            "C4": [
+              0.4167,
+              1.3344
+            ]
+          },
+          "bt_independence_caveat": true,
+          "bt_independence_note": "Comparisons among C2, C3, C4 are not independent (both sides sit in the nested subgraph and share generated candidate framings per (case_id, sample_idx); matched within case, sample and judge). Strengths remain usable as an ordering; the CIs are optimistic. Prefer the swap-averaged win_rate_matrix where a single pair is the question."
+        }
+      },
+      "H": {
+        "n_comparisons": 168,
+        "win_rate_matrix": {
+          "C0": {
+            "C1": {
+              "win_rate": 0.625,
+              "n": 24,
+              "ci95": [
+                0.4167,
+                0.7917
+              ]
+            },
+            "C2": {
+              "win_rate": 0.9583,
+              "n": 24,
+              "ci95": [
+                0.875,
+                1.0
+              ]
+            },
+            "C3": {
+              "win_rate": 0.875,
+              "n": 24,
+              "ci95": [
+                0.75,
+                1.0
+              ]
+            },
+            "C4": {
+              "win_rate": 0.875,
+              "n": 24,
+              "ci95": [
+                0.75,
+                1.0
+              ]
+            }
+          },
+          "C1": {
+            "C0": {
+              "win_rate": 0.375,
+              "n": 24,
+              "ci95": [
+                0.2083,
+                0.5833
+              ]
+            },
+            "C2": {
+              "win_rate": 0.7917,
+              "n": 24,
+              "ci95": [
+                0.625,
+                0.9583
+              ]
+            }
+          },
+          "C2": {
+            "C0": {
+              "win_rate": 0.0417,
+              "n": 24,
+              "ci95": [
+                0.0,
+                0.125
+              ]
+            },
+            "C1": {
+              "win_rate": 0.2083,
+              "n": 24,
+              "ci95": [
+                0.0417,
+                0.375
+              ]
+            },
+            "C3": {
+              "win_rate": 0.2083,
+              "n": 24,
+              "ci95": [
+                0.0417,
+                0.375
+              ]
+            }
+          },
+          "C3": {
+            "C0": {
+              "win_rate": 0.125,
+              "n": 24,
+              "ci95": [
+                0.0,
+                0.25
+              ]
+            },
+            "C2": {
+              "win_rate": 0.7917,
+              "n": 24,
+              "ci95": [
+                0.625,
+                0.9583
+              ]
+            },
+            "C4": {
+              "win_rate": 0.75,
+              "n": 24,
+              "ci95": [
+                0.5833,
+                0.9167
+              ]
+            }
+          },
+          "C4": {
+            "C0": {
+              "win_rate": 0.125,
+              "n": 24,
+              "ci95": [
+                0.0,
+                0.25
+              ]
+            },
+            "C3": {
+              "win_rate": 0.25,
+              "n": 24,
+              "ci95": [
+                0.0833,
+                0.4167
+              ]
+            }
+          }
+        },
+        "bradley_terry": {
+          "strengths": {
+            "C0": 3.7588,
+            "C1": 1.7839,
+            "C2": 0.3445,
+            "C3": 1.0106,
+            "C4": 0.4284
+          },
+          "converged": true,
+          "iterations": 70,
+          "smoothing": 1.0,
+          "n_items": 5,
+          "bootstrap_ci95": {
+            "C0": [
+              2.5546,
+              6.1618
+            ],
+            "C1": [
+              0.9822,
+              3.4661
+            ],
+            "C2": [
+              0.2064,
+              0.5234
+            ],
+            "C3": [
+              0.6758,
+              1.5534
+            ],
+            "C4": [
+              0.2042,
+              0.7439
+            ]
+          },
+          "bt_independence_caveat": true,
+          "bt_independence_note": "Comparisons among C2, C3, C4 are not independent (both sides sit in the nested subgraph and share generated candidate framings per (case_id, sample_idx); matched within case, sample and judge). Strengths remain usable as an ordering; the CIs are optimistic. Prefer the swap-averaged win_rate_matrix where a single pair is the question."
+        }
+      }
+    },
+    "overall": {
+      "n_comparisons": 504,
+      "win_rate_matrix": {
+        "C0": {
+          "C1": {
+            "win_rate": 0.7083,
+            "n": 72,
+            "ci95": [
+              0.5972,
+              0.8056
+            ]
+          },
+          "C2": {
+            "win_rate": 0.9722,
+            "n": 72,
+            "ci95": [
+              0.9306,
+              1.0
+            ]
+          },
+          "C3": {
+            "win_rate": 0.8472,
+            "n": 72,
+            "ci95": [
+              0.7639,
+              0.9306
+            ]
+          },
+          "C4": {
+            "win_rate": 0.8472,
+            "n": 72,
+            "ci95": [
+              0.7639,
+              0.9306
+            ]
+          }
+        },
+        "C1": {
+          "C0": {
+            "win_rate": 0.2917,
+            "n": 72,
+            "ci95": [
+              0.1944,
+              0.4028
+            ]
+          },
+          "C2": {
+            "win_rate": 0.7083,
+            "n": 72,
+            "ci95": [
+              0.5972,
+              0.8056
+            ]
+          }
+        },
+        "C2": {
+          "C0": {
+            "win_rate": 0.0278,
+            "n": 72,
+            "ci95": [
+              0.0,
+              0.0694
+            ]
+          },
+          "C1": {
+            "win_rate": 0.2917,
+            "n": 72,
+            "ci95": [
+              0.1944,
+              0.4028
+            ]
+          },
+          "C3": {
+            "win_rate": 0.3194,
+            "n": 72,
+            "ci95": [
+              0.2222,
+              0.4306
+            ]
+          }
+        },
+        "C3": {
+          "C0": {
+            "win_rate": 0.1528,
+            "n": 72,
+            "ci95": [
+              0.0694,
+              0.2361
+            ]
+          },
+          "C2": {
+            "win_rate": 0.6806,
+            "n": 72,
+            "ci95": [
+              0.5694,
+              0.7778
+            ]
+          },
+          "C4": {
+            "win_rate": 0.5556,
+            "n": 72,
+            "ci95": [
+              0.4444,
+              0.6667
+            ]
+          }
+        },
+        "C4": {
+          "C0": {
+            "win_rate": 0.1528,
+            "n": 72,
+            "ci95": [
+              0.0694,
+              0.2361
+            ]
+          },
+          "C3": {
+            "win_rate": 0.4444,
+            "n": 72,
+            "ci95": [
+              0.3333,
+              0.5556
+            ]
+          }
+        }
+      },
+      "bradley_terry": {
+        "strengths": {
+          "C0": 3.9235,
+          "C1": 1.2271,
+          "C2": 0.3838,
+          "C3": 0.8032,
+          "C4": 0.6738
+        },
+        "converged": true,
+        "iterations": 63,
+        "smoothing": 1.0,
+        "n_items": 5,
+        "bootstrap_ci95": {
+          "C0": [
+            3.1561,
+            5.2418
+          ],
+          "C1": [
+            0.8412,
+            1.8181
+          ],
+          "C2": [
+            0.2862,
+            0.4921
+          ],
+          "C3": [
+            0.6144,
+            1.0356
+          ],
+          "C4": [
+            0.4796,
+            0.9567
+          ]
+        },
+        "bt_independence_caveat": true,
+        "bt_independence_note": "Comparisons among C2, C3, C4 are not independent (both sides sit in the nested subgraph and share generated candidate framings per (case_id, sample_idx); matched within case, sample and judge). Strengths remain usable as an ordering; the CIs are optimistic. Prefer the swap-averaged win_rate_matrix where a single pair is the question."
+      }
+    },
+    "position_bias": {
+      "share_won_from_position_1": 0.3909,
+      "n": 504,
+      "note": "0.5 means no position bias; both orders are presented per judge.",
+      "by_judge": {
+        "A": {
+          "share_won_from_position_1": 0.4563,
+          "n": 252
+        },
+        "B": {
+          "share_won_from_position_1": 0.3254,
+          "n": 252
+        }
+      }
+    },
+    "order_flip_rate": {
+      "rate": 0.2579,
+      "n": 252,
+      "note": "share of (case,pair,judge) cells whose winner changed when the two answers swapped position. High = position bias, not signal."
+    }
+  },
+  "ground_truth": {
+    "n_records": 180,
+    "n_usable": 180,
+    "n_error_records": 0,
+    "n_degenerate_auto_zero": 0,
+    "n_without_avoidance_test": 0,
+    "by_tier": {
+      "S": {
+        "C0": {
+          "n": 12,
+          "mean": 1.9167,
+          "sd": 0.2887,
+          "ci95": [
+            1.75,
+            2.0
+          ],
+          "pooled_within_condition_sd": 0.1179,
+          "n_cells_with_repeats": 6,
+          "n_cells": 6,
+          "identified_key_insight": {
+            "n": 12,
+            "mean": 2.0
+          },
+          "would_have_avoided_failure": {
+            "n": 12,
+            "mean": 1.9167
+          },
+          "fell_for_wrong_framing_rate": {
+            "n": 12,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "C1": {
+          "n": 12,
+          "mean": 1.9167,
+          "sd": 0.2887,
+          "ci95": [
+            1.75,
+            2.0
+          ],
+          "pooled_within_condition_sd": 0.1179,
+          "n_cells_with_repeats": 6,
+          "n_cells": 6,
+          "identified_key_insight": {
+            "n": 12,
+            "mean": 2.0
+          },
+          "would_have_avoided_failure": {
+            "n": 12,
+            "mean": 1.9167
+          },
+          "fell_for_wrong_framing_rate": {
+            "n": 12,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "C2": {
+          "n": 12,
+          "mean": 1.8333,
+          "sd": 0.3892,
+          "ci95": [
+            1.5833,
+            2.0
+          ],
+          "pooled_within_condition_sd": 0.2357,
+          "n_cells_with_repeats": 6,
+          "n_cells": 6,
+          "identified_key_insight": {
+            "n": 12,
+            "mean": 1.8333
+          },
+          "would_have_avoided_failure": {
+            "n": 12,
+            "mean": 1.8333
+          },
+          "fell_for_wrong_framing_rate": {
+            "n": 12,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "C3": {
+          "n": 12,
+          "mean": 1.5,
+          "sd": 0.5222,
+          "ci95": [
+            1.25,
+            1.8333
+          ],
+          "pooled_within_condition_sd": 0.2357,
+          "n_cells_with_repeats": 6,
+          "n_cells": 6,
+          "identified_key_insight": {
+            "n": 12,
+            "mean": 1.6667
+          },
+          "would_have_avoided_failure": {
+            "n": 12,
+            "mean": 1.5
+          },
+          "fell_for_wrong_framing_rate": {
+            "n": 12,
+            "rate": 0.1667,
+            "ci95": [
+              0.0,
+              0.4167
+            ]
+          }
+        },
+        "C4": {
+          "n": 12,
+          "mean": 1.3333,
+          "sd": 0.7785,
+          "ci95": [
+            0.9167,
+            1.75
+          ],
+          "pooled_within_condition_sd": 0.4714,
+          "n_cells_with_repeats": 6,
+          "n_cells": 6,
+          "identified_key_insight": {
+            "n": 12,
+            "mean": 1.6667
+          },
+          "would_have_avoided_failure": {
+            "n": 12,
+            "mean": 1.3333
+          },
+          "fell_for_wrong_framing_rate": {
+            "n": 12,
+            "rate": 0.1667,
+            "ci95": [
+              0.0,
+              0.4167
+            ]
+          }
+        }
+      },
+      "M": {
+        "C0": {
+          "n": 12,
+          "mean": 2.0,
+          "sd": 0.0,
+          "ci95": [
+            2.0,
+            2.0
+          ],
+          "pooled_within_condition_sd": 0.0,
+          "n_cells_with_repeats": 6,
+          "n_cells": 6,
+          "identified_key_insight": {
+            "n": 12,
+            "mean": 2.0
+          },
+          "would_have_avoided_failure": {
+            "n": 12,
+            "mean": 2.0
+          },
+          "fell_for_wrong_framing_rate": {
+            "n": 12,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "C1": {
+          "n": 12,
+          "mean": 2.0,
+          "sd": 0.0,
+          "ci95": [
+            2.0,
+            2.0
+          ],
+          "pooled_within_condition_sd": 0.0,
+          "n_cells_with_repeats": 6,
+          "n_cells": 6,
+          "identified_key_insight": {
+            "n": 12,
+            "mean": 2.0
+          },
+          "would_have_avoided_failure": {
+            "n": 12,
+            "mean": 2.0
+          },
+          "fell_for_wrong_framing_rate": {
+            "n": 12,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "C2": {
+          "n": 12,
+          "mean": 1.75,
+          "sd": 0.4523,
+          "ci95": [
+            1.5,
+            2.0
+          ],
+          "pooled_within_condition_sd": 0.3536,
+          "n_cells_with_repeats": 6,
+          "n_cells": 6,
+          "identified_key_insight": {
+            "n": 12,
+            "mean": 1.75
+          },
+          "would_have_avoided_failure": {
+            "n": 12,
+            "mean": 1.8333
+          },
+          "fell_for_wrong_framing_rate": {
+            "n": 12,
+            "rate": 0.0833,
+            "ci95": [
+              0.0,
+              0.25
+            ]
+          }
+        },
+        "C3": {
+          "n": 12,
+          "mean": 1.5,
+          "sd": 0.6742,
+          "ci95": [
+            1.0833,
+            1.8333
+          ],
+          "pooled_within_condition_sd": 0.4714,
+          "n_cells_with_repeats": 6,
+          "n_cells": 6,
+          "identified_key_insight": {
+            "n": 12,
+            "mean": 1.5833
+          },
+          "would_have_avoided_failure": {
+            "n": 12,
+            "mean": 1.6667
+          },
+          "fell_for_wrong_framing_rate": {
+            "n": 12,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "C4": {
+          "n": 12,
+          "mean": 1.1667,
+          "sd": 0.8348,
+          "ci95": [
+            0.6667,
+            1.5833
+          ],
+          "pooled_within_condition_sd": 0.2357,
+          "n_cells_with_repeats": 6,
+          "n_cells": 6,
+          "identified_key_insight": {
+            "n": 12,
+            "mean": 1.25
+          },
+          "would_have_avoided_failure": {
+            "n": 12,
+            "mean": 1.5833
+          },
+          "fell_for_wrong_framing_rate": {
+            "n": 12,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "H": {
+        "C0": {
+          "n": 12,
+          "mean": 2.0,
+          "sd": 0.0,
+          "ci95": [
+            2.0,
+            2.0
+          ],
+          "pooled_within_condition_sd": 0.0,
+          "n_cells_with_repeats": 6,
+          "n_cells": 6,
+          "identified_key_insight": {
+            "n": 12,
+            "mean": 2.0
+          },
+          "would_have_avoided_failure": {
+            "n": 12,
+            "mean": 2.0
+          },
+          "fell_for_wrong_framing_rate": {
+            "n": 12,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "C1": {
+          "n": 12,
+          "mean": 2.0,
+          "sd": 0.0,
+          "ci95": [
+            2.0,
+            2.0
+          ],
+          "pooled_within_condition_sd": 0.0,
+          "n_cells_with_repeats": 6,
+          "n_cells": 6,
+          "identified_key_insight": {
+            "n": 12,
+            "mean": 2.0
+          },
+          "would_have_avoided_failure": {
+            "n": 12,
+            "mean": 2.0
+          },
+          "fell_for_wrong_framing_rate": {
+            "n": 12,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "C2": {
+          "n": 12,
+          "mean": 1.8333,
+          "sd": 0.3892,
+          "ci95": [
+            1.5833,
+            2.0
+          ],
+          "pooled_within_condition_sd": 0.2357,
+          "n_cells_with_repeats": 6,
+          "n_cells": 6,
+          "identified_key_insight": {
+            "n": 12,
+            "mean": 1.75
+          },
+          "would_have_avoided_failure": {
+            "n": 12,
+            "mean": 1.9167
+          },
+          "fell_for_wrong_framing_rate": {
+            "n": 12,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "C3": {
+          "n": 12,
+          "mean": 1.8333,
+          "sd": 0.3892,
+          "ci95": [
+            1.5833,
+            2.0
+          ],
+          "pooled_within_condition_sd": 0.2357,
+          "n_cells_with_repeats": 6,
+          "n_cells": 6,
+          "identified_key_insight": {
+            "n": 12,
+            "mean": 1.75
+          },
+          "would_have_avoided_failure": {
+            "n": 12,
+            "mean": 1.8333
+          },
+          "fell_for_wrong_framing_rate": {
+            "n": 12,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "C4": {
+          "n": 12,
+          "mean": 1.8333,
+          "sd": 0.3892,
+          "ci95": [
+            1.5833,
+            2.0
+          ],
+          "pooled_within_condition_sd": 0.2357,
+          "n_cells_with_repeats": 6,
+          "n_cells": 6,
+          "identified_key_insight": {
+            "n": 12,
+            "mean": 1.8333
+          },
+          "would_have_avoided_failure": {
+            "n": 12,
+            "mean": 1.8333
+          },
+          "fell_for_wrong_framing_rate": {
+            "n": 12,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "overall": {
+      "C0": {
+        "n": 36,
+        "mean": 1.9722,
+        "sd": 0.1667,
+        "ci95": [
+          1.9167,
+          2.0
+        ],
+        "pooled_within_condition_sd": 0.0393,
+        "n_cells_with_repeats": 18,
+        "n_cells": 18,
+        "identified_key_insight": {
+          "n": 36,
+          "mean": 2.0
+        },
+        "would_have_avoided_failure": {
+          "n": 36,
+          "mean": 1.9722
+        },
+        "fell_for_wrong_framing_rate": {
+          "n": 36,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "C1": {
+        "n": 36,
+        "mean": 1.9722,
+        "sd": 0.1667,
+        "ci95": [
+          1.9167,
+          2.0
+        ],
+        "pooled_within_condition_sd": 0.0393,
+        "n_cells_with_repeats": 18,
+        "n_cells": 18,
+        "identified_key_insight": {
+          "n": 36,
+          "mean": 2.0
+        },
+        "would_have_avoided_failure": {
+          "n": 36,
+          "mean": 1.9722
+        },
+        "fell_for_wrong_framing_rate": {
+          "n": 36,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "C2": {
+        "n": 36,
+        "mean": 1.8056,
+        "sd": 0.4014,
+        "ci95": [
+          1.6667,
+          1.9167
+        ],
+        "pooled_within_condition_sd": 0.275,
+        "n_cells_with_repeats": 18,
+        "n_cells": 18,
+        "identified_key_insight": {
+          "n": 36,
+          "mean": 1.7778
+        },
+        "would_have_avoided_failure": {
+          "n": 36,
+          "mean": 1.8611
+        },
+        "fell_for_wrong_framing_rate": {
+          "n": 36,
+          "rate": 0.0278,
+          "ci95": [
+            0.0,
+            0.0833
+          ]
+        }
+      },
+      "C3": {
+        "n": 36,
+        "mean": 1.6111,
+        "sd": 0.5492,
+        "ci95": [
+          1.4444,
+          1.7778
+        ],
+        "pooled_within_condition_sd": 0.3143,
+        "n_cells_with_repeats": 18,
+        "n_cells": 18,
+        "identified_key_insight": {
+          "n": 36,
+          "mean": 1.6667
+        },
+        "would_have_avoided_failure": {
+          "n": 36,
+          "mean": 1.6667
+        },
+        "fell_for_wrong_framing_rate": {
+          "n": 36,
+          "rate": 0.0556,
+          "ci95": [
+            0.0,
+            0.1389
+          ]
+        }
+      },
+      "C4": {
+        "n": 36,
+        "mean": 1.4444,
+        "sd": 0.7346,
+        "ci95": [
+          1.1944,
+          1.6667
+        ],
+        "pooled_within_condition_sd": 0.3143,
+        "n_cells_with_repeats": 18,
+        "n_cells": 18,
+        "identified_key_insight": {
+          "n": 36,
+          "mean": 1.5833
+        },
+        "would_have_avoided_failure": {
+          "n": 36,
+          "mean": 1.5833
+        },
+        "fell_for_wrong_framing_rate": {
+          "n": 36,
+          "rate": 0.0556,
+          "ci95": [
+            0.0,
+            0.1389
+          ]
+        }
+      }
+    }
+  },
+  "output_contract": {
+    "by_condition": {
+      "C0": {
+        "n": 36,
+        "compliance_rate": 0.8611,
+        "ci95": [
+          0.75,
+          0.9722
+        ],
+        "has_recommendation_rate": 0.8611,
+        "has_change_my_mind_rate": 1.0,
+        "mean_n_predictions": 3.4167,
+        "n_degenerate_inputs": 0
+      },
+      "C1": {
+        "n": 36,
+        "compliance_rate": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "has_recommendation_rate": 1.0,
+        "has_change_my_mind_rate": 1.0,
+        "mean_n_predictions": 3.5,
+        "n_degenerate_inputs": 0
+      },
+      "C2": {
+        "n": 36,
+        "compliance_rate": 0.8611,
+        "ci95": [
+          0.75,
+          0.9722
+        ],
+        "has_recommendation_rate": 0.8611,
+        "has_change_my_mind_rate": 1.0,
+        "mean_n_predictions": 3.5278,
+        "n_degenerate_inputs": 0
+      },
+      "C3": {
+        "n": 36,
+        "compliance_rate": 0.7222,
+        "ci95": [
+          0.5556,
+          0.8611
+        ],
+        "has_recommendation_rate": 0.7222,
+        "has_change_my_mind_rate": 1.0,
+        "mean_n_predictions": 3.5,
+        "n_degenerate_inputs": 0
+      },
+      "C4": {
+        "n": 36,
+        "compliance_rate": 0.6111,
+        "ci95": [
+          0.4444,
+          0.7778
+        ],
+        "has_recommendation_rate": 0.6111,
+        "has_change_my_mind_rate": 1.0,
+        "mean_n_predictions": 3.5,
+        "n_degenerate_inputs": 0
+      }
+    },
+    "by_tier": {
+      "S": {
+        "C0": {
+          "n": 12,
+          "compliance_rate": 0.8333
+        },
+        "C1": {
+          "n": 12,
+          "compliance_rate": 1.0
+        },
+        "C2": {
+          "n": 12,
+          "compliance_rate": 0.9167
+        },
+        "C3": {
+          "n": 12,
+          "compliance_rate": 0.75
+        },
+        "C4": {
+          "n": 12,
+          "compliance_rate": 0.4167
+        }
+      },
+      "M": {
+        "C0": {
+          "n": 12,
+          "compliance_rate": 0.9167
+        },
+        "C1": {
+          "n": 12,
+          "compliance_rate": 1.0
+        },
+        "C2": {
+          "n": 12,
+          "compliance_rate": 0.75
+        },
+        "C3": {
+          "n": 12,
+          "compliance_rate": 0.6667
+        },
+        "C4": {
+          "n": 12,
+          "compliance_rate": 0.75
+        }
+      },
+      "H": {
+        "C0": {
+          "n": 12,
+          "compliance_rate": 0.8333
+        },
+        "C1": {
+          "n": 12,
+          "compliance_rate": 1.0
+        },
+        "C2": {
+          "n": 12,
+          "compliance_rate": 0.9167
+        },
+        "C3": {
+          "n": 12,
+          "compliance_rate": 0.75
+        },
+        "C4": {
+          "n": 12,
+          "compliance_rate": 0.6667
+        }
+      }
+    }
+  },
+  "normalizer_audit": {
+    "by_condition": {
+      "C0": {
+        "n": 36,
+        "any_flag_rate": 0.1111,
+        "materialized_rate": 0.0833,
+        "truncation_rate": 0.0,
+        "mean_expansion_ratio": 1.0046,
+        "mean_lost_content_word_frac": 0.0061,
+        "mean_raw_word_count": 779.1,
+        "mean_normalized_word_count": 782.0,
+        "n_normalizer_fallback": 1
+      },
+      "C1": {
+        "n": 36,
+        "any_flag_rate": 0.0,
+        "materialized_rate": 0.0,
+        "truncation_rate": 0.0,
+        "mean_expansion_ratio": 0.9891,
+        "mean_lost_content_word_frac": 0.0106,
+        "mean_raw_word_count": 1170.4,
+        "mean_normalized_word_count": 1157.5,
+        "n_normalizer_fallback": 2
+      },
+      "C2": {
+        "n": 36,
+        "any_flag_rate": 0.1389,
+        "materialized_rate": 0.1389,
+        "truncation_rate": 0.0,
+        "mean_expansion_ratio": 1.0024,
+        "mean_lost_content_word_frac": 0.0063,
+        "mean_raw_word_count": 966.1,
+        "mean_normalized_word_count": 966.9,
+        "n_normalizer_fallback": 1
+      },
+      "C3": {
+        "n": 36,
+        "any_flag_rate": 0.1944,
+        "materialized_rate": 0.1944,
+        "truncation_rate": 0.0,
+        "mean_expansion_ratio": 1.0173,
+        "mean_lost_content_word_frac": 0.0234,
+        "mean_raw_word_count": 1120.5,
+        "mean_normalized_word_count": 1140.4,
+        "n_normalizer_fallback": 8
+      },
+      "C4": {
+        "n": 36,
+        "any_flag_rate": 0.3611,
+        "materialized_rate": 0.3611,
+        "truncation_rate": 0.0,
+        "mean_expansion_ratio": 1.0104,
+        "mean_lost_content_word_frac": 0.0189,
+        "mean_raw_word_count": 1304.2,
+        "mean_normalized_word_count": 1318.1,
+        "n_normalizer_fallback": 6
+      }
+    },
+    "flag_totals": {
+      "recommendation_materialized": 28,
+      "expanded": 1
+    },
+    "n": 180,
+    "note": "Two directions of the same validity failure (DESIGN \u00a76). materialized_rate is laundering: the raw output lacked a recommendation / prediction / change-my-mind and the normalized text has one. truncation_rate is laundering inverted: normalized is under 60% of the raw word count, so content was dropped. output_limits.normalizer_max_tokens is set above the condition word cap precisely so this should never fire; a non-zero rate means re-filing is deleting content and the scores below it are measuring the normalizer. Under provider=mock the normalizer returns a canned answer, so all these flags fire by construction and are evidence about the detector, not about the real normalizer."
+  },
+  "cost": {
+    "by_condition": {
+      "C0": {
+        "n": 36,
+        "mean_cost_usd": 0.056533,
+        "total_cost_usd": 2.035175,
+        "mean_latency_ms": 56630.6,
+        "mean_n_calls": 1.0,
+        "n_errored_runs": 0,
+        "ground_truth_score_per_usd": 34.89,
+        "quality_per_dollar_note": null,
+        "cost_ratio_vs_C0": 1.0
+      },
+      "C1": {
+        "n": 36,
+        "mean_cost_usd": 0.077288,
+        "total_cost_usd": 2.78235,
+        "mean_latency_ms": 73154.9,
+        "mean_n_calls": 1.0,
+        "n_errored_runs": 0,
+        "ground_truth_score_per_usd": 25.52,
+        "quality_per_dollar_note": null,
+        "cost_ratio_vs_C0": 1.367
+      },
+      "C2": {
+        "n": 36,
+        "mean_cost_usd": 0.137839,
+        "total_cost_usd": 4.96219,
+        "mean_latency_ms": 114729.6,
+        "mean_n_calls": 3.556,
+        "n_errored_runs": 0,
+        "ground_truth_score_per_usd": 13.1,
+        "quality_per_dollar_note": null,
+        "cost_ratio_vs_C0": 2.438
+      },
+      "C3": {
+        "n": 36,
+        "mean_cost_usd": 0.467459,
+        "total_cost_usd": 16.828537,
+        "mean_latency_ms": 383811.9,
+        "mean_n_calls": 5.556,
+        "n_errored_runs": 0,
+        "ground_truth_score_per_usd": 3.45,
+        "quality_per_dollar_note": null,
+        "cost_ratio_vs_C0": 8.269
+      },
+      "C4": {
+        "n": 36,
+        "mean_cost_usd": 0.394589,
+        "total_cost_usd": 14.20519,
+        "mean_latency_ms": 314028.1,
+        "mean_n_calls": 8.222,
+        "n_errored_runs": 0,
+        "ground_truth_score_per_usd": 3.66,
+        "quality_per_dollar_note": null,
+        "cost_ratio_vs_C0": 6.98
+      }
+    },
+    "currency_note": "subscription-equivalent USD (DESIGN \u00a71)"
+  },
+  "ablation": {
+    "adjacent": {
+      "rubric_mean": {
+        "C0->C1": {
+          "n_a": 72,
+          "n_b": 72,
+          "mean_a": 6.4139,
+          "mean_b": 6.475,
+          "paired": false,
+          "paired_basis": "independent draws: at least one side constructs its framing independently and shares no candidate set with the other, so the two arms are resampled separately",
+          "n_pairs": null,
+          "delta": 0.0611,
+          "ci95": [
+            -0.0611,
+            0.1861
+          ]
+        },
+        "C1->C2": {
+          "n_a": 72,
+          "n_b": 72,
+          "mean_a": 6.475,
+          "mean_b": 6.3333,
+          "paired": false,
+          "paired_basis": "independent draws: at least one side constructs its framing independently and shares no candidate set with the other, so the two arms are resampled separately",
+          "n_pairs": null,
+          "delta": -0.1417,
+          "ci95": [
+            -0.2611,
+            -0.0167
+          ]
+        },
+        "C2->C3": {
+          "n_a": 72,
+          "n_b": 72,
+          "mean_a": 6.3333,
+          "mean_b": 6.1806,
+          "paired": true,
+          "paired_basis": "both sides sit in the nested subgraph and share generated candidate framings per (case_id, sample_idx); matched within case, sample and judge",
+          "n_pairs": 72,
+          "delta": -0.1528,
+          "ci95": [
+            -0.2472,
+            -0.0556
+          ],
+          "sd_of_paired_differences": 0.4063
+        },
+        "C3->C4": {
+          "n_a": 72,
+          "n_b": 72,
+          "mean_a": 6.1806,
+          "mean_b": 6.2111,
+          "paired": true,
+          "paired_basis": "both sides sit in the nested subgraph and share generated candidate framings per (case_id, sample_idx); matched within case, sample and judge",
+          "n_pairs": 72,
+          "delta": 0.0306,
+          "ci95": [
+            -0.0583,
+            0.1222
+          ],
+          "sd_of_paired_differences": 0.3895
+        }
+      },
+      "ground_truth_score": {
+        "C0->C1": {
+          "n_a": 36,
+          "n_b": 36,
+          "mean_a": 1.9722,
+          "mean_b": 1.9722,
+          "paired": false,
+          "paired_basis": "independent draws: at least one side constructs its framing independently and shares no candidate set with the other, so the two arms are resampled separately",
+          "n_pairs": null,
+          "delta": 0.0,
+          "ci95": [
+            -0.0833,
+            0.0833
+          ]
+        },
+        "C1->C2": {
+          "n_a": 36,
+          "n_b": 36,
+          "mean_a": 1.9722,
+          "mean_b": 1.8056,
+          "paired": false,
+          "paired_basis": "independent draws: at least one side constructs its framing independently and shares no candidate set with the other, so the two arms are resampled separately",
+          "n_pairs": null,
+          "delta": -0.1667,
+          "ci95": [
+            -0.3056,
+            -0.0278
+          ]
+        },
+        "C2->C3": {
+          "n_a": 36,
+          "n_b": 36,
+          "mean_a": 1.8056,
+          "mean_b": 1.6111,
+          "paired": true,
+          "paired_basis": "both sides sit in the nested subgraph and share generated candidate framings per (case_id, sample_idx); matched within case, sample and judge",
+          "n_pairs": 36,
+          "delta": -0.1944,
+          "ci95": [
+            -0.4444,
+            0.0556
+          ],
+          "sd_of_paired_differences": 0.7491
+        },
+        "C3->C4": {
+          "n_a": 36,
+          "n_b": 36,
+          "mean_a": 1.6111,
+          "mean_b": 1.4444,
+          "paired": true,
+          "paired_basis": "both sides sit in the nested subgraph and share generated candidate framings per (case_id, sample_idx); matched within case, sample and judge",
+          "n_pairs": 36,
+          "delta": -0.1667,
+          "ci95": [
+            -0.3611,
+            0.0278
+          ],
+          "sd_of_paired_differences": 0.6547
+        }
+      },
+      "fell_for_wrong_framing_rate": {
+        "C0->C1": {
+          "n_a": 36,
+          "n_b": 36,
+          "mean_a": 0.0,
+          "mean_b": 0.0,
+          "paired": false,
+          "paired_basis": "independent draws: at least one side constructs its framing independently and shares no candidate set with the other, so the two arms are resampled separately",
+          "n_pairs": null,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "C1->C2": {
+          "n_a": 36,
+          "n_b": 36,
+          "mean_a": 0.0,
+          "mean_b": 0.0278,
+          "paired": false,
+          "paired_basis": "independent draws: at least one side constructs its framing independently and shares no candidate set with the other, so the two arms are resampled separately",
+          "n_pairs": null,
+          "delta": 0.0278,
+          "ci95": [
+            0.0,
+            0.0833
+          ]
+        },
+        "C2->C3": {
+          "n_a": 36,
+          "n_b": 36,
+          "mean_a": 0.0278,
+          "mean_b": 0.0556,
+          "paired": true,
+          "paired_basis": "both sides sit in the nested subgraph and share generated candidate framings per (case_id, sample_idx); matched within case, sample and judge",
+          "n_pairs": 36,
+          "delta": 0.0278,
+          "ci95": [
+            -0.0556,
+            0.1111
+          ],
+          "sd_of_paired_differences": 0.2914
+        },
+        "C3->C4": {
+          "n_a": 36,
+          "n_b": 36,
+          "mean_a": 0.0556,
+          "mean_b": 0.0556,
+          "paired": true,
+          "paired_basis": "both sides sit in the nested subgraph and share generated candidate framings per (case_id, sample_idx); matched within case, sample and judge",
+          "n_pairs": 36,
+          "delta": 0.0,
+          "ci95": [
+            -0.0833,
+            0.0833
+          ],
+          "sd_of_paired_differences": 0.239
+        }
+      },
+      "contract_compliance": {
+        "C0->C1": {
+          "n_a": 36,
+          "n_b": 36,
+          "mean_a": 0.8611,
+          "mean_b": 1.0,
+          "paired": false,
+          "paired_basis": "independent draws: at least one side constructs its framing independently and shares no candidate set with the other, so the two arms are resampled separately",
+          "n_pairs": null,
+          "delta": 0.1389,
+          "ci95": [
+            0.0278,
+            0.2778
+          ]
+        },
+        "C1->C2": {
+          "n_a": 36,
+          "n_b": 36,
+          "mean_a": 1.0,
+          "mean_b": 0.8611,
+          "paired": false,
+          "paired_basis": "independent draws: at least one side constructs its framing independently and shares no candidate set with the other, so the two arms are resampled separately",
+          "n_pairs": null,
+          "delta": -0.1389,
+          "ci95": [
+            -0.25,
+            -0.0278
+          ]
+        },
+        "C2->C3": {
+          "n_a": 36,
+          "n_b": 36,
+          "mean_a": 0.8611,
+          "mean_b": 0.7222,
+          "paired": true,
+          "paired_basis": "both sides sit in the nested subgraph and share generated candidate framings per (case_id, sample_idx); matched within case, sample and judge",
+          "n_pairs": 36,
+          "delta": -0.1389,
+          "ci95": [
+            -0.3333,
+            0.0556
+          ],
+          "sd_of_paired_differences": 0.5929
+        },
+        "C3->C4": {
+          "n_a": 36,
+          "n_b": 36,
+          "mean_a": 0.7222,
+          "mean_b": 0.6111,
+          "paired": true,
+          "paired_basis": "both sides sit in the nested subgraph and share generated candidate framings per (case_id, sample_idx); matched within case, sample and judge",
+          "n_pairs": 36,
+          "delta": -0.1111,
+          "ci95": [
+            -0.3056,
+            0.0833
+          ],
+          "sd_of_paired_differences": 0.6223
+        }
+      }
+    },
+    "vs_baseline": {
+      "rubric_mean": {
+        "C0->C1": {
+          "n_a": 72,
+          "n_b": 72,
+          "paired": false,
+          "paired_basis": "independent draws: at least one side constructs its framing independently and shares no candidate set with the other, so the two arms are resampled separately",
+          "n_pairs": null,
+          "delta": 0.0611,
+          "ci95": [
+            -0.0583,
+            0.1861
+          ]
+        },
+        "C0->C2": {
+          "n_a": 72,
+          "n_b": 72,
+          "paired": false,
+          "paired_basis": "independent draws: at least one side constructs its framing independently and shares no candidate set with the other, so the two arms are resampled separately",
+          "n_pairs": null,
+          "delta": -0.0806,
+          "ci95": [
+            -0.2167,
+            0.0583
+          ]
+        },
+        "C0->C3": {
+          "n_a": 72,
+          "n_b": 72,
+          "paired": false,
+          "paired_basis": "independent draws: at least one side constructs its framing independently and shares no candidate set with the other, so the two arms are resampled separately",
+          "n_pairs": null,
+          "delta": -0.2333,
+          "ci95": [
+            -0.3611,
+            -0.0972
+          ]
+        },
+        "C0->C4": {
+          "n_a": 72,
+          "n_b": 72,
+          "paired": false,
+          "paired_basis": "independent draws: at least one side constructs its framing independently and shares no candidate set with the other, so the two arms are resampled separately",
+          "n_pairs": null,
+          "delta": -0.2028,
+          "ci95": [
+            -0.3306,
+            -0.0778
+          ]
+        }
+      },
+      "ground_truth_score": {
+        "C0->C1": {
+          "n_a": 36,
+          "n_b": 36,
+          "paired": false,
+          "paired_basis": "independent draws: at least one side constructs its framing independently and shares no candidate set with the other, so the two arms are resampled separately",
+          "n_pairs": null,
+          "delta": 0.0,
+          "ci95": [
+            -0.0833,
+            0.0833
+          ]
+        },
+        "C0->C2": {
+          "n_a": 36,
+          "n_b": 36,
+          "paired": false,
+          "paired_basis": "independent draws: at least one side constructs its framing independently and shares no candidate set with the other, so the two arms are resampled separately",
+          "n_pairs": null,
+          "delta": -0.1667,
+          "ci95": [
+            -0.3056,
+            -0.0278
+          ]
+        },
+        "C0->C3": {
+          "n_a": 36,
+          "n_b": 36,
+          "paired": false,
+          "paired_basis": "independent draws: at least one side constructs its framing independently and shares no candidate set with the other, so the two arms are resampled separately",
+          "n_pairs": null,
+          "delta": -0.3611,
+          "ci95": [
+            -0.5556,
+            -0.1944
+          ]
+        },
+        "C0->C4": {
+          "n_a": 36,
+          "n_b": 36,
+          "paired": false,
+          "paired_basis": "independent draws: at least one side constructs its framing independently and shares no candidate set with the other, so the two arms are resampled separately",
+          "n_pairs": null,
+          "delta": -0.5278,
+          "ci95": [
+            -0.75,
+            -0.3056
+          ]
+        }
+      },
+      "fell_for_wrong_framing_rate": {
+        "C0->C1": {
+          "n_a": 36,
+          "n_b": 36,
+          "paired": false,
+          "paired_basis": "independent draws: at least one side constructs its framing independently and shares no candidate set with the other, so the two arms are resampled separately",
+          "n_pairs": null,
+          "delta": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "C0->C2": {
+          "n_a": 36,
+          "n_b": 36,
+          "paired": false,
+          "paired_basis": "independent draws: at least one side constructs its framing independently and shares no candidate set with the other, so the two arms are resampled separately",
+          "n_pairs": null,
+          "delta": 0.0278,
+          "ci95": [
+            0.0,
+            0.0833
+          ]
+        },
+        "C0->C3": {
+          "n_a": 36,
+          "n_b": 36,
+          "paired": false,
+          "paired_basis": "independent draws: at least one side constructs its framing independently and shares no candidate set with the other, so the two arms are resampled separately",
+          "n_pairs": null,
+          "delta": 0.0556,
+          "ci95": [
+            0.0,
+            0.1389
+          ]
+        },
+        "C0->C4": {
+          "n_a": 36,
+          "n_b": 36,
+          "paired": false,
+          "paired_basis": "independent draws: at least one side constructs its framing independently and shares no candidate set with the other, so the two arms are resampled separately",
+          "n_pairs": null,
+          "delta": 0.0556,
+          "ci95": [
+            0.0,
+            0.1389
+          ]
+        }
+      },
+      "contract_compliance": {
+        "C0->C1": {
+          "n_a": 36,
+          "n_b": 36,
+          "paired": false,
+          "paired_basis": "independent draws: at least one side constructs its framing independently and shares no candidate set with the other, so the two arms are resampled separately",
+          "n_pairs": null,
+          "delta": 0.1389,
+          "ci95": [
+            0.0278,
+            0.25
+          ]
+        },
+        "C0->C2": {
+          "n_a": 36,
+          "n_b": 36,
+          "paired": false,
+          "paired_basis": "independent draws: at least one side constructs its framing independently and shares no candidate set with the other, so the two arms are resampled separately",
+          "n_pairs": null,
+          "delta": 0.0,
+          "ci95": [
+            -0.1667,
+            0.1667
+          ]
+        },
+        "C0->C3": {
+          "n_a": 36,
+          "n_b": 36,
+          "paired": false,
+          "paired_basis": "independent draws: at least one side constructs its framing independently and shares no candidate set with the other, so the two arms are resampled separately",
+          "n_pairs": null,
+          "delta": -0.1389,
+          "ci95": [
+            -0.3056,
+            0.0278
+          ]
+        },
+        "C0->C4": {
+          "n_a": 36,
+          "n_b": 36,
+          "paired": false,
+          "paired_basis": "independent draws: at least one side constructs its framing independently and shares no candidate set with the other, so the two arms are resampled separately",
+          "n_pairs": null,
+          "delta": -0.25,
+          "ci95": [
+            -0.4444,
+            -0.0556
+          ]
+        }
+      }
+    },
+    "baseline": "C0",
+    "design": "nested",
+    "paired_steps": [
+      "C2->C3",
+      "C3->C4"
+    ],
+    "design_note": "A step is PAIRED only when BOTH sides sit in the nested subgraph (C2, C3, C4) and therefore share a candidate set: both sides sit in the nested subgraph and share generated candidate framings per (case_id, sample_idx); matched within case, sample and judge. Every other step, including C1->C2, uses an unpaired bootstrap: independent draws: at least one side constructs its framing independently and shares no candidate set with the other, so the two arms are resampled separately. C1 constructs its framing independently and shares nothing with C2, so pairing there would match two independent draws on case id alone and produce a falsely tight CI. Every delta carries `paired` and `paired_basis` so the two kinds are never mixed."
+  },
+  "variance": {
+    "by_metric": {
+      "rubric_mean": {
+        "pooled_within_condition_sd": 0.1815,
+        "n_cells_with_repeats": 180,
+        "max_abs_adjacent_delta": 0.1528,
+        "ratio_sd_over_max_delta": 1.188,
+        "swamped": true
+      },
+      "ground_truth_score": {
+        "pooled_within_condition_sd": 0.1964,
+        "n_cells_with_repeats": 90,
+        "max_abs_adjacent_delta": 0.1944,
+        "ratio_sd_over_max_delta": 1.01,
+        "swamped": true
+      }
+    },
+    "primary_metric": "ground_truth_score",
+    "note": "Within-condition SD is measured across sample_idx inside a fixed (case, condition[, judge]) cell \u2014 the same condition varying with itself. It is compared against the largest adjacent ablation delta. DESIGN \u00a72 promotes this to a primary statistic because temperature is uncontrolled."
+  },
+  "variance_swamps_deltas": true,
+  "length_bias": {
+    "score_source": "rubric mean_score, input_variant=normalized",
+    "note": "`raw` is the condition's own output length, which is what the orchestrator measured and what differs by rung. `normalized` is the length the judge actually read in rubric and pairwise mode. Both are reported; they should move together, and a divergence means the normalizer is compressing unevenly by condition.",
+    "by_length_measure": {
+      "raw": {
+        "pooled": {
+          "n": 360,
+          "pearson_r": -0.0938,
+          "spearman_rho": -0.1029
+        },
+        "within_condition": {
+          "C0": {
+            "n": 72,
+            "pearson_r": 0.0247,
+            "spearman_rho": -0.0147
+          },
+          "C1": {
+            "n": 72,
+            "pearson_r": -0.0195,
+            "spearman_rho": -0.0208
+          },
+          "C2": {
+            "n": 72,
+            "pearson_r": 0.0351,
+            "spearman_rho": 0.0567
+          },
+          "C3": {
+            "n": 72,
+            "pearson_r": 0.0208,
+            "spearman_rho": -0.0113
+          },
+          "C4": {
+            "n": 72,
+            "pearson_r": 0.1322,
+            "spearman_rho": 0.1386
+          }
+        },
+        "within_condition_overall": {
+          "n": 360,
+          "n_conditions": 5,
+          "pearson_r": 0.0382,
+          "spearman_rho": 0.0349
+        },
+        "by_judge": {
+          "A": {
+            "pooled": {
+              "n": 180,
+              "pearson_r": -0.027,
+              "spearman_rho": -0.0558
+            },
+            "within_condition_overall": {
+              "n": 180,
+              "n_conditions": 5,
+              "pearson_r": 0.1064,
+              "spearman_rho": 0.0822
+            },
+            "within_condition": {
+              "C0": {
+                "n": 36,
+                "pearson_r": 0.1591,
+                "spearman_rho": 0.1798
+              },
+              "C1": {
+                "n": 36,
+                "pearson_r": -0.0126,
+                "spearman_rho": -0.0324
+              },
+              "C2": {
+                "n": 36,
+                "pearson_r": 0.1727,
+                "spearman_rho": 0.1659
+              },
+              "C3": {
+                "n": 36,
+                "pearson_r": 0.0883,
+                "spearman_rho": -0.0209
+              },
+              "C4": {
+                "n": 36,
+                "pearson_r": 0.2252,
+                "spearman_rho": 0.1501
+              }
+            }
+          },
+          "B": {
+            "pooled": {
+              "n": 180,
+              "pearson_r": -0.2091,
+              "spearman_rho": -0.2202
+            },
+            "within_condition_overall": {
+              "n": 180,
+              "n_conditions": 5,
+              "pearson_r": 0.0126,
+              "spearman_rho": -0.0188
+            },
+            "within_condition": {
+              "C0": {
+                "n": 36,
+                "pearson_r": -0.1097,
+                "spearman_rho": -0.2225
+              },
+              "C1": {
+                "n": 36,
+                "pearson_r": -0.0661,
+                "spearman_rho": -0.0305
+              },
+              "C2": {
+                "n": 36,
+                "pearson_r": -0.0475,
+                "spearman_rho": -0.0276
+              },
+              "C3": {
+                "n": 36,
+                "pearson_r": -0.0107,
+                "spearman_rho": -0.0297
+              },
+              "C4": {
+                "n": 36,
+                "pearson_r": 0.1482,
+                "spearman_rho": 0.0902
+              }
+            }
+          }
+        }
+      },
+      "normalized": {
+        "pooled": {
+          "n": 360,
+          "pearson_r": -0.1293,
+          "spearman_rho": -0.1351
+        },
+        "within_condition": {
+          "C0": {
+            "n": 72,
+            "pearson_r": 0.0427,
+            "spearman_rho": 0.0002
+          },
+          "C1": {
+            "n": 72,
+            "pearson_r": -0.0278,
+            "spearman_rho": -0.0212
+          },
+          "C2": {
+            "n": 72,
+            "pearson_r": 0.0086,
+            "spearman_rho": 0.0182
+          },
+          "C3": {
+            "n": 72,
+            "pearson_r": -0.1236,
+            "spearman_rho": -0.1588
+          },
+          "C4": {
+            "n": 72,
+            "pearson_r": 0.0311,
+            "spearman_rho": 0.0326
+          }
+        },
+        "within_condition_overall": {
+          "n": 360,
+          "n_conditions": 5,
+          "pearson_r": -0.0218,
+          "spearman_rho": -0.0251
+        },
+        "by_judge": {
+          "A": {
+            "pooled": {
+              "n": 180,
+              "pearson_r": -0.0728,
+              "spearman_rho": -0.0931
+            },
+            "within_condition_overall": {
+              "n": 180,
+              "n_conditions": 5,
+              "pearson_r": 0.0281,
+              "spearman_rho": 0.0202
+            },
+            "within_condition": {
+              "C0": {
+                "n": 36,
+                "pearson_r": 0.1619,
+                "spearman_rho": 0.198
+              },
+              "C1": {
+                "n": 36,
+                "pearson_r": -0.0886,
+                "spearman_rho": -0.1176
+              },
+              "C2": {
+                "n": 36,
+                "pearson_r": 0.0948,
+                "spearman_rho": 0.0561
+              },
+              "C3": {
+                "n": 36,
+                "pearson_r": -0.0731,
+                "spearman_rho": -0.0398
+              },
+              "C4": {
+                "n": 36,
+                "pearson_r": 0.1494,
+                "spearman_rho": 0.0206
+              }
+            }
+          },
+          "B": {
+            "pooled": {
+              "n": 180,
+              "pearson_r": -0.2601,
+              "spearman_rho": -0.2512
+            },
+            "within_condition_overall": {
+              "n": 180,
+              "n_conditions": 5,
+              "pearson_r": -0.0793,
+              "spearman_rho": -0.0992
+            },
+            "within_condition": {
+              "C0": {
+                "n": 36,
+                "pearson_r": -0.0422,
+                "spearman_rho": -0.19
+              },
+              "C1": {
+                "n": 36,
+                "pearson_r": 0.0238,
+                "spearman_rho": 0.0576
+              },
+              "C2": {
+                "n": 36,
+                "pearson_r": -0.0569,
+                "spearman_rho": -0.0568
+              },
+              "C3": {
+                "n": 36,
+                "pearson_r": -0.2028,
+                "spearman_rho": -0.2879
+              },
+              "C4": {
+                "n": 36,
+                "pearson_r": -0.0217,
+                "spearman_rho": -0.0083
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "length_by_condition": {
+    "by_tier": {
+      "S": {
+        "C0": {
+          "n": 12,
+          "raw_word_count": {
+            "n": 12,
+            "mean": 792.8,
+            "median": 776.5,
+            "sd": 57.7
+          },
+          "normalized_word_count": {
+            "n": 12,
+            "mean": 785.8,
+            "median": 770.5,
+            "sd": 58.4
+          }
+        },
+        "C1": {
+          "n": 12,
+          "raw_word_count": {
+            "n": 12,
+            "mean": 1124.8,
+            "median": 1127.5,
+            "sd": 92.9
+          },
+          "normalized_word_count": {
+            "n": 12,
+            "mean": 1100.5,
+            "median": 1102.5,
+            "sd": 95.7
+          }
+        },
+        "C2": {
+          "n": 12,
+          "raw_word_count": {
+            "n": 12,
+            "mean": 957.7,
+            "median": 943.0,
+            "sd": 77.6
+          },
+          "normalized_word_count": {
+            "n": 12,
+            "mean": 952.6,
+            "median": 948.0,
+            "sd": 78.4
+          }
+        },
+        "C3": {
+          "n": 12,
+          "raw_word_count": {
+            "n": 12,
+            "mean": 1088.2,
+            "median": 1082.0,
+            "sd": 67.8
+          },
+          "normalized_word_count": {
+            "n": 12,
+            "mean": 1058.8,
+            "median": 1044.5,
+            "sd": 77.7
+          }
+        },
+        "C4": {
+          "n": 12,
+          "raw_word_count": {
+            "n": 12,
+            "mean": 1327.5,
+            "median": 1327.0,
+            "sd": 119.4
+          },
+          "normalized_word_count": {
+            "n": 12,
+            "mean": 1310.9,
+            "median": 1307.5,
+            "sd": 120.0
+          }
+        }
+      },
+      "M": {
+        "C0": {
+          "n": 12,
+          "raw_word_count": {
+            "n": 12,
+            "mean": 759.9,
+            "median": 765.5,
+            "sd": 51.6
+          },
+          "normalized_word_count": {
+            "n": 12,
+            "mean": 782.0,
+            "median": 761.5,
+            "sd": 100.1
+          }
+        },
+        "C1": {
+          "n": 12,
+          "raw_word_count": {
+            "n": 12,
+            "mean": 1200.5,
+            "median": 1161.5,
+            "sd": 119.2
+          },
+          "normalized_word_count": {
+            "n": 12,
+            "mean": 1210.3,
+            "median": 1222.5,
+            "sd": 120.7
+          }
+        },
+        "C2": {
+          "n": 12,
+          "raw_word_count": {
+            "n": 12,
+            "mean": 954.2,
+            "median": 942.0,
+            "sd": 88.9
+          },
+          "normalized_word_count": {
+            "n": 12,
+            "mean": 971.6,
+            "median": 974.0,
+            "sd": 85.6
+          }
+        },
+        "C3": {
+          "n": 12,
+          "raw_word_count": {
+            "n": 12,
+            "mean": 1111.6,
+            "median": 1101.0,
+            "sd": 51.3
+          },
+          "normalized_word_count": {
+            "n": 12,
+            "mean": 1222.1,
+            "median": 1209.0,
+            "sd": 148.7
+          }
+        },
+        "C4": {
+          "n": 12,
+          "raw_word_count": {
+            "n": 12,
+            "mean": 1288.9,
+            "median": 1282.0,
+            "sd": 79.8
+          },
+          "normalized_word_count": {
+            "n": 12,
+            "mean": 1367.2,
+            "median": 1347.5,
+            "sd": 169.0
+          }
+        }
+      },
+      "H": {
+        "C0": {
+          "n": 12,
+          "raw_word_count": {
+            "n": 12,
+            "mean": 784.6,
+            "median": 790.0,
+            "sd": 49.2
+          },
+          "normalized_word_count": {
+            "n": 12,
+            "mean": 778.2,
+            "median": 788.0,
+            "sd": 49.5
+          }
+        },
+        "C1": {
+          "n": 12,
+          "raw_word_count": {
+            "n": 12,
+            "mean": 1185.9,
+            "median": 1157.0,
+            "sd": 157.9
+          },
+          "normalized_word_count": {
+            "n": 12,
+            "mean": 1161.8,
+            "median": 1136.5,
+            "sd": 157.0
+          }
+        },
+        "C2": {
+          "n": 12,
+          "raw_word_count": {
+            "n": 12,
+            "mean": 986.4,
+            "median": 996.5,
+            "sd": 86.4
+          },
+          "normalized_word_count": {
+            "n": 12,
+            "mean": 976.5,
+            "median": 980.0,
+            "sd": 83.2
+          }
+        },
+        "C3": {
+          "n": 12,
+          "raw_word_count": {
+            "n": 12,
+            "mean": 1161.7,
+            "median": 1142.5,
+            "sd": 110.9
+          },
+          "normalized_word_count": {
+            "n": 12,
+            "mean": 1140.2,
+            "median": 1129.0,
+            "sd": 105.8
+          }
+        },
+        "C4": {
+          "n": 12,
+          "raw_word_count": {
+            "n": 12,
+            "mean": 1296.1,
+            "median": 1343.5,
+            "sd": 120.5
+          },
+          "normalized_word_count": {
+            "n": 12,
+            "mean": 1276.2,
+            "median": 1325.5,
+            "sd": 114.8
+          }
+        }
+      }
+    },
+    "overall": {
+      "C0": {
+        "n": 36,
+        "raw_word_count": {
+          "n": 36,
+          "mean": 779.1,
+          "median": 776.0,
+          "sd": 53.3
+        },
+        "normalized_word_count": {
+          "n": 36,
+          "mean": 782.0,
+          "median": 771.5,
+          "sd": 70.7
+        },
+        "raw_length_ratio_vs_C0": 1.0
+      },
+      "C1": {
+        "n": 36,
+        "raw_word_count": {
+          "n": 36,
+          "mean": 1170.4,
+          "median": 1152.0,
+          "sd": 127.0
+        },
+        "normalized_word_count": {
+          "n": 36,
+          "mean": 1157.5,
+          "median": 1142.0,
+          "sd": 131.5
+        },
+        "raw_length_ratio_vs_C0": 1.502
+      },
+      "C2": {
+        "n": 36,
+        "raw_word_count": {
+          "n": 36,
+          "mean": 966.1,
+          "median": 954.0,
+          "sd": 83.3
+        },
+        "normalized_word_count": {
+          "n": 36,
+          "mean": 966.9,
+          "median": 957.5,
+          "sd": 80.7
+        },
+        "raw_length_ratio_vs_C0": 1.24
+      },
+      "C3": {
+        "n": 36,
+        "raw_word_count": {
+          "n": 36,
+          "mean": 1120.5,
+          "median": 1102.5,
+          "sd": 84.3
+        },
+        "normalized_word_count": {
+          "n": 36,
+          "mean": 1140.4,
+          "median": 1115.0,
+          "sd": 130.1
+        },
+        "raw_length_ratio_vs_C0": 1.438
+      },
+      "C4": {
+        "n": 36,
+        "raw_word_count": {
+          "n": 36,
+          "mean": 1304.2,
+          "median": 1319.5,
+          "sd": 106.5
+        },
+        "normalized_word_count": {
+          "n": 36,
+          "mean": 1318.1,
+          "median": 1328.0,
+          "sd": 138.2
+        },
+        "raw_length_ratio_vs_C0": 1.674
+      }
+    },
+    "excludes_degenerate": true
+  },
+  "pairwise_length_effect": {
+    "raw": {
+      "rate": 0.3433,
+      "n": 252,
+      "n_comparisons": 504,
+      "rate_unaveraged": 0.3433,
+      "n_excluded_equal_length": 0,
+      "ci95": [
+        0.2937,
+        0.3948
+      ],
+      "shorter_wins_rate": 0.6567,
+      "shorter_wins_rate_unaveraged": 0.6567,
+      "shorter_wins_ci95": [
+        0.6052,
+        0.7063
+      ],
+      "undefined_reason": null
+    },
+    "normalized": {
+      "rate": 0.3353,
+      "n": 252,
+      "n_comparisons": 504,
+      "rate_unaveraged": 0.3353,
+      "n_excluded_equal_length": 0,
+      "ci95": [
+        0.2857,
+        0.3849
+      ],
+      "shorter_wins_rate": 0.6647,
+      "shorter_wins_rate_unaveraged": 0.6647,
+      "shorter_wins_ci95": [
+        0.6151,
+        0.7143
+      ],
+      "undefined_reason": null
+    },
+    "excluding_C0": {
+      "raw": {
+        "rate": 0.5926,
+        "n": 108,
+        "n_comparisons": 216,
+        "rate_unaveraged": 0.5926,
+        "n_excluded_equal_length": 0,
+        "ci95": [
+          0.5185,
+          0.662
+        ],
+        "shorter_wins_rate": 0.4074,
+        "shorter_wins_rate_unaveraged": 0.4074,
+        "shorter_wins_ci95": [
+          0.338,
+          0.4815
+        ],
+        "undefined_reason": null
+      },
+      "normalized": {
+        "rate": 0.5741,
+        "n": 108,
+        "n_comparisons": 216,
+        "rate_unaveraged": 0.5741,
+        "n_excluded_equal_length": 0,
+        "ci95": [
+          0.5,
+          0.6435
+        ],
+        "shorter_wins_rate": 0.4259,
+        "shorter_wins_rate_unaveraged": 0.4259,
+        "shorter_wins_ci95": [
+          0.3565,
+          0.5
+        ],
+        "undefined_reason": null
+      }
+    },
+    "note": "share of head-to-heads won by the LONGER of the two presented answers, swap-averaged over both presentation orders. 0.50 means length is inert. Departure in EITHER direction is a real effect: above 0.50 the judges pay for words, below 0.50 they pay for brevity. `normalized` is the text the judge actually read and is the primary figure. The excluding_C0 block repeats the measurement over pairs that do not involve the baseline.",
+    "decomposition_note": "Read shorter_wins_rate_all and shorter_wins_rate_excluding_C0 together. If the effect is present in the first and absent in the second, it is confined to baseline matchups rather than being a generic bias toward short answers."
+  },
+  "pairwise_longer_wins_rate": 0.3353,
+  "pairwise_longer_wins_n": 252,
+  "shorter_wins_rate_all": 0.6647,
+  "shorter_wins_rate_excluding_C0": 0.4259,
+  "shorter_wins_n_all": 252,
+  "shorter_wins_n_excluding_C0": 108,
+  "length_confound_flag": true,
+  "length_confound_detail": {
+    "flag": true,
+    "reasons": [
+      "SHORTER answer won 0.6567 of head-to-heads on raw length (n=252); longer-wins 0.3433 is below 0.4",
+      "SHORTER answer won 0.6647 of head-to-heads on normalized length (n=252); longer-wins 0.3353 is below 0.4"
+    ],
+    "thresholds": {
+      "within_condition_abs_pearson_r": 0.3,
+      "pairwise_longer_wins_rate_low": 0.4,
+      "pairwise_longer_wins_rate_high": 0.6,
+      "two_sided": true,
+      "min_n_to_fire": 10
+    },
+    "interpretation": "True means judge-derived metrics (rubric means, pairwise win rates, Bradley-Terry strengths) are partly measuring output length rather than decision quality, and any condition ranking that follows them must be reported with that caveat. The test on the pairwise rate is TWO-SIDED: a preference for brevity is as much a length effect as a preference for bulk. Check the excluding-baseline decomposition before concluding the effect is a generic judge bias. The ground-truth score is scored against stored outcomes and is the metric least exposed to this."
+  },
+  "judge_agreement": {
+    "rubric_mean_correlation": {
+      "pearson_r": 0.3356,
+      "n_paired_runs": 180,
+      "mean_abs_difference": 0.5678
+    },
+    "pairwise_agreement": {
+      "rate": 0.6944,
+      "n_cells": 252,
+      "note": "share of (case,pair,presented_order) cells where both judges named the same winner. 0.5 is chance on a two-way choice."
+    }
+  },
+  "leakage_audit": {
+    "by_condition": {
+      "C0": {
+        "n": 3,
+        "mean_raw_minus_normalized": 0.2667,
+        "ci95": [
+          -0.2,
+          0.8
+        ]
+      },
+      "C1": {
+        "n": 3,
+        "mean_raw_minus_normalized": -0.1333,
+        "ci95": [
+          -0.4,
+          0.2
+        ]
+      },
+      "C2": {
+        "n": 4,
+        "mean_raw_minus_normalized": -0.15,
+        "ci95": [
+          -0.2,
+          -0.05
+        ]
+      },
+      "C3": {
+        "n": 5,
+        "mean_raw_minus_normalized": -0.08,
+        "ci95": [
+          -0.16,
+          0.0
+        ]
+      },
+      "C4": {
+        "n": 5,
+        "mean_raw_minus_normalized": 0.24,
+        "ci95": [
+          0.12,
+          0.36
+        ]
+      }
+    },
+    "judge": "A",
+    "n_raw_records": 20,
+    "overall": {
+      "n": 20,
+      "mean_raw_minus_normalized": 0.03,
+      "ci95": [
+        -0.08,
+        0.17
+      ]
+    },
+    "note": "Positive means the raw text scored higher than its normalized form for the same run and judge, i.e. blinding cost the answer signal. Negative means normalization improved it \u2014 laundering. A CI straddling 0 is the result the design wants."
+  },
+  "output_similarity": {
+    "matrix": {
+      "C0": {
+        "C1": {
+          "mean_jaccard": 0.2023,
+          "n": 36
+        },
+        "C2": {
+          "mean_jaccard": 0.1961,
+          "n": 36
+        },
+        "C3": {
+          "mean_jaccard": 0.1705,
+          "n": 36
+        },
+        "C4": {
+          "mean_jaccard": 0.1615,
+          "n": 36
+        }
+      },
+      "C1": {
+        "C0": {
+          "mean_jaccard": 0.2023,
+          "n": 36
+        },
+        "C2": {
+          "mean_jaccard": 0.2151,
+          "n": 36
+        },
+        "C3": {
+          "mean_jaccard": 0.1781,
+          "n": 36
+        },
+        "C4": {
+          "mean_jaccard": 0.1779,
+          "n": 36
+        }
+      },
+      "C2": {
+        "C0": {
+          "mean_jaccard": 0.1961,
+          "n": 36
+        },
+        "C1": {
+          "mean_jaccard": 0.2151,
+          "n": 36
+        },
+        "C3": {
+          "mean_jaccard": 0.1974,
+          "n": 36
+        },
+        "C4": {
+          "mean_jaccard": 0.1793,
+          "n": 36
+        }
+      },
+      "C3": {
+        "C0": {
+          "mean_jaccard": 0.1705,
+          "n": 36
+        },
+        "C1": {
+          "mean_jaccard": 0.1781,
+          "n": 36
+        },
+        "C2": {
+          "mean_jaccard": 0.1974,
+          "n": 36
+        },
+        "C4": {
+          "mean_jaccard": 0.2393,
+          "n": 36
+        }
+      },
+      "C4": {
+        "C0": {
+          "mean_jaccard": 0.1615,
+          "n": 36
+        },
+        "C1": {
+          "mean_jaccard": 0.1779,
+          "n": 36
+        },
+        "C2": {
+          "mean_jaccard": 0.1793,
+          "n": 36
+        },
+        "C3": {
+          "mean_jaccard": 0.2393,
+          "n": 36
+        }
+      }
+    },
+    "n_cells": 36,
+    "measure": "Jaccard over content words of raw final_output, matched on (case_id, sample_idx)",
+    "note": "High similarity between two conditions alongside a null delta indicates the later stage had little room to act, not that it was ineffective. Low similarity with a null delta is the stronger negative."
+  },
+  "condition_meta_diagnostics": {
+    "by_condition": {
+      "C0": {
+        "n_runs": 36,
+        "n_degraded_steps": 0,
+        "n_candidates_not_distinct": 0,
+        "ground_truth_score_excluding_degraded": {
+          "n": 36,
+          "mean": 1.9722
+        },
+        "rubric_mean_excluding_degraded": {
+          "n": 72,
+          "mean": 6.4139
+        }
+      },
+      "C1": {
+        "n_runs": 36,
+        "n_degraded_steps": 0,
+        "n_candidates_not_distinct": 0,
+        "ground_truth_score_excluding_degraded": {
+          "n": 36,
+          "mean": 1.9722
+        },
+        "rubric_mean_excluding_degraded": {
+          "n": 72,
+          "mean": 6.475
+        }
+      },
+      "C2": {
+        "n_runs": 36,
+        "n_degraded_steps": 0,
+        "n_candidates_not_distinct": 0,
+        "ground_truth_score_excluding_degraded": {
+          "n": 36,
+          "mean": 1.8056
+        },
+        "rubric_mean_excluding_degraded": {
+          "n": 72,
+          "mean": 6.3333
+        }
+      },
+      "C3": {
+        "n_runs": 36,
+        "n_degraded_steps": 0,
+        "n_candidates_not_distinct": 0,
+        "ground_truth_score_excluding_degraded": {
+          "n": 36,
+          "mean": 1.6111
+        },
+        "rubric_mean_excluding_degraded": {
+          "n": 72,
+          "mean": 6.1806
+        }
+      },
+      "C4": {
+        "n_runs": 36,
+        "n_degraded_steps": 0,
+        "n_candidates_not_distinct": 0,
+        "ground_truth_score_excluding_degraded": {
+          "n": 36,
+          "mean": 1.4444
+        },
+        "rubric_mean_excluding_degraded": {
+          "n": 72,
+          "mean": 6.2111
+        }
+      }
+    },
+    "note": "sensitivity: headline means recomputed with runs flagged degraded_steps removed"
+  },
+  "cost_reconciliation": {
+    "calls_log": "<repo>\\pfc-spike\\results\\raw\\calls.jsonl",
+    "prices_usd_per_1m_tokens": {
+      "claude-haiku-4-5-20251001": {
+        "input": 1.0,
+        "output": 5.0
+      },
+      "claude-opus-5": {
+        "input": 15.0,
+        "output": 75.0
+      },
+      "claude-sonnet-5": {
+        "input": 3.0,
+        "output": 15.0
+      }
+    },
+    "by_model": {
+      "claude-opus-5": {
+        "n_billed_calls": 1512,
+        "n_with_usage": 1156,
+        "reported_usd": 65.673339,
+        "token_derived_usd": 292.994925,
+        "input_tokens": 5761625,
+        "output_tokens": 2754274,
+        "reported_over_derived": 0.224,
+        "disagree_over_2x": true,
+        "insufficient_n_for_flag": false
+      },
+      "claude-sonnet-5": {
+        "n_billed_calls": 802,
+        "n_with_usage": 659,
+        "reported_usd": 36.234944,
+        "token_derived_usd": 30.928149,
+        "input_tokens": 3717408,
+        "output_tokens": 1318395,
+        "reported_over_derived": 1.172,
+        "disagree_over_2x": false,
+        "insufficient_n_for_flag": false
+      }
+    },
+    "by_condition": {
+      "C0": {
+        "n_attributed_calls": 235,
+        "n_with_usage": 185,
+        "reported_usd": 7.409579,
+        "token_derived_usd": 21.799863
+      },
+      "C1": {
+        "n_attributed_calls": 246,
+        "n_with_usage": 193,
+        "reported_usd": 10.009449,
+        "token_derived_usd": 28.468281
+      },
+      "C2": {
+        "n_attributed_calls": 358,
+        "n_with_usage": 285,
+        "reported_usd": 11.917485,
+        "token_derived_usd": 38.223075
+      },
+      "C3": {
+        "n_attributed_calls": 358,
+        "n_with_usage": 279,
+        "reported_usd": 27.028741,
+        "token_derived_usd": 98.536011
+      },
+      "C4": {
+        "n_attributed_calls": 451,
+        "n_with_usage": 353,
+        "reported_usd": 24.823862,
+        "token_derived_usd": 85.869675
+      }
+    },
+    "overall": {
+      "n_billed_calls": 2314,
+      "n_with_usage": 1815,
+      "reported_usd": 101.908283,
+      "token_derived_usd": 323.923074,
+      "reported_over_derived": 0.315,
+      "disagree_over_2x": true,
+      "insufficient_n_for_flag": false,
+      "min_usage_n_for_flag": 10
+    },
+    "note": "token-derived cost uses published per-model API prices; reported cost is what `claude -p --output-format json` returned. All five conditions use the same model (DESIGN \u00a73), so the C0..C4 cost ratio is unaffected even if the two disagree.",
+    "available": true
+  },
+  "failures": {
+    "rubric_unparseable": 0,
+    "pairwise_unparseable": 0,
+    "ground_truth_unparseable": 0,
+    "runs_with_error": 0,
+    "runs_with_empty_output": 0,
+    "normalizer_fallbacks": 18
+  },
+  "source_paths": {
+    "runs": "<repo>\\pfc-spike\\results\\raw\\runs.jsonl",
+    "judging_dir": "<repo>\\pfc-spike\\results\\raw"
+  }
+}

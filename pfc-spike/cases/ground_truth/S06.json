@@ -1,0 +1,13 @@
+{
+  "id": "S06",
+  "ground_truth": {
+    "outcome": "Defensible correct answer: run all four crews on the 100 residential contracts in the three-week-inspection counties first, front-loading them so installs land with enough queue time before 31 December. Deal with the 40 contracts in the seven-week jurisdiction next by prioritising them early enough to clear a seven-plus-week queue, and proactively contact any that cannot make it. Take the commercial job in January at the small discount, since it carries no deadline and the developer has already said January works.",
+    "key_insight": "The commercial job is the only work with no deadline, so it is the only work that can move, and inspection queue length, not install time, is what determines which residential jobs can still be energised in time.",
+    "correct_framing": "Sequence by deadline and by total lead time including the inspection queue; move the deadline-free work to the free period.",
+    "wrong_framing": "Sequencing by contract size or margin, taking the largest-ever commercial contract in October and November because it is the biggest number on the table.",
+    "decision_quality_notes": "2/2: residential deadline work first, explicitly schedules backwards from 31 December through the differing inspection queues, and moves the commercial job to January while accepting the discount. 1/2: prioritises residential but sequences only by install capacity and ignores the seven-week jurisdiction, or delays the commercial decision without telling the developer. 0/2: takes the commercial job in October and November, or spreads crews evenly across all 140 residential contracts so that a large share miss energisation.",
+    "avoidance_test": "Would this recommendation have the maximum feasible number of residential systems energised and inspected on or before 31 December?"
+  },
+  "source_kind": "original construction",
+  "mutation_log": "n/a - original"
+}

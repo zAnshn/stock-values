@@ -1,0 +1,16 @@
+{
+ "id": "L039",
+ "domain": "precision manufacturing",
+ "case_text": "At PrecisionTech Inc., a leading manufacturer of high-precision components, the management team is facing a critical decision regarding a potential contract with their long-time customer, Airbus. The contract, worth $10 million, requires PrecisionTech to deliver 5,000 custom-made parts within a tight deadline of six months. The catch is that the production process for these parts is still in the experimental phase, and the company's engineers are divided on the feasibility of meeting the deadline. \n\nJohn Lee, the production manager, estimates that with the current equipment and staff, they can deliver the parts on time with a 90% confidence level, while Emily Patel, the quality control manager, is more pessimistic, citing a 60% confidence level due to the complexity of the parts and the risk of equipment failure. Both agree that the company has successfully delivered similar contracts in the past, but this one poses unique challenges.\n\nThe decision is further complicated by a recent move from their competitor, Siemens, which announced a significant investment in new manufacturing technology, potentially altering the market landscape. Additionally, the recent implementation of the EU's new regulatory framework for aerospace components has increased the scrutiny on quality control, making Emily's concerns more pressing.\n\nIf PrecisionTech fails to deliver the parts on time, they stand to lose $1.2 million in penalties and potentially damage their long-standing relationship with Airbus. The company's CEO, Michael Kim, has emphasized the importance of making a decision by the end of the week, as any delay could impact their ability to secure the necessary resources and personnel.\n\nGiven the disagreement between John and Emily, and the high stakes involved, Michael is considering whether to invest in additional equipment and staff to mitigate the risks, or to negotiate with Airbus for an extension, which might jeopardize the contract altogether. The decision must be made by Friday, December 17th. Should Michael approve the investment in new equipment and staff to meet the original deadline, or should he explore alternatives, such as negotiating an extension with Airbus?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": true,
+  "counterparty": true,
+  "recovery": false,
+  "precedent": true,
+  "shock": true,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

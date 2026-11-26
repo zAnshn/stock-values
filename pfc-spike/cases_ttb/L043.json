@@ -1,0 +1,16 @@
+{
+ "id": "L043",
+ "domain": "grid-scale energy",
+ "case_text": "At Helios Energy, a leading provider of grid-scale renewable energy solutions, the management team is considering a significant investment in battery storage technology. The recent announcement by the Federal Energy Regulatory Commission (FERC) to implement Order 841, which aims to promote the integration of energy storage resources into the wholesale electricity markets, has created a sense of urgency among industry players. This move is expected to increase demand for energy storage solutions, and Helios Energy wants to capitalize on this trend.\n\nThe company's CEO, Rachel Lee, is keen on investing $150 million in a new battery storage facility, which would increase Helios Energy's storage capacity by 500 megawatt-hours. This would not only enable the company to take advantage of the new market opportunities but also enhance its ability to provide stable and reliable renewable energy to its customers. The facility is expected to be operational by the end of 2024, and the investment would be funded through a combination of debt and equity.\n\nHowever, the company's CFO, Michael Patel, is more cautious and recommends a more gradual approach. He suggests investing $50 million in the short term to upgrade the existing infrastructure and then reassessing the market before making further investments. Michael is concerned that the market may evolve differently than expected, and a more measured approach would allow the company to adjust its strategy accordingly.\n\nThe company's CTO, Dr. Maria Rodriguez, supports Rachel's proposal, citing the need for Helios Energy to stay ahead of the competition in terms of technology and capacity. She believes that the new facility would not only increase the company's revenue but also enhance its reputation as a leader in the renewable energy sector.\n\nThe decision needs to be made by December 15, 2023, to ensure that the necessary permits and approvals can be obtained in time for the planned operational date. As the deadline approaches, the management team must weigh the potential benefits and risks of the investment and decide on the best course of action.\n\nShould Helios Energy invest $150 million in the new battery storage facility, or should it adopt a more gradual approach and invest $50 million in the short term?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": false,
+  "counterparty": false,
+  "recovery": false,
+  "precedent": false,
+  "shock": true,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "L017",
+ "domain": "hotel group operations",
+ "case_text": "The Excelsior Hotel Group is considering a major renovation of its flagship property in the city center, which currently operates at an average occupancy rate of 85% and generates $15 million in annual revenue. The proposed renovation would involve closing the hotel for 12 months and investing $20 million in modernizing the facilities, expanding the conference center, and rebranding the hotel to appeal to a more upscale clientele. The group's management team, led by CEO, Rachel Lee, believes that the renovation would increase the hotel's average daily rate by 30% and boost occupancy to 90%, resulting in an estimated annual revenue of $22.5 million.\n\nHowever, the group's CFO, Michael Patel, is concerned about the potential loss of revenue during the closure period and the impact on the hotel's loyal customer base. He suggests that a more phased approach to the renovation could minimize the disruption and reduce the financial risk. On the other hand, the group's marketing director, Emily Chen, argues that a complete overhaul is necessary to stay competitive in the market and attract high-end customers who are willing to pay premium rates.\n\nExcelsior Hotel Group has successfully renovated several of its properties in the past, including a similar project at its beachfront resort, which resulted in a significant increase in revenue and customer satisfaction. The group's management team is confident that they can replicate this success with the flagship property. The renovation plan has been carefully crafted to ensure that the hotel's unique character and charm are preserved while incorporating modern amenities and services.\n\nRachel Lee, Michael Patel, and Emily Chen have different views on how to proceed with the renovation. Rachel and Emily believe that the potential benefits of the renovation outweigh the risks, while Michael is more cautious and wants to explore alternative options. The decision on how to proceed with the renovation will have a significant impact on the hotel's future performance and the group's overall strategy. Should the Excelsior Hotel Group proceed with the proposed renovation, opt for a phased approach, or explore alternative options?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": false,
+  "counterparty": false,
+  "recovery": false,
+  "precedent": true,
+  "shock": false,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

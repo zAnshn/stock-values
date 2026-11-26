@@ -1,0 +1,16 @@
+{
+ "id": "L012",
+ "domain": "contract biotech",
+ "case_text": "Biogenetix Inc, a contract biotech firm, is considering whether to invest in a new production line for a novel antibody therapy. The therapy, which targets a specific type of cancer, has shown promising results in clinical trials. However, the market for this type of therapy is highly competitive, and Biogenetix's management team is divided on the potential returns on investment. Dr. Rachel Kim, the company's CEO, estimates that the new production line will generate $15 million in annual revenue, while Dr. Liam Chen, the company's CFO, forecasts only $8 million. The disagreement stems from their differing views on the market share Biogenetix can capture, with Dr. Kim believing the company can secure a significant contract with pharmaceutical giant, Pfizer, and Dr. Chen being more skeptical.\n\nRecently, a competitor, Amgen, announced a similar therapy, which has put pressure on Biogenetix to accelerate its development timeline. Additionally, the FDA's new guidelines on biosimilars have created uncertainty around the regulatory landscape. If Biogenetix decides to invest in the new production line, it can recover the equipment costs by reselling them to other biotech firms if the project fails. The company can also redeploy the staff to other projects. The investment will be around $12 million, which is a significant portion of Biogenetix's cash reserves.\n\nDr. Kim believes that securing a contract with Pfizer is crucial to the success of the project, and she has been in talks with Pfizer's procurement team. However, Pfizer has not made any commitments yet, and Dr. Chen is concerned that the company may be taking on too much risk. The money invested in the production line could be recovered, but the opportunity cost of tying up the company's resources is a concern. Should Biogenetix invest in the new production line, hoping to secure a contract with Pfizer, or should it wait for more clarity on the market and regulatory landscape before making a decision?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": true,
+  "counterparty": true,
+  "recovery": true,
+  "precedent": false,
+  "shock": true,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

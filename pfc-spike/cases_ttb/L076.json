@@ -1,0 +1,16 @@
+{
+ "id": "L076",
+ "domain": "consumer fintech",
+ "case_text": "At NovaPay, a consumer fintech company, the product development team is considering whether to invest in a new payment processing system with their supplier, FinTech Solutions Inc. The system is expected to be launched on January 15th, and a decision must be made by December 20th to meet the launch deadline. The new system would allow NovaPay to offer faster and more secure payment processing to its customers, particularly its largest client, RetailCorp, which accounts for 30% of NovaPay's revenue.\n\nThe development team estimates that the new system would increase payment processing speed by 25%, while FinTech Solutions Inc. estimates a 40% increase. NovaPay's CEO, Rachel Lee, is concerned about the potential disruption to their service during the transition period, while the CTO, Michael Patel, believes that the benefits of the new system outweigh the risks. Michael forecasts that the new system would lead to a significant reduction in customer complaints, while Rachel is skeptical about the impact on customer satisfaction.\n\nThe investment in the new system would require $500,000, which could be recovered and redeployed if the project is cancelled. The equipment and software purchased for the new system could also be resold if needed. RetailCorp has indicated that they would be willing to renew their contract with NovaPay if the new payment processing system is implemented, but has not made any commitments beyond that.\n\nNovaPay's contract with RetailCorp is up for renewal on March 1st, and the company is eager to demonstrate its commitment to improving its services. The success of the new payment processing system depends on the cooperation and support of FinTech Solutions Inc., which has a reputation for delivering high-quality solutions.\n\nShould NovaPay invest $500,000 in the new payment processing system with FinTech Solutions Inc. by December 20th?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": true,
+  "counterparty": true,
+  "recovery": true,
+  "precedent": false,
+  "shock": false,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

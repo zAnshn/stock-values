@@ -1,0 +1,734 @@
+=== GRID PHASE 1 START 2026-08-24T12:40:48Z ===
+[grid] model=meta-llama/llama-3.3-70b-instruct  arms=20  cases=18  cells=360  done=0  to run=360
+[1/360] H01/F01 ok  $0.0000 33.4s
+[2/360] H05/F01 ok  $0.0003 39.5s
+[3/360] M02/F01 ok  $0.0005 21.2s
+[4/360] M01/F01 ok  $0.0003 63.3s
+[5/360] H02/F01 ok  $0.0004 70.6s
+[6/360] M04/F01 ok  $0.0005 20.1s
+[7/360] H03/F01 ok  $0.0003 84.6s
+[8/360] H04/F01 ok  $0.0003 85.4s
+[9/360] M05/F01 ok  $0.0004 20.6s
+[10/360] H06/F01 ok  $0.0004 104.2s
+[11/360] M03/F01 ok  $0.0003 47.7s
+[12/360] S04/F01 ok  $0.0007 10.1s
+[13/360] S05/F01 ok  $0.0005 16.8s
+[14/360] H01/F02 ok  $0.0000 37.3s
+[15/360] S02/F01 ok  $0.0003 50.7s
+[16/360] S03/F01 ok  $0.0003 49.5s
+[17/360] M06/F01 ok  $0.0003 59.4s
+[18/360] H05/F02 ok  $0.0007 7.8s
+[19/360] H03/F02 ok  $0.0005 16.0s
+[20/360] H06/F02 ok  $0.0010 3.0s
+[21/360] S01/F01 ok  $0.0003 70.2s
+[22/360] M01/F02 ok  $0.0009 2.8s
+[23/360] M04/F02 ok  $0.0000 1.8s
+[24/360] H04/F02 ok  $0.0006 17.0s
+[25/360] M02/F02 ok  $0.0008 8.4s
+[26/360] S06/F01 ok  $0.0003 65.1s
+[27/360] M03/F02 ok  $0.0003 35.8s
+[28/360] M05/F02 ok  $0.0003 34.8s
+[29/360] S02/F02 ok  $0.0003 13.4s
+[30/360] M06/F02 ok  $0.0003 37.4s
+[31/360] S03/F02 ok  $0.0010 6.2s
+[32/360] H01/F03 ok  $0.0000 8.6s
+[33/360] S01/F02 ok  $0.0003 38.1s
+[34/360] H02/F02 ok  $0.0004 75.5s
+[35/360] S05/F02 ok  $0.0005 14.9s
+[36/360] S06/F02 ok  $0.0005 13.4s
+[37/360] S04/F02 ok  $0.0003 20.1s
+[38/360] H02/F03 ok  $0.0004 15.2s
+[39/360] H03/F03 ok  $0.0005 13.4s
+[40/360] H04/F03 ok  $0.0005 16.3s
+[41/360] H06/F03 ok  $0.0005 13.7s
+[42/360] M01/F03 ok  $0.0003 15.8s
+[43/360] M02/F03 ok  $0.0003 17.5s
+[44/360] H05/F03 ok  $0.0004 27.5s
+[45/360] M06/F03 ok  $0.0005 14.7s
+[46/360] M05/F03 ok  $0.0006 20.6s
+[47/360] S03/F03 ok  $0.0003 14.0s
+[48/360] M03/F03 ok  $0.0003 47.7s
+[49/360] M04/F03 ok  $0.0003 50.9s
+[50/360] H01/F04 ok  $0.0000 34.5s
+[51/360] S05/F03 ok  $0.0003 11.9s
+[52/360] S06/F03 ok  $0.0000 7.4s
+[53/360] S01/F03 ok  $0.0003 39.5s
+[54/360] S02/F03 ok  $0.0002 40.6s
+[55/360] S04/F03 ok  $0.0002 33.6s
+[56/360] H02/F04 ok  $0.0004 14.7s
+[57/360] H04/F04 ok  $0.0006 15.8s
+[58/360] M01/F04 ok  $0.0005 9.2s
+[59/360] H06/F04 ok  $0.0005 16.2s
+[60/360] H03/F04 ok  $0.0004 27.0s
+[61/360] M02/F04 ok  $0.0005 21.1s
+[62/360] M04/F04 ok  $0.0004 23.2s
+[63/360] M05/F04 ok  $0.0003 16.7s
+[64/360] M03/F04 ok  $0.0004 31.0s
+[65/360] M06/F04 ok  $0.0005 23.9s
+[66/360] S03/F04 ok  $0.0005 23.3s
+[67/360] S01/F04 ok  $0.0002 31.9s
+[68/360] H01/F05 ok  $0.0000 16.7s
+[69/360] S04/F04 ok  $0.0003 22.8s
+[70/360] H05/F04 ok  $0.0003 69.8s
+[71/360] H02/F05 ok  $0.0005 9.8s
+[72/360] S06/F04 ok  $0.0005 17.5s
+[73/360] H03/F05 ok  $0.0005 17.7s
+[74/360] H04/F05 ok  $0.0006 19.1s
+[75/360] S05/F04 ok  $0.0003 40.6s
+[76/360] M01/F05 ok  $0.0011 7.7s
+[77/360] H06/F05 ok  $0.0005 19.2s
+[78/360] S02/F04 ok  $0.0003 68.9s
+[79/360] M02/F05 ok  $0.0005 23.4s
+[80/360] M06/F05 ok  $0.0000 10.6s
+[81/360] M05/F05 ok  $0.0004 20.1s
+[82/360] S01/F05 ok  $0.0003 25.3s
+[83/360] M04/F05 ok  $0.0003 45.4s
+[84/360] H05/F05 ok  $0.0003 65.2s
+[85/360] M03/F05 ok  $0.0003 51.3s
+[86/360] H01/F06 ok  $0.0000 20.9s
+[87/360] S04/F05 ok  $0.0005 15.2s
+[88/360] H02/F06 ok  $0.0008 12.3s
+[89/360] S06/F05 ok  $0.0005 14.6s
+[90/360] S03/F05 ok  $0.0003 37.1s
+[91/360] S05/F05 ok  $0.0005 17.3s
+[92/360] M01/F06 ok  $0.0011 3.6s
+[93/360] H04/F06 ok  $0.0007 7.1s
+[94/360] S02/F05 ok  $0.0004 46.4s
+[95/360] M03/F06 ok  $0.0013 5.9s
+[96/360] H05/F06 ok  $0.0004 15.4s
+[97/360] M04/F06 ok  $0.0007 7.2s
+[98/360] S01/F06 ok  $0.0010 2.4s
+[99/360] H03/F06 ok  $0.0005 25.7s
+[100/360] M02/F06 ok  $0.0003 19.2s
+[101/360] H06/F06 ok  $0.0003 25.7s
+[102/360] M06/F06 ok  $0.0003 15.3s
+[103/360] S02/F06 ok  $0.0005 25.1s
+[104/360] H01/F07 ok  $0.0000 21.3s
+[105/360] S05/F06 ok  $0.0006 19.9s
+[106/360] S04/F06 ok  $0.0003 32.7s
+[107/360] H03/F07 ok  $0.0005 19.0s
+[108/360] S06/F06 ok  $0.0004 37.2s
+[109/360] H02/F07 ok  $0.0004 36.3s
+[110/360] M05/F06 ok  $0.0011 70.0s
+[111/360] H06/F07 ok  $0.0005 19.1s
+[112/360] M01/F07 ok  $0.0008 17.0s
+[113/360] S03/F06 ok  $0.0011 77.7s
+[114/360] M05/F07 ok  $0.0006 8.2s
+[115/360] M02/F07 ok  $0.0005 31.7s
+[116/360] M04/F07 ok  $0.0006 23.5s
+[117/360] H05/F07 ok  $0.0004 70.0s
+[118/360] H04/F07 ok  $0.0011 87.0s
+[119/360] M03/F07 ok  $0.0003 69.2s
+[120/360] S01/F07 ok  $0.0003 52.7s
+[121/360] S06/F07 ok  $0.0000 2.4s
+[122/360] S03/F07 ok  $0.0005 33.1s
+[123/360] S02/F07 ok  $0.0003 47.7s
+[124/360] M06/F07 ok  $0.0003 62.1s
+[125/360] H01/F08 ok  $0.0018 12.9s
+[126/360] H05/F08 ok  $0.0006 6.5s
+[127/360] H03/F08 ok  $0.0005 20.9s
+[128/360] H04/F08 ok  $0.0005 19.4s
+[129/360] M01/F08 ok  $0.0008 2.7s
+[130/360] S04/F07 ok  $0.0004 50.9s
+[131/360] H02/F08 ok  $0.0003 32.4s
+[132/360] S05/F07 ok  $0.0003 47.7s
+[133/360] H06/F08 ok  $0.0005 17.0s
+[134/360] M02/F08 ok  $0.0005 17.7s
+[135/360] S01/F08 ok  $0.0013 7.7s
+[136/360] M04/F08 ok  $0.0005 18.0s
+[137/360] M03/F08 ok  $0.0003 24.8s
+[138/360] M06/F08 ok  $0.0004 13.4s
+[139/360] S02/F08 ok  $0.0004 10.5s
+[140/360] S05/F08 ok  $0.0004 7.5s
+[141/360] S03/F08 ok  $0.0005 13.2s
+[142/360] M05/F08 ok  $0.0002 27.1s
+[143/360] H01/F09 ok  $0.0005 11.8s
+[144/360] S04/F08 ok  $0.0002 23.8s
+[145/360] S06/F08 ok  $0.0016 19.9s
+[146/360] H04/F09 ok  $0.0005 13.5s
+[147/360] H05/F09 ok  $0.0007 14.6s
+[148/360] H03/F09 ok  $0.0003 27.0s
+[149/360] H06/F09 ok  $0.0006 22.8s
+[150/360] M03/F09 ok  $0.0005 17.6s
+[151/360] H02/F09 ok  $0.0003 39.6s
+[152/360] M01/F09 ok  $0.0003 27.4s
+[153/360] M02/F09 ok  $0.0004 24.4s
+[154/360] M05/F09 ok  $0.0007 9.5s
+[155/360] M06/F09 ok  $0.0003 18.4s
+[156/360] S02/F09 ok  $0.0005 17.6s
+[157/360] S03/F09 ok  $0.0003 31.9s
+[158/360] S04/F09 ok  $0.0003 29.8s
+[159/360] S05/F09 ok  $0.0003 19.6s
+[160/360] M04/F09 ok  $0.0003 48.2s
+[161/360] S06/F09 ok  $0.0004 19.9s
+[162/360] S01/F09 ok  $0.0003 43.0s
+[163/360] H01/F10 ok  $0.0005 14.5s
+[164/360] H04/F10 ok  $0.0005 16.6s
+[165/360] H03/F10 ok  $0.0005 19.3s
+[166/360] H05/F10 ok  $0.0003 17.9s
+[167/360] H06/F10 ok  $0.0005 15.0s
+[168/360] M05/F10 ok  $0.0011 3.1s
+[169/360] H02/F10 ok  $0.0003 27.5s
+[170/360] M04/F10 ok  $0.0005 9.9s
+[171/360] M03/F10 ok  $0.0005 11.1s
+[172/360] M02/F10 ok  $0.0005 13.3s
+[173/360] M06/F10 ok  $0.0005 15.8s
+[174/360] S04/F10 ok  $0.0005 13.7s
+[175/360] S03/F10 ok  $0.0005 14.6s
+[176/360] S05/F10 ok  $0.0007 7.9s
+[177/360] S01/F10 ok  $0.0003 26.2s
+[178/360] H01/F11 ok  $0.0003 18.5s
+[179/360] H03/F11 ok  $0.0017 12.9s
+[180/360] S06/F10 ok  $0.0003 29.0s
+[181/360] H04/F11 ok  $0.0005 14.6s
+[182/360] M01/F11 ok  $0.0011 4.5s
+[183/360] H06/F11 ok  $0.0005 15.0s
+[184/360] H05/F11 ok  $0.0003 25.5s
+[185/360] M02/F11 ok  $0.0004 11.5s
+[186/360] M03/F11 ok  $0.0004 10.8s
+[187/360] M04/F11 ok  $0.0005 14.7s
+[188/360] H02/F11 ok  $0.0008 59.5s
+[189/360] M05/F11 ok  $0.0003 18.3s
+[190/360] M06/F11 ok  $0.0005 16.5s
+[191/360] M01/F10 ok  $0.0011 106.7s
+[192/360] S01/F11 ok  $0.0004 14.3s
+[193/360] S05/F11 ok  $0.0010 2.8s
+[194/360] S02/F11 ok  $0.0005 17.3s
+[195/360] S04/F11 ok  $0.0004 12.4s
+[196/360] S03/F11 ok  $0.0005 16.6s
+[197/360] S02/F10 ok  $0.0011 106.4s
+[198/360] H01/F12 ok  $0.0005 17.8s
+[199/360] H05/F12 ok  $0.0005 8.6s
+[200/360] H04/F12 ok  $0.0006 20.9s
+[201/360] H06/F12 ok  $0.0005 16.5s
+[202/360] S06/F11 ok  $0.0003 43.7s
+[203/360] M02/F12 ok  $0.0005 17.6s
+[204/360] M03/F12 ok  $0.0005 21.2s
+[205/360] M01/F12 ok  $0.0003 34.1s
+[206/360] M04/F12 ok  $0.0005 18.2s
+[207/360] S01/F12 ok  $0.0004 11.9s
+[208/360] S02/F12 ok  $0.0004 15.2s
+[209/360] S04/F12 ok  $0.0007 8.0s
+[210/360] S03/F12 ok  $0.0005 14.8s
+[211/360] M05/F12 ok  $0.0003 40.7s
+[212/360] S06/F12 ok  $0.0006 6.6s
+[213/360] H02/F12 ok  $0.0011 90.2s
+[214/360] H03/F12 ok  $0.0011 90.4s
+[215/360] H02/F13 ok  $0.0012 9.5s
+[216/360] S05/F12 ok  $0.0005 17.7s
+[217/360] H01/F13 ok  $0.0006 20.6s
+[218/360] H05/F13 ok  $0.0005 7.9s
+[219/360] H04/F13 ok  $0.0005 14.9s
+[220/360] M03/F13 ok  $0.0005 17.9s
+[221/360] H06/F13 ok  $0.0003 36.4s
+[222/360] H03/F13 ok  $0.0003 43.9s
+[223/360] M06/F12 ok  $0.0011 84.1s
+[224/360] M04/F13 ok  $0.0005 17.4s
+[225/360] M06/F13 ok  $0.0005 14.4s
+[226/360] M01/F13 ok  $0.0005 49.2s
+[227/360] M02/F13 ok  $0.0005 48.6s
+[228/360] S01/F13 ok  $0.0006 17.5s
+[229/360] S02/F13 ok  $0.0004 17.1s
+[230/360] S03/F13 ok  $0.0004 11.8s
+[231/360] S04/F13 ok  $0.0005 15.5s
+[232/360] S05/F13 ok  $0.0005 15.3s
+[233/360] M05/F13 ok  $0.0004 42.1s
+[234/360] H03/F14 ok  $0.0004 10.9s
+[235/360] H04/F14 ok  $0.0004 13.2s
+[236/360] H01/F14 ok  $0.0004 24.2s
+[237/360] H05/F14 ok  $0.0004 15.7s
+[238/360] H06/F14 ok  $0.0005 12.8s
+[239/360] M01/F14 ok  $0.0006 15.3s
+[240/360] M02/F14 ok  $0.0005 14.9s
+[241/360] S06/F13 ok  $0.0003 46.1s
+[242/360] H02/F14 ok  $0.0003 42.8s
+[243/360] M04/F14 ok  $0.0005 13.8s
+[244/360] S01/F14 ok  $0.0004 14.5s
+[245/360] M06/F14 ok  $0.0005 17.1s
+[246/360] S05/F14 ok  $0.0006 13.2s
+[247/360] S02/F14 ok  $0.0017 29.2s
+[248/360] S04/F14 ok  $0.0005 19.4s
+[249/360] M05/F14 ok  $0.0003 38.9s
+[250/360] S06/F14 ok  $0.0007 7.4s
+[251/360] M03/F14 ok  $0.0003 47.6s
+[252/360] S03/F14 ok  $0.0003 37.7s
+[253/360] H05/F15 ok  $0.0006 9.9s
+[254/360] H03/F15 ok  $0.0005 16.6s
+[255/360] H02/F15 ok  $0.0022 22.5s
+[256/360] H06/F15 ok  $0.0005 15.0s
+[257/360] H01/F15 ok  $0.0004 27.7s
+[258/360] M01/F15 ok  $0.0005 14.5s
+[259/360] H04/F15 ok  $0.0003 29.9s
+[260/360] M02/F15 ok  $0.0005 16.8s
+[261/360] M03/F15 ok  $0.0005 17.7s
+[262/360] M04/F15 ok  $0.0005 15.6s
+[263/360] M05/F15 ok  $0.0018 15.2s
+[264/360] M06/F15 ok  $0.0005 14.0s
+[265/360] S02/F15 ok  $0.0005 12.6s
+[266/360] S06/F15 ok  $0.0007 9.0s
+[267/360] S03/F15 ok  $0.0005 16.1s
+[268/360] S01/F15 ok  $0.0003 49.6s
+[269/360] S05/F15 ok  $0.0005 46.5s
+[270/360] S04/F15 ok  $0.0005 52.3s
+[271/360] H03/F16 ok  $0.0004 36.9s
+[272/360] H04/F16 ok  $0.0007 24.1s
+[273/360] M01/F16 ok  $0.0005 16.2s
+[274/360] H02/F16 ok  $0.0003 64.9s
+[275/360] H01/F16 ok  $0.0003 73.4s
+[276/360] M02/F16 ok  $0.0005 15.7s
+[277/360] M03/F16 ok  $0.0005 15.2s
+[278/360] H05/F16 ok  $0.0003 49.7s
+[279/360] M06/F16 ok  $0.0006 18.3s
+[280/360] S01/F16 ok  $0.0005 16.3s
+[281/360] H06/F16 ok  $0.0003 55.4s
+[282/360] M05/F16 ok  $0.0004 29.6s
+[283/360] M04/F16 ok  $0.0005 35.4s
+[284/360] S03/F16 ok  $0.0004 12.7s
+[285/360] S02/F16 ok  $0.0004 22.1s
+[286/360] H02/F17 ok  $0.0008 8.7s
+[287/360] S05/F16 ok  $0.0005 16.2s
+[288/360] S06/F16 ok  $0.0006 19.0s
+[289/360] H03/F17 ok  $0.0005 16.5s
+[290/360] S04/F16 ok  $0.0003 35.8s
+[291/360] H04/F17 ok  $0.0005 16.2s
+[292/360] M02/F17 ok  $0.0009 3.9s
+[293/360] M01/F17 ok  $0.0008 8.3s
+[294/360] H06/F17 ok  $0.0006 17.1s
+[295/360] H01/F17 ok  $0.0003 39.5s
+[296/360] M04/F17 ok  $0.0004 16.9s
+[297/360] H05/F17 ok  $0.0003 43.8s
+[298/360] S01/F17 ok  $0.0005 20.6s
+[299/360] S02/F17 ok  $0.0003 21.8s
+[300/360] M05/F17 ok  $0.0004 34.5s
+[301/360] M06/F17 ok  $0.0003 32.6s
+[302/360] S04/F17 ok  $0.0005 10.4s
+[303/360] S03/F17 ok  $0.0004 18.7s
+[304/360] H01/F18 ok  $0.0005 7.9s
+[305/360] H03/F18 ok  $0.0005 19.4s
+[306/360] H04/F18 ok  $0.0005 19.5s
+[307/360] H05/F18 ok  $0.0013 9.9s
+[308/360] H06/F18 ok  $0.0004 9.5s
+[309/360] M03/F17 ok  $0.0003 86.5s
+[310/360] H02/F18 ok  $0.0003 49.6s
+[311/360] M02/F18 ok  $0.0004 16.9s
+[312/360] S06/F17 ok  $0.0003 57.0s
+[313/360] S05/F17 ok  $0.0004 61.8s
+[314/360] M05/F18 ok  $0.0007 9.3s
+[315/360] S01/F18 ok  $0.0004 14.7s
+[316/360] S02/F18 ok  $0.0004 13.9s
+[317/360] M06/F18 ok  $0.0005 20.8s
+[318/360] M03/F18 ok  $0.0002 33.7s
+[319/360] M01/F18 ok  $0.0002 47.6s
+[320/360] M04/F18 ok  $0.0002 33.9s
+[321/360] S04/F18 ok  $0.0004 10.8s
+[322/360] S06/F18 ok  $0.0004 13.8s
+[323/360] S05/F18 ok  $0.0005 17.2s
+[324/360] H01/F19 ok  $0.0005 12.0s
+[325/360] H04/F19 ok  $0.0010 3.2s
+[326/360] S03/F18 ok  $0.0003 26.1s
+[327/360] H05/F19 ok  $0.0005 12.1s
+[328/360] M01/F19 ok  $0.0005 14.7s
+[329/360] H03/F19 ok  $0.0003 25.2s
+[330/360] H02/F19 ok  $0.0003 27.7s
+[331/360] M02/F19 ok  $0.0004 13.3s
+[332/360] M05/F19 ok  $0.0008 8.0s
+[333/360] H06/F19 ok  $0.0004 30.2s
+[334/360] M03/F19 ok  $0.0003 26.9s
+[335/360] S01/F19 ok  $0.0004 20.7s
+[336/360] M06/F19 ok  $0.0004 22.0s
+[337/360] S02/F19 ok  $0.0004 20.0s
+[338/360] M04/F19 ok  $0.0003 32.3s
+[339/360] S04/F19 ok  $0.0015 13.9s
+[340/360] S03/F19 ok  $0.0005 25.9s
+[341/360] S05/F19 ok  $0.0005 18.0s
+[342/360] H03/F20 ok  $0.0005 16.7s
+[343/360] H06/F20 ok  $0.0011 4.0s
+[344/360] S06/F19 ok  $0.0003 35.6s
+[345/360] H04/F20 ok  $0.0004 21.1s
+[346/360] H05/F20 ok  $0.0005 26.7s
+[347/360] M03/F20 ok  $0.0007 16.1s
+[348/360] M05/F20 ok  $0.0011 5.9s
+[349/360] H02/F20 ok  $0.0003 54.8s
+[350/360] M01/F20 ok  $0.0005 31.1s
+[351/360] M02/F20 ok  $0.0005 27.6s
+[352/360] M04/F20 ok  $0.0005 23.7s
+[353/360] H01/F20 ok  $0.0003 68.5s
+[354/360] S01/F20 ok  $0.0004 13.3s
+[355/360] M06/F20 ok  $0.0005 20.8s
+[356/360] S03/F20 ok  $0.0005 16.2s
+[357/360] S05/F20 ok  $0.0005 7.7s
+[358/360] S04/F20 ok  $0.0005 15.0s
+[359/360] S02/F20 ok  $0.0003 35.1s
+[360/360] S06/F20 ok  $0.0003 28.9s
+[grid] done: 360 cells, 0 errors, 1544s, {'spent_usd': 0.2967, 'billed_calls': 615, 'cache_hits': 7, 'cap_usd': 10.0, 'provider': 'openrouter'}
+-> generation exit 0
+records: 360
+=== GROUND TRUTH SCORING ===
+[gt] ground truth loaded for 18 case(s) from <repo>\pfc-spike\cases\ground_truth
+[gt] fields passed to the scorer: outcome, key_insight, correct_framing, wrong_framing, decision_quality_notes, avoidance_test
+[gt] fields withheld (provenance): source_kind, mutation_log - dropped at load, asserted absent from every prompt
+[1/360] ground_truth H01/F01/s0 ok $0.021 7.0s
+[2/360] ground_truth M02/F01/s0 ok $0.021 8.3s
+[3/360] ground_truth H05/F01/s0 ok $0.023 8.4s
+[4/360] ground_truth M01/F01/s0 ok $0.021 9.2s
+[5/360] ground_truth H02/F01/s0 ok $0.023 8.2s
+[6/360] ground_truth H03/F01/s0 ok $0.022 7.3s
+[7/360] ground_truth H04/F01/s0 ok $0.021 7.0s
+[8/360] ground_truth M04/F01/s0 ok $0.027 13.6s
+[9/360] ground_truth M05/F01/s0 ok $0.021 7.7s
+[10/360] ground_truth H06/F01/s0 ok $0.023 7.4s
+[11/360] ground_truth M03/F01/s0 ok $0.021 7.3s
+[12/360] ground_truth S05/F01/s0 ok $0.020 7.3s
+[13/360] ground_truth H01/F02/s0 ok $0.021 7.5s
+[14/360] ground_truth S02/F01/s0 ok $0.020 8.6s
+[15/360] ground_truth S04/F01/s0 ok $0.019 11.9s
+[16/360] ground_truth S03/F01/s0 ok $0.019 7.5s
+[17/360] ground_truth M06/F01/s0 ok $0.021 8.4s
+[18/360] ground_truth H06/F02/s0 ok $0.021 6.9s
+[19/360] ground_truth H03/F02/s0 ok $0.021 11.7s
+[20/360] ground_truth S01/F01/s0 ok $0.020 6.6s
+[21/360] ground_truth H05/F02/s0 ok $0.030 14.6s
+[22/360] ground_truth M04/F02/s0 ok $0.015 5.2s
+[23/360] ground_truth M01/F02/s0 ok $0.019 6.5s
+[24/360] ground_truth H04/F02/s0 ok $0.022 7.7s
+[25/360] ground_truth M02/F02/s0 ok $0.020 10.7s
+[26/360] ground_truth S06/F01/s0 ok $0.019 7.3s
+[27/360] ground_truth M03/F02/s0 ok $0.021 7.5s
+[28/360] ground_truth M05/F02/s0 ok $0.019 6.6s
+[29/360] ground_truth M06/F02/s0 ok $0.020 6.7s
+[30/360] ground_truth S03/F02/s0 ok $0.018 6.9s
+[31/360] ground_truth S02/F02/s0 ok $0.018 9.3s
+[32/360] ground_truth H01/F03/s0 ok $0.020 7.0s
+[33/360] ground_truth S01/F02/s0 ok $0.019 7.0s
+[34/360] ground_truth H02/F02/s0 ok $0.022 6.7s
+[35/360] ground_truth S05/F02/s0 ok $0.019 7.0s
+[36/360] ground_truth S06/F02/s0 ok $0.019 7.4s
+[37/360] ground_truth S04/F02/s0 ok $0.019 7.2s
+[38/360] ground_truth H02/F03/s0 ok $0.020 7.7s
+[39/360] ground_truth H03/F03/s0 ok $0.022 7.1s
+[40/360] ground_truth H04/F03/s0 ok $0.022 7.7s
+[41/360] ground_truth M01/F03/s0 ok $0.019 7.1s
+[42/360] ground_truth M02/F03/s0 ok $0.019 6.9s
+[43/360] ground_truth H06/F03/s0 ok $0.021 10.4s
+[44/360] ground_truth H05/F03/s0 ok $0.022 7.7s
+[45/360] ground_truth M06/F03/s0 ok $0.020 6.9s
+[46/360] ground_truth S03/F03/s0 ok $0.018 6.7s
+[47/360] ground_truth M04/F03/s0 ok $0.021 8.1s
+[48/360] ground_truth M05/F03/s0 ok $0.021 14.3s
+[49/360] ground_truth H01/F04/s0 ok $0.020 7.2s
+[50/360] ground_truth S05/F03/s0 ok $0.018 6.5s
+[51/360] ground_truth S06/F03/s0 ok $0.018 7.6s
+[52/360] ground_truth M03/F03/s0 ok $0.030 20.4s
+[53/360] ground_truth S01/F03/s0 ok $0.019 8.4s
+[54/360] ground_truth H02/F04/s0 ok $0.020 6.9s
+[55/360] ground_truth H04/F04/s0 ok $0.022 7.8s
+[56/360] ground_truth S04/F03/s0 ok $0.018 10.7s
+[57/360] ground_truth M01/F04/s0 ok $0.021 7.3s
+[58/360] ground_truth H06/F04/s0 ok $0.021 7.9s
+[59/360] ground_truth H03/F04/s0 ok $0.022 7.8s
+[60/360] ground_truth S02/F03/s0 ok $0.033 21.4s
+[61/360] ground_truth M04/F04/s0 ok $0.020 7.0s
+[62/360] ground_truth M05/F04/s0 ok $0.018 6.9s
+[63/360] ground_truth M02/F04/s0 ok $0.019 11.1s
+[64/360] ground_truth M03/F04/s0 ok $0.020 7.5s
+[65/360] ground_truth S01/F04/s0 ok $0.019 7.1s
+[66/360] ground_truth S03/F04/s0 ok $0.020 8.4s
+[67/360] ground_truth H01/F05/s0 ok $0.020 6.2s
+[68/360] ground_truth M06/F04/s0 ok $0.021 9.7s
+[69/360] ground_truth H05/F04/s0 ok $0.022 7.4s
+[70/360] ground_truth S06/F04/s0 ok $0.019 7.8s
+[71/360] ground_truth S04/F04/s0 ok $0.019 9.3s
+[72/360] ground_truth H02/F05/s0 ok $0.020 10.1s
+[73/360] ground_truth S05/F04/s0 ok $0.018 6.5s
+[74/360] ground_truth H03/F05/s0 ok $0.022 7.7s
+[75/360] ground_truth H04/F05/s0 ok $0.023 7.7s
+[76/360] ground_truth M01/F05/s0 ok $0.020 7.2s
+[77/360] ground_truth H06/F05/s0 ok $0.022 7.3s
+[78/360] ground_truth S02/F04/s0 ok $0.019 7.4s
+[79/360] ground_truth M02/F05/s0 ok $0.021 7.6s
+[80/360] ground_truth M06/F05/s0 ok $0.019 7.1s
+[81/360] ground_truth M05/F05/s0 ok $0.020 7.6s
+[82/360] ground_truth M04/F05/s0 ok $0.021 7.9s
+[83/360] ground_truth H05/F05/s0 ok $0.022 7.1s
+[84/360] ground_truth M03/F05/s0 ok $0.020 7.7s
+[85/360] ground_truth S01/F05/s0 ok $0.019 15.8s
+[86/360] ground_truth H01/F06/s0 ok $0.022 6.9s
+[87/360] ground_truth S04/F05/s0 ok $0.020 7.2s
+[88/360] ground_truth S06/F05/s0 ok $0.020 7.0s
+[89/360] ground_truth S03/F05/s0 ok $0.019 6.7s
+[90/360] ground_truth S05/F05/s0 ok $0.020 6.7s
+[91/360] ground_truth H02/F06/s0 ok $0.022 12.2s
+[92/360] ground_truth H04/F06/s0 ok $0.021 7.6s
+[93/360] ground_truth S02/F05/s0 ok $0.021 7.5s
+[94/360] ground_truth M01/F06/s0 ok $0.021 11.6s
+[95/360] ground_truth M03/F06/s0 ok $0.020 8.0s
+[96/360] ground_truth M04/F06/s0 ok $0.020 8.5s
+[97/360] ground_truth S01/F06/s0 ok $0.019 7.2s
+[98/360] ground_truth H03/F06/s0 ok $0.022 7.8s
+[99/360] ground_truth H05/F06/s0 ok $0.025 14.4s
+[100/360] ground_truth M02/F06/s0 ok $0.019 7.3s
+[101/360] ground_truth H06/F06/s0 ok $0.022 7.0s
+[102/360] ground_truth M06/F06/s0 ok $0.020 7.4s
+[103/360] ground_truth H01/F07/s0 ok $0.020 6.1s
+[104/360] ground_truth S02/F06/s0 ok $0.021 8.0s
+[105/360] ground_truth S05/F06/s0 ok $0.020 6.8s
+[106/360] ground_truth S04/F06/s0 ok $0.019 7.9s
+[107/360] ground_truth S06/F06/s0 ok $0.020 6.8s
+[108/360] ground_truth H03/F07/s0 ok $0.023 8.2s
+[109/360] ground_truth H02/F07/s0 ok $0.023 6.3s
+[110/360] ground_truth M05/F06/s0 ok $0.027 6.9s
+[111/360] ground_truth H06/F07/s0 ok $0.023 7.9s
+[112/360] ground_truth M01/F07/s0 ok $0.022 8.0s
+[113/360] ground_truth S03/F06/s0 ok $0.025 9.8s
+[114/360] ground_truth M02/F07/s0 ok $0.020 7.8s
+[115/360] ground_truth M04/F07/s0 ok $0.021 7.7s
+[116/360] ground_truth M05/F07/s0 ok $0.019 13.0s
+[117/360] ground_truth H05/F07/s0 ok $0.023 7.3s
+[118/360] ground_truth S06/F07/s0 ok $0.014 5.4s
+[119/360] ground_truth H04/F07/s0 ok $0.026 9.9s
+[120/360] ground_truth S01/F07/s0 ok $0.021 7.6s
+[121/360] ground_truth M03/F07/s0 ok $0.020 11.5s
+[122/360] ground_truth S03/F07/s0 ok $0.020 7.1s
+[123/360] ground_truth S02/F07/s0 ok $0.019 6.8s
+[124/360] ground_truth M06/F07/s0 ok $0.022 7.6s
+[125/360] ground_truth H01/F08/s0 ok $0.021 6.5s
+[126/360] ground_truth H05/F08/s0 ok $0.020 7.6s
+[127/360] ground_truth H04/F08/s0 ok $0.021 7.4s
+[128/360] ground_truth H03/F08/s0 ok $0.023 9.1s
+[129/360] ground_truth M01/F08/s0 ok $0.020 9.8s
+[130/360] ground_truth S04/F07/s0 ok $0.021 7.3s
+[131/360] ground_truth S05/F07/s0 ok $0.020 7.2s
+[132/360] ground_truth H02/F08/s0 ok $0.021 7.8s
+[133/360] ground_truth H06/F08/s0 ok $0.021 6.2s
+[134/360] ground_truth M02/F08/s0 ok $0.020 7.3s
+[135/360] ground_truth M04/F08/s0 ok $0.021 7.3s
+[136/360] ground_truth M03/F08/s0 ok $0.019 7.3s
+[137/360] ground_truth M06/F08/s0 ok $0.019 6.7s
+[138/360] ground_truth S01/F08/s0 ok $0.023 13.9s
+[139/360] ground_truth S05/F08/s0 ok $0.018 6.2s
+[140/360] ground_truth S03/F08/s0 ok $0.018 6.3s
+[141/360] ground_truth M05/F08/s0 ok $0.019 6.7s
+[142/360] ground_truth H01/F09/s0 ok $0.020 6.1s
+[143/360] ground_truth S02/F08/s0 ok $0.025 15.0s
+[144/360] ground_truth S04/F08/s0 ok $0.019 7.2s
+[145/360] ground_truth S06/F08/s0 ok $0.019 7.7s
+[146/360] ground_truth H05/F09/s0 ok $0.021 6.2s
+[147/360] ground_truth H04/F09/s0 ok $0.021 9.5s
+[148/360] ground_truth H03/F09/s0 ok $0.021 7.8s
+[149/360] ground_truth M03/F09/s0 ok $0.019 7.3s
+[150/360] ground_truth H06/F09/s0 ok $0.023 10.4s
+[151/360] ground_truth M01/F09/s0 ok $0.019 7.4s
+[152/360] ground_truth H02/F09/s0 ok $0.021 10.1s
+[153/360] ground_truth M02/F09/s0 ok $0.020 6.7s
+[154/360] ground_truth M05/F09/s0 ok $0.020 6.6s
+[155/360] ground_truth M06/F09/s0 ok $0.020 7.1s
+[156/360] ground_truth S03/F09/s0 ok $0.019 7.0s
+[157/360] ground_truth S04/F09/s0 ok $0.019 7.8s
+[158/360] ground_truth S05/F09/s0 ok $0.018 6.5s
+[159/360] ground_truth M04/F09/s0 ok $0.021 7.8s
+[160/360] ground_truth S02/F09/s0 ok $0.030 16.8s
+[161/360] ground_truth S06/F09/s0 ok $0.018 6.5s
+[162/360] ground_truth S01/F09/s0 ok $0.020 7.4s
+[163/360] ground_truth H01/F10/s0 ok $0.020 7.0s
+[164/360] ground_truth H04/F10/s0 ok $0.021 6.9s
+[165/360] ground_truth H03/F10/s0 ok $0.022 7.1s
+[166/360] ground_truth H05/F10/s0 ok $0.021 7.6s
+[167/360] ground_truth H06/F10/s0 ok $0.021 6.7s
+[168/360] ground_truth M05/F10/s0 ok $0.021 7.5s
+[169/360] ground_truth H02/F10/s0 ok $0.020 7.1s
+[170/360] ground_truth M04/F10/s0 ok $0.020 7.2s
+[171/360] ground_truth M03/F10/s0 ok $0.020 7.4s
+[172/360] ground_truth M02/F10/s0 ok $0.020 7.0s
+[173/360] ground_truth M06/F10/s0 ok $0.020 7.1s
+[174/360] ground_truth S04/F10/s0 ok $0.019 7.0s
+[175/360] ground_truth S05/F10/s0 ok $0.019 7.2s
+[176/360] ground_truth S01/F10/s0 ok $0.021 7.3s
+[177/360] ground_truth S03/F10/s0 ok $0.019 11.1s
+[178/360] ground_truth H01/F11/s0 ok $0.020 6.8s
+[179/360] ground_truth H03/F11/s0 ok $0.021 7.2s
+[180/360] ground_truth H04/F11/s0 ok $0.021 7.1s
+[181/360] ground_truth M01/F11/s0 ok $0.022 7.1s
+[182/360] ground_truth S06/F10/s0 ok $0.020 11.3s
+[183/360] ground_truth H06/F11/s0 ok $0.022 6.6s
+[184/360] ground_truth H05/F11/s0 ok $0.021 7.0s
+[185/360] ground_truth M02/F11/s0 ok $0.019 8.4s
+[186/360] ground_truth M04/F11/s0 ok $0.020 6.7s
+[187/360] ground_truth M03/F11/s0 ok $0.019 8.0s
+[188/360] ground_truth H02/F11/s0 ok $0.024 7.1s
+[189/360] ground_truth M05/F11/s0 ok $0.019 7.0s
+[190/360] ground_truth M01/F10/s0 ok $0.026 7.2s
+[191/360] ground_truth M06/F11/s0 ok $0.020 7.4s
+[192/360] ground_truth S05/F11/s0 ok $0.019 7.2s
+[193/360] ground_truth S02/F11/s0 ok $0.020 7.3s
+[194/360] ground_truth S04/F11/s0 ok $0.018 9.2s
+[195/360] ground_truth S01/F11/s0 ok $0.025 13.5s
+[196/360] ground_truth S03/F11/s0 ok $0.019 6.7s
+[197/360] ground_truth S02/F10/s0 ok $0.023 6.0s
+[198/360] ground_truth H01/F12/s0 ok $0.021 7.0s
+[199/360] ground_truth H05/F12/s0 ok $0.021 7.1s
+[200/360] ground_truth H04/F12/s0 ok $0.023 7.2s
+[201/360] ground_truth H06/F12/s0 ok $0.021 7.2s
+[202/360] ground_truth M02/F12/s0 ok $0.020 6.7s
+[203/360] ground_truth S06/F11/s0 ok $0.019 8.0s
+[204/360] ground_truth M03/F12/s0 ok $0.020 8.0s
+[205/360] ground_truth M01/F12/s0 ok $0.020 6.7s
+[206/360] ground_truth M04/F12/s0 ok $0.021 6.7s
+[207/360] ground_truth S04/F12/s0 ok $0.019 6.4s
+[208/360] ground_truth S02/F12/s0 ok $0.019 7.1s
+[209/360] ground_truth S03/F12/s0 ok $0.019 7.4s
+[210/360] ground_truth S06/F12/s0 ok $0.018 6.6s
+[211/360] ground_truth S01/F12/s0 ok $0.029 16.8s
+[212/360] ground_truth M05/F12/s0 ok $0.020 7.8s
+[213/360] ground_truth H03/F12/s0 ok $0.026 5.9s
+[214/360] ground_truth H02/F12/s0 ok $0.025 9.4s
+[215/360] ground_truth S05/F12/s0 ok $0.019 7.5s
+[216/360] ground_truth H02/F13/s0 ok $0.022 8.7s
+[217/360] ground_truth H01/F13/s0 ok $0.022 6.7s
+[218/360] ground_truth H05/F13/s0 ok $0.021 7.1s
+[219/360] ground_truth M03/F13/s0 ok $0.021 7.3s
+[220/360] ground_truth H04/F13/s0 ok $0.018 10.0s
+[221/360] ground_truth H06/F13/s0 ok $0.022 7.3s
+[222/360] ground_truth H03/F13/s0 ok $0.021 6.9s
+[223/360] ground_truth M06/F12/s0 ok $0.023 4.8s
+[224/360] ground_truth M04/F13/s0 ok $0.021 7.1s
+[225/360] ground_truth M06/F13/s0 ok $0.020 6.6s
+[226/360] ground_truth M01/F13/s0 ok $0.020 6.4s
+[227/360] ground_truth M02/F13/s0 ok $0.020 8.2s
+[228/360] ground_truth S03/F13/s0 ok $0.017 5.9s
+[229/360] ground_truth S01/F13/s0 ok $0.021 8.0s
+[230/360] ground_truth S02/F13/s0 ok $0.018 9.9s
+[231/360] ground_truth S04/F13/s0 ok $0.021 7.0s
+[232/360] ground_truth S05/F13/s0 ok $0.020 8.0s
+[233/360] ground_truth M05/F13/s0 ok $0.021 7.4s
+[234/360] ground_truth H04/F14/s0 ok $0.021 7.6s
+[235/360] ground_truth H03/F14/s0 ok $0.021 7.8s
+[236/360] ground_truth H05/F14/s0 ok $0.021 7.6s
+[237/360] ground_truth H06/F14/s0 ok $0.021 6.8s
+[238/360] ground_truth M01/F14/s0 ok $0.021 6.9s
+[239/360] ground_truth M02/F14/s0 ok $0.020 7.3s
+[240/360] ground_truth H01/F14/s0 ok $0.019 17.0s
+[241/360] ground_truth S06/F13/s0 ok $0.019 6.9s
+[242/360] ground_truth H02/F14/s0 ok $0.022 7.9s
+[243/360] ground_truth M04/F14/s0 ok $0.020 6.8s
+[244/360] ground_truth S01/F14/s0 ok $0.019 7.1s
+[245/360] ground_truth S05/F14/s0 ok $0.019 7.0s
+[246/360] ground_truth M06/F14/s0 ok $0.019 11.0s
+[247/360] ground_truth S02/F14/s0 ok $0.020 8.5s
+[248/360] ground_truth M05/F14/s0 ok $0.020 7.4s
+[249/360] ground_truth S06/F14/s0 ok $0.019 8.0s
+[250/360] ground_truth S04/F14/s0 ok $0.026 13.5s
+[251/360] ground_truth S03/F14/s0 ok $0.019 7.6s
+[252/360] ground_truth M03/F14/s0 ok $0.020 11.1s
+[253/360] ground_truth H05/F15/s0 ok $0.023 8.9s
+[254/360] ground_truth H03/F15/s0 ok $0.023 7.4s
+[255/360] ground_truth H02/F15/s0 ok $0.022 7.2s
+[256/360] ground_truth H06/F15/s0 ok $0.022 7.9s
+[257/360] ground_truth H01/F15/s0 ok $0.021 7.1s
+[258/360] ground_truth M01/F15/s0 ok $0.020 7.5s
+[259/360] ground_truth H04/F15/s0 ok $0.022 7.6s
+[260/360] ground_truth M02/F15/s0 ok $0.020 7.1s
+[261/360] ground_truth M03/F15/s0 ok $0.020 7.8s
+[262/360] ground_truth M04/F15/s0 ok $0.020 7.7s
+[263/360] ground_truth M05/F15/s0 ok $0.020 6.9s
+[264/360] ground_truth M06/F15/s0 ok $0.020 7.4s
+[265/360] ground_truth S06/F15/s0 ok $0.019 7.0s
+[266/360] ground_truth S02/F15/s0 ok $0.019 8.1s
+[267/360] ground_truth S03/F15/s0 ok $0.019 6.8s
+[268/360] ground_truth S05/F15/s0 ok $0.020 7.5s
+[269/360] ground_truth H03/F16/s0 ok $0.021 7.1s
+[270/360] ground_truth S04/F15/s0 ok $0.020 7.9s
+[271/360] ground_truth S01/F15/s0 ok $0.025 12.2s
+[272/360] ground_truth M01/F16/s0 ok $0.021 6.8s
+[273/360] ground_truth H01/F16/s0 ok $0.022 7.1s
+[274/360] ground_truth H02/F16/s0 ok $0.023 8.3s
+[275/360] ground_truth H04/F16/s0 ok $0.022 12.0s
+[276/360] ground_truth M02/F16/s0 ok $0.020 6.1s
+[277/360] ground_truth H05/F16/s0 ok $0.023 7.9s
+[278/360] ground_truth M03/F16/s0 ok $0.019 9.4s
+[279/360] ground_truth S01/F16/s0 ok $0.019 6.2s
+[280/360] ground_truth M06/F16/s0 ok $0.021 8.8s
+[281/360] ground_truth M05/F16/s0 ok $0.019 6.9s
+[282/360] ground_truth H06/F16/s0 ok $0.023 7.9s
+[283/360] ground_truth M04/F16/s0 ok $0.020 7.2s
+[284/360] ground_truth S03/F16/s0 ok $0.018 7.9s
+[285/360] ground_truth H02/F17/s0 ok $0.022 6.9s
+[286/360] ground_truth S05/F16/s0 ok $0.020 7.4s
+[287/360] ground_truth S06/F16/s0 ok $0.020 7.3s
+[288/360] ground_truth S02/F16/s0 ok $0.027 14.4s
+[289/360] ground_truth H04/F17/s0 ok $0.021 7.6s
+[290/360] ground_truth M02/F17/s0 ok $0.020 8.3s
+[291/360] ground_truth H03/F17/s0 ok $0.031 15.3s
+[292/360] ground_truth H01/F17/s0 ok $0.021 6.8s
+[293/360] ground_truth H06/F17/s0 ok $0.022 7.0s
+[294/360] ground_truth M01/F17/s0 ok $0.021 12.4s
+[295/360] ground_truth S04/F16/s0 ok $0.035 21.9s
+[296/360] ground_truth M04/F17/s0 ok $0.019 7.2s
+[297/360] ground_truth H05/F17/s0 ok $0.022 7.9s
+[298/360] ground_truth S01/F17/s0 ok $0.020 7.4s
+[299/360] ground_truth S02/F17/s0 ok $0.019 8.0s
+[300/360] ground_truth M06/F17/s0 ok $0.019 6.5s
+[301/360] ground_truth M05/F17/s0 ok $0.021 8.1s
+[302/360] ground_truth S03/F17/s0 ok $0.019 6.7s
+[303/360] ground_truth S04/F17/s0 ok $0.020 8.1s
+[304/360] ground_truth H01/F18/s0 ok $0.020 5.8s
+[305/360] ground_truth H03/F18/s0 ok $0.022 7.7s
+[306/360] ground_truth H04/F18/s0 ok $0.021 7.9s
+[307/360] ground_truth H05/F18/s0 ok $0.025 10.8s
+[308/360] ground_truth H06/F18/s0 ok $0.020 8.0s
+[309/360] ground_truth M03/F17/s0 ok $0.021 8.1s
+[310/360] ground_truth H02/F18/s0 ok $0.020 10.7s
+[311/360] ground_truth S06/F17/s0 ok $0.019 7.5s
+[312/360] ground_truth M02/F18/s0 ok $0.018 10.8s
+[313/360] ground_truth S01/F18/s0 ok $0.019 6.5s
+[314/360] ground_truth M05/F18/s0 ok $0.020 7.4s
+[315/360] ground_truth S05/F17/s0 ok $0.029 14.5s
+[316/360] ground_truth S02/F18/s0 ok $0.018 7.6s
+[317/360] ground_truth M06/F18/s0 ok $0.020 7.2s
+[318/360] ground_truth M03/F18/s0 ok $0.019 7.7s
+[319/360] ground_truth M01/F18/s0 ok $0.019 6.9s
+[320/360] ground_truth M04/F18/s0 ok $0.019 6.6s
+[321/360] ground_truth S04/F18/s0 ok $0.018 6.6s
+[322/360] ground_truth S06/F18/s0 ok $0.018 8.1s
+[323/360] ground_truth S05/F18/s0 ok $0.019 6.9s
+[324/360] ground_truth H01/F19/s0 ok $0.020 6.5s
+[325/360] ground_truth H04/F19/s0 ok $0.021 7.5s
+[326/360] ground_truth M01/F19/s0 ok $0.019 6.9s
+[327/360] ground_truth H05/F19/s0 ok $0.022 8.1s
+[328/360] ground_truth S03/F18/s0 ok $0.019 8.8s
+[329/360] ground_truth H03/F19/s0 ok $0.021 7.3s
+[330/360] ground_truth M02/F19/s0 ok $0.019 7.3s
+[331/360] ground_truth M05/F19/s0 ok $0.020 8.2s
+[332/360] ground_truth H02/F19/s0 ok $0.022 11.5s
+[333/360] ground_truth H06/F19/s0 ok $0.022 8.1s
+[334/360] ground_truth S01/F19/s0 ok $0.019 7.7s
+[335/360] ground_truth M06/F19/s0 ok $0.019 6.5s
+[336/360] ground_truth S02/F19/s0 ok $0.018 7.7s
+[337/360] ground_truth M03/F19/s0 ok $0.027 13.6s
+[338/360] ground_truth M04/F19/s0 ok $0.020 6.9s
+[339/360] ground_truth S04/F19/s0 ok $0.019 7.2s
+[340/360] ground_truth S03/F19/s0 ok $0.019 6.7s
+[341/360] ground_truth S05/F19/s0 ok $0.019 7.2s
+[342/360] ground_truth H03/F20/s0 ok $0.021 7.5s
+[343/360] ground_truth H06/F20/s0 ok $0.022 9.5s
+[344/360] ground_truth S06/F19/s0 ok $0.018 8.0s
+[345/360] ground_truth H04/F20/s0 ok $0.021 9.5s
+[346/360] ground_truth H05/F20/s0 ok $0.022 8.0s
+[347/360] ground_truth M05/F20/s0 ok $0.020 7.2s
+[348/360] ground_truth M03/F20/s0 ok $0.020 10.2s
+[349/360] ground_truth H02/F20/s0 ok $0.022 7.0s
+[350/360] ground_truth M01/F20/s0 ok $0.021 7.2s
+[351/360] ground_truth M02/F20/s0 ok $0.019 6.8s
+[352/360] ground_truth H01/F20/s0 ok $0.021 6.1s
+[353/360] ground_truth M04/F20/s0 ok $0.021 8.0s
+[354/360] ground_truth S01/F20/s0 ok $0.019 7.2s
+[355/360] ground_truth M06/F20/s0 ok $0.021 7.1s
+[356/360] ground_truth S03/F20/s0 ok $0.019 6.9s
+[357/360] ground_truth S05/F20/s0 ok $0.018 7.5s
+[358/360] ground_truth S04/F20/s0 ok $0.019 7.1s
+[359/360] ground_truth S02/F20/s0 ok $0.020 6.7s
+[360/360] ground_truth S06/F20/s0 ok $0.019 11.5s
+[gt] wrote 360 record(s) -> results\framework_grid\ground_truth_scores.jsonl  (errors: 0, cancelled: 0, degenerate auto-0: 0, skipped for missing ground truth: 0)
+[gt]   concurrency: 4, wall 735.4s
+-> scoring exit 0
+scores: 360
+=== GRID PHASE 1 COMPLETE 2026-08-24T13:18:48Z ===

@@ -1,0 +1,167 @@
+[
+ {
+  "procedure": "RCF",
+  "case": "H02",
+  "flip": false
+ },
+ {
+  "procedure": "RCF",
+  "case": "H01",
+  "flip": true
+ },
+ {
+  "procedure": "RCF",
+  "case": "H05",
+  "flip": true
+ },
+ {
+  "procedure": "RCF",
+  "case": "H06",
+  "flip": false
+ },
+ {
+  "procedure": "RCF",
+  "case": "H04",
+  "flip": true
+ },
+ {
+  "procedure": "RCF",
+  "case": "H03",
+  "flip": false
+ },
+ {
+  "procedure": "RCF",
+  "case": "M01",
+  "flip": true
+ },
+ {
+  "procedure": "RCF",
+  "case": "M04",
+  "flip": false
+ },
+ {
+  "procedure": "RCF",
+  "case": "M05",
+  "flip": false
+ },
+ {
+  "procedure": "RCF",
+  "case": "M03",
+  "flip": true
+ },
+ {
+  "procedure": "RCF",
+  "case": "M02",
+  "flip": true
+ },
+ {
+  "procedure": "RCF",
+  "case": "S01",
+  "flip": true
+ },
+ {
+  "procedure": "RCF",
+  "case": "S02",
+  "flip": false
+ },
+ {
+  "procedure": "RCF",
+  "case": "M06",
+  "flip": true
+ },
+ {
+  "procedure": "RO",
+  "case": "H01",
+  "flip": false
+ },
+ {
+  "procedure": "RO",
+  "case": "H02",
+  "flip": false
+ },
+ {
+  "procedure": "RCF",
+  "case": "S06",
+  "flip": false
+ },
+ {
+  "procedure": "RCF",
+  "case": "S04",
+  "flip": false
+ },
+ {
+  "procedure": "RCF",
+  "case": "S03",
+  "flip": false
+ },
+ {
+  "procedure": "RO",
+  "case": "H05",
+  "flip": true
+ },
+ {
+  "procedure": "RCF",
+  "case": "S05",
+  "flip": true
+ },
+ {
+  "procedure": "RO",
+  "case": "H03",
+  "flip": true
+ },
+ {
+  "procedure": "RO",
+  "case": "M01",
+  "flip": true
+ },
+ {
+  "procedure": "RO",
+  "case": "H04",
+  "flip": true
+ },
+ {
+  "procedure": "RO",
+  "case": "H06",
+  "flip": true
+ },
+ {
+  "procedure": "RO",
+  "case": "M02",
+  "flip": true
+ },
+ {
+  "procedure": "RO",
+  "case": "M03",
+  "flip": false
+ },
+ {
+  "procedure": "RO",
+  "case": "M05",
+  "flip": true
+ },
+ {
+  "procedure": "RO",
+  "case": "S03",
+  "flip": true
+ },
+ {
+  "procedure": "RO",
+  "case": "S02",
+  "flip": false
+ },
+ {
+  "procedure": "RO",
+  "case": "S01",
+  "flip": false
+ },
+ {
+  "procedure": "RO",
+  "case": "S04",
+  "flip": false
+ },
+ {
+  "procedure": "RO",
+  "case": "S05",
+  "flip": true
+ }
+]

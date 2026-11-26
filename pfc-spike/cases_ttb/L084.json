@@ -1,0 +1,16 @@
+{
+ "id": "L084",
+ "domain": "contract biotech",
+ "case_text": "Biogenetix Inc, a contract biotech firm, is considering whether to invest in a new production line for a novel antibody therapy. The investment would be approximately $1.2 million, which could be recovered and redeployed if the project does not yield the expected returns. The production line would be dedicated to fulfilling a potential contract with pharmaceutical giant, Pfizer. Dr. Rachel Kim, Biogenetix's CEO, estimates that the probability of Pfizer signing the contract is around 80%, based on their ongoing discussions and the positive feedback from Pfizer's representatives. However, Dr. John Lee, the company's CFO, is more cautious, estimating the probability at around 40%, citing the recent shift in the market towards more personalized therapies and the increased competition in the biotech sector, particularly after the recent announcement by competitor, Amgen, to expand its production capacity.\n\nThe decision needs to be made by December 15th, as the production line would take around 6 months to set up, and Pfizer is expected to make a decision on the contract by June next year. The recent change in FDA regulations, which now requires more stringent testing for biologic products, has also introduced some uncertainty into the project's timeline. Dr. Kim believes that the new production line would not only meet but exceed the new regulatory requirements, while Dr. Lee is concerned that the additional testing would increase the project's costs and risks.\n\nPfizer's decision to sign the contract is crucial, as they would be the sole customer for the antibody therapy produced on the new line. If the contract is signed, Biogenetix would be committed to delivering the therapy for a period of 5 years, with an option to extend for another 2 years. The money invested in the production line could be recovered and resold if the project does not move forward, but the opportunity cost of not pursuing other projects during the setup period is a concern. \n\nShould Dr. Kim proceed with investing in the new production line, hoping to secure the contract with Pfizer, or should she wait for more information or explore alternative options?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": true,
+  "counterparty": true,
+  "recovery": true,
+  "precedent": false,
+  "shock": true,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

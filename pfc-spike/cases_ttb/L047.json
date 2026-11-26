@@ -1,0 +1,16 @@
+{
+ "id": "L047",
+ "domain": "vocational education",
+ "case_text": "The vocational education division of the Melbourne Institute of Technology is considering whether to invest in new equipment for its automotive training program. The program is due to start on February 1st and a decision must be made by January 15th to ensure the equipment is installed and ready for use. The new equipment would cost $120,000, but it is estimated that it could be resold for around $80,000 if the program is not successful.\n\nThe division's manager, Rachel Lee, believes that the new equipment is essential to provide students with the latest technology and to maintain the program's reputation. She estimates that the new equipment would increase student enrollment by 20%, resulting in an additional $150,000 in revenue per year. However, the division's financial controller, David Kim, disagrees, citing concerns about the cost and the potential risk of the program not attracting enough students. He estimates that the new equipment would only increase enrollment by 5%, resulting in an additional $37,500 in revenue per year.\n\nThe Melbourne Institute of Technology has previously invested in new equipment for its engineering program, which resulted in a 15% increase in enrollment. However, the automotive training program is a different field and it is unclear whether the same success can be replicated. If the program is not successful and the equipment is resold, the division would lose $40,000.\n\nThe money invested in the new equipment could be recovered, resold, or redeployed to other programs if it is not successful. Rachel and David have different views on the potential return on investment, but both agree that the decision is critical to the success of the program.\n\nIf the program fails to attract enough students, the division would lose $40,000. The decision must be made by January 15th. Should the Melbourne Institute of Technology invest in the new equipment for its automotive training program?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": true,
+  "counterparty": false,
+  "recovery": true,
+  "precedent": true,
+  "shock": false,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "L061",
+ "domain": "waste management",
+ "case_text": "GreenCycle, a waste management company, is considering a proposal to invest in a new recycling facility that would allow them to process a significant amount of plastic waste from their largest customer, PolyCorp. The facility would require an upfront investment of $1.2 million and would be located near PolyCorp's manufacturing plant. GreenCycle's CEO, Rachel Lee, believes that the facility would increase efficiency and reduce costs in the long run, but she needs to convince PolyCorp's procurement manager, David Kim, to commit to a long-term contract.\n\nGreenCycle's operations manager, Michael Patel, estimates that the new facility would increase their recycling capacity by 30%, allowing them to process an additional 10,000 tons of plastic waste per year. However, PolyCorp's sustainability manager, Emily Chen, estimates that their plastic waste output would only increase by 15% over the next few years, which would not justify the investment in the new facility.\n\nDavid Kim has indicated that PolyCorp is willing to commit to a 5-year contract, but only if GreenCycle can guarantee a minimum recycling rate of 90%. Rachel Lee is confident that the new facility would allow them to meet this target, but Michael Patel is more cautious, citing potential technical issues and staffing challenges.\n\nThe success of the investment depends on PolyCorp's commitment to the contract, as they are the only customer that would be using the new facility. Rachel Lee needs to decide whether to invest in the new recycling facility, which would require a significant upfront investment, in the hopes of securing a long-term contract with PolyCorp.\n\nShould GreenCycle invest $1.2 million in the new recycling facility in anticipation of a long-term contract with PolyCorp?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": true,
+  "counterparty": true,
+  "recovery": false,
+  "precedent": false,
+  "shock": false,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

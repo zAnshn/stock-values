@@ -1,0 +1,16 @@
+{
+ "id": "L020",
+ "domain": "water utility",
+ "case_text": "Aquana Water Services is considering replacing a section of its aging pipeline infrastructure in the northern part of the city, with a decision required by October 15th to meet the upcoming winter maintenance schedule. The current pipeline is experiencing frequent leaks, resulting in an estimated 500,000 gallons of water lost per day, which if left unrepaired, could increase to 750,000 gallons by the end of the year, costing the utility around $375,000 annually. \n\nEngineer Michael Patel estimates that replacing the pipeline will cost around $2.5 million, while his colleague, Engineer Rachel Lee, forecasts the cost to be closer to $3.2 million due to unforeseen excavation challenges. Both engineers agree that the new pipeline will reduce water loss significantly, but they disagree on the best material to use, with Patel advocating for a more expensive but durable option and Lee suggesting a cheaper alternative that may have a shorter lifespan.\n\nThe funds allocated for this project can be recovered and redeployed if the decision is made to postpone or cancel it. Aquana Water Services has successfully replaced similar pipeline sections in the past, such as the project completed three years ago in the southern part of the city, which resulted in significant reductions in water loss and maintenance costs.\n\nIf the replacement fails to reduce water loss as anticipated, Aquana Water Services stands to lose around $200,000 in wasted resources and potential regulatory fines. The decision on how to proceed with the pipeline replacement must balance the costs, potential water savings, and the risk of failure.\n\nGiven the estimates and forecasts from Engineers Patel and Lee, and considering the potential risks and benefits, what course of action should Aquana Water Services take regarding the replacement of the pipeline by October 15th?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": true,
+  "counterparty": false,
+  "recovery": true,
+  "precedent": true,
+  "shock": false,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

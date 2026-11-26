@@ -1,0 +1,16 @@
+{
+ "id": "L006",
+ "domain": "two-sided marketplace",
+ "case_text": "RideHub, a two-sided marketplace connecting freelance drivers with customers, is considering a partnership with logistics company, QuickDeliver, to expand its services into same-day delivery. The partnership would require RideHub to invest in new technology and training for its drivers. RideHub's CEO, Rachel Lee, is weighing the potential benefits and risks of the partnership. The company has successfully partnered with a food delivery service, FoodieExpress, in the past, but this new partnership would require a significant investment of $1.2 million.\n\nThe proposal is on the table because of a recent move by competitor, DriveNow, which launched a same-day delivery service last month, putting pressure on RideHub to respond. Additionally, the new California Assembly Bill 5, which went into effect on January 1, 2020, has increased the complexity of managing freelance drivers, making partnerships like the one with QuickDeliver more attractive.\n\nRideHub's CFO, Michael Patel, estimates that the partnership will increase revenue by 15% within the first year, while the company's Head of Operations, Emily Chen, forecasts a more modest 5% increase, citing concerns about the potential disruption to the existing business. Both estimates are based on historical data and market research, but they reflect fundamentally different views on the potential of the partnership.\n\nThe success of the partnership depends on QuickDeliver's ability to provide a steady stream of delivery requests, which would be negotiated through a revenue-sharing agreement. QuickDeliver's CEO, David Kim, has expressed enthusiasm for the partnership, but RideHub's management team is aware that his company has a reputation for being demanding in its negotiations.\n\nThe decision must be made by March 15th, when the contract with QuickDeliver is set to be finalized. Rachel Lee is considering whether to proceed with the partnership, and if so, whether to negotiate further or accept the current terms. Should RideHub invest in the partnership with QuickDeliver, or explore alternative strategies to remain competitive in the market?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": true,
+  "counterparty": true,
+  "recovery": false,
+  "precedent": true,
+  "shock": true,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

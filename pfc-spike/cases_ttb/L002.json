@@ -1,0 +1,16 @@
+{
+ "id": "L002",
+ "domain": "hospital operations",
+ "case_text": "The hospital administration at St. Michael's Medical Center is facing a difficult decision regarding the allocation of resources for the upcoming flu season. Dr. Rachel Kim, the Chief Medical Officer, and John Lee, the Chief Financial Officer, have differing opinions on how to proceed. The decision must be made by October 15th, as the hospital needs to finalize its budget and resource allocation for the season.\n\nDr. Kim estimates that the hospital will see a 20% increase in patient admissions due to the flu season, citing the recent outbreak of a new strain of the virus in the region. On the other hand, John Lee forecasts a 10% increase, pointing to the hospital's historical data and the fact that the new strain is not as severe as initially thought. The disagreement between the two estimates has significant implications for the hospital's resource allocation, including the number of beds, staff, and equipment needed.\n\nThe hospital has experience with similar situations, having successfully managed a surge in patient admissions during the COVID-19 pandemic. The recent move by competitor hospital, Mercy General, to expand its emergency department has also put pressure on St. Michael's to ensure it has sufficient capacity to meet demand. Furthermore, the new regulation requiring hospitals to report flu season preparedness has added an extra layer of complexity to the decision.\n\nThe resources allocated to the flu season can be recovered, resold, or redeployed if not fully utilized, providing some flexibility in the decision-making process. Dr. Kim argues that it is better to err on the side of caution and allocate more resources to ensure the hospital can meet the potential surge in demand. John Lee, on the other hand, believes that the hospital should take a more conservative approach to resource allocation, citing the need to manage costs and optimize resource utilization.\n\nThe decision question is: Should St. Michael's Medical Center allocate resources based on Dr. Kim's estimate of a 20% increase in patient admissions or John Lee's estimate of a 10% increase, and what are the key factors that should inform this decision by October 15th?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": true,
+  "counterparty": false,
+  "recovery": true,
+  "precedent": true,
+  "shock": true,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

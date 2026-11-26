@@ -1,0 +1,16 @@
+{
+ "id": "L073",
+ "domain": "regional logistics",
+ "case_text": "Regional Logistics Corporation is facing a decision on whether to invest in new warehouse facilities in the city of Omaha, following the recent announcement by the US Department of Transportation to increase funding for infrastructure development in the Midwest. The company's logistics manager, John Lee, estimates that the new facilities will generate an additional $1.2 million in revenue per year, while the financial controller, Emily Patel, forecasts a more modest $800,000 per year. Both agree that the investment of $5 million can be recovered and resold if the project does not yield the expected returns.\n\nThe new facilities are expected to be operational by the end of the year, and the decision needs to be made by March 15th to ensure timely construction and equipment installation. The company's CEO, Michael Kim, is concerned about the potential risks of overcapacity in the region, especially after the recent expansion of competitor, Midwest Transport Inc., into the Omaha market.\n\nIf the investment fails to generate the expected revenue, the company stands to lose $750,000 per year in operating costs. However, the assets can be redeployed or resold to minimize the losses. John Lee argues that the growth potential in the region justifies the investment, while Emily Patel is more cautious, citing the potential risks of market fluctuations.\n\nThe recent increase in e-commerce demand has led to a surge in logistics investments in the region, and Regional Logistics Corporation needs to decide whether to capitalize on this trend. The company has the financial resources to invest in the new facilities, but the decision needs to be made quickly to ensure a timely entry into the market.\n\nBy March 15th, Regional Logistics Corporation needs to decide whether to invest $5 million in the new warehouse facilities in Omaha. Should they proceed with the investment?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": true,
+  "counterparty": false,
+  "recovery": true,
+  "precedent": false,
+  "shock": true,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

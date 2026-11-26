@@ -1,0 +1,983 @@
+{
+ "model": "meta-llama/llama-3.3-70b-instruct",
+ "k": 5,
+ "median": 0.2366666666666667,
+ "disagreement": {
+  "H01": 0.35,
+  "H02": 0.6599999999999999,
+  "H03": 0.16000000000000003,
+  "H04": 0.2433333333333333,
+  "H05": 0.0,
+  "H06": 0.12,
+  "M01": 0.0,
+  "M02": 0.2733333333333333,
+  "M03": 0.439047619047619,
+  "M04": 0.0,
+  "M05": 0.23333333333333328,
+  "M06": 0.6666666666666667,
+  "S01": 0.5142857142857142,
+  "S02": 0.0,
+  "S03": 0.20714285714285718,
+  "S04": 0.16000000000000003,
+  "S05": 0.0,
+  "S06": 0.24,
+  "L001": 0.24,
+  "L002": 0.31785714285714284,
+  "L003": 0.15000000000000002,
+  "L004": 0.2333333333333334,
+  "L005": 0.0,
+  "L006": 0.45392857142857146,
+  "L007": 0.0,
+  "L008": 0.2523809523809524,
+  "L009": 0.06666666666666665,
+  "L010": 0.0,
+  "L011": 0.0,
+  "L012": 0.8161375661375662,
+  "L013": 0.07999999999999996,
+  "L014": 0.0,
+  "L015": 0.480952380952381,
+  "L016": 0.1333333333333333,
+  "L017": 0.0,
+  "L018": 0.5380952380952382,
+  "L019": 0.2666666666666667,
+  "L020": 0.2857142857142857,
+  "L021": 0.22999999999999998,
+  "L022": 0.12,
+  "L023": 0.3285714285714286,
+  "L024": 0.8166666666666667,
+  "L025": 0.0,
+  "L026": 0.39,
+  "L027": 0.18666666666666665,
+  "L028": 0.16000000000000003,
+  "L029": 0.20000000000000007,
+  "L030": 0.0,
+  "L031": 0.0,
+  "L032": 0.5004761904761905,
+  "L033": 0.19285714285714284,
+  "L034": 0.4,
+  "L035": 0.16000000000000003,
+  "L036": 0.4296428571428571,
+  "L037": 0.24,
+  "L038": 0.06666666666666665,
+  "L039": 0.0,
+  "L040": 0.4,
+  "L041": 0.7015476190476191,
+  "L042": 0.375,
+  "L043": 0.30000000000000004,
+  "L044": 0.0,
+  "L045": 0.0,
+  "L046": 0.0,
+  "L047": 0.0,
+  "L048": 0.6988095238095238,
+  "L049": 0.0,
+  "L050": 0.32333333333333336,
+  "L051": 0.2595238095238095,
+  "L052": 0.6730158730158731,
+  "L053": 0.38,
+  "L054": 0.4046428571428571,
+  "L055": 0.6452380952380952,
+  "L056": 0.0,
+  "L057": 0.6709090909090909,
+  "L058": 0.0,
+  "L059": 0.2571428571428571,
+  "L060": 0.6103174603174604,
+  "L061": 0.4748809523809524,
+  "L062": 0.19999999999999996,
+  "L063": 0.0,
+  "L064": 0.24,
+  "L065": 0.3755952380952381,
+  "L066": 0.0,
+  "L067": 0.45892857142857146,
+  "L068": 0.29166666666666663,
+  "L069": 0.1333333333333333,
+  "L070": 0.07999999999999996,
+  "L071": 0.15999999999999992,
+  "L072": 0.28500000000000003,
+  "L073": 0.1333333333333333,
+  "L074": 0.3464285714285714,
+  "L075": 0.07999999999999996,
+  "L076": 0.2523809523809524,
+  "L077": 0.31999999999999995,
+  "L078": 0.0,
+  "L079": 0.0,
+  "L080": 0.27,
+  "L081": 0.39714285714285713,
+  "L082": 0.0,
+  "L083": 0.3285714285714286,
+  "L084": 0.7031746031746031,
+  "L085": 0.2333333333333334,
+  "L086": 0.5154761904761904,
+  "L087": 0.1333333333333333,
+  "L088": 0.21333333333333337,
+  "L089": 0.5391269841269841,
+  "L090": 0.525
+ },
+ "labels": {
+  "H01": 1,
+  "H02": 1,
+  "H03": 0,
+  "H04": 1,
+  "H05": 0,
+  "H06": 0,
+  "M01": 0,
+  "M02": 1,
+  "M03": 1,
+  "M04": 0,
+  "M05": 0,
+  "M06": 1,
+  "S01": 1,
+  "S02": 0,
+  "S03": 0,
+  "S04": 0,
+  "S05": 0,
+  "S06": 1,
+  "L001": 1,
+  "L002": 1,
+  "L003": 0,
+  "L004": 0,
+  "L005": 0,
+  "L006": 1,
+  "L007": 0,
+  "L008": 1,
+  "L009": 0,
+  "L010": 0,
+  "L011": 0,
+  "L012": 1,
+  "L013": 0,
+  "L014": 0,
+  "L015": 1,
+  "L016": 0,
+  "L017": 0,
+  "L018": 1,
+  "L019": 1,
+  "L020": 1,
+  "L021": 0,
+  "L022": 0,
+  "L023": 1,
+  "L024": 1,
+  "L025": 0,
+  "L026": 1,
+  "L027": 0,
+  "L028": 0,
+  "L029": 0,
+  "L030": 0,
+  "L031": 0,
+  "L032": 1,
+  "L033": 0,
+  "L034": 1,
+  "L035": 0,
+  "L036": 1,
+  "L037": 1,
+  "L038": 0,
+  "L039": 0,
+  "L040": 1,
+  "L041": 1,
+  "L042": 1,
+  "L043": 1,
+  "L044": 0,
+  "L045": 0,
+  "L046": 0,
+  "L047": 0,
+  "L048": 1,
+  "L049": 0,
+  "L050": 1,
+  "L051": 1,
+  "L052": 1,
+  "L053": 1,
+  "L054": 1,
+  "L055": 1,
+  "L056": 0,
+  "L057": 1,
+  "L058": 0,
+  "L059": 1,
+  "L060": 1,
+  "L061": 1,
+  "L062": 0,
+  "L063": 0,
+  "L064": 1,
+  "L065": 1,
+  "L066": 0,
+  "L067": 1,
+  "L068": 1,
+  "L069": 0,
+  "L070": 0,
+  "L071": 0,
+  "L072": 1,
+  "L073": 0,
+  "L074": 1,
+  "L075": 0,
+  "L076": 1,
+  "L077": 1,
+  "L078": 0,
+  "L079": 0,
+  "L080": 1,
+  "L081": 1,
+  "L082": 0,
+  "L083": 1,
+  "L084": 1,
+  "L085": 0,
+  "L086": 1,
+  "L087": 0,
+  "L088": 0,
+  "L089": 1,
+  "L090": 1
+ },
+ "decisions": {
+  "H01": [
+   "Split the products now.",
+   "Split the products now.",
+   "Split pricing, keep bundle intact immediately.",
+   "Split the products now.",
+   "Split the products now."
+  ],
+  "H02": [
+   "Implement Adaptive Brake Assist without dual sensors.",
+   "Implement as currently designed immediately.",
+   "Implement as currently designed immediately.",
+   "Implement single sensor Adaptive Brake Assist now.",
+   "Implement Adaptive Brake Assist without dual sensors."
+  ],
+  "H03": [
+   "Conduct the head-to-head study immediately.",
+   "Conduct the validation study immediately.",
+   "Conduct the head-to-head study immediately.",
+   "Conduct the head-to-head study immediately.",
+   "Conduct the head-to-head study immediately."
+  ],
+  "H04": [
+   "Reject the segment at proposed size.",
+   "Reject the segment at proposed size.",
+   "Reject the segment at proposed size.",
+   "Reject the segment at proposed size immediately.",
+   "Reject proposed segment expansion immediately."
+  ],
+  "H05": [
+   "Reject the growth round offer now.",
+   "Reject the growth round offer now.",
+   "Reject the growth round offer now.",
+   "Reject the growth round offer now.",
+   "Reject the growth round offer now."
+  ],
+  "H06": [
+   "Reject the 140 million dollar plant.",
+   "Reject the 140 million dollar plant.",
+   "Reject the 140 million dollar plant.",
+   "Reject the 140 million dollar plant investment.",
+   "Reject the 140 million dollar plant investment."
+  ],
+  "M01": [
+   "Buy the double-entry ledger platform now.",
+   "Buy the double-entry ledger platform now.",
+   "Buy the double-entry ledger platform now.",
+   "Buy the double-entry ledger platform now.",
+   "Buy the double-entry ledger platform now."
+  ],
+  "M02": [
+   "Fix the first metro first.",
+   "Fix the first metro first.",
+   "Fix the first metro area operations.",
+   "Fix the first metro first.",
+   "Fix the first metro operations now."
+  ],
+  "M03": [
+   "Introduce hybrid pricing model immediately.",
+   "Implement hybrid pricing model immediately.",
+   "Introduce hybrid pricing model now.",
+   "Implement hybrid pricing immediately.",
+   "Implement hybrid pricing model now."
+  ],
+  "M04": [
+   "Choose the Hybrid option now.",
+   "Choose Hybrid option now.",
+   "Choose the Hybrid option now.",
+   "Choose the Hybrid option now.",
+   "Choose Hybrid option now."
+  ],
+  "M05": [
+   "Defer cutover until after peak season.",
+   "Defer cutover until January after peak season.",
+   "Defer cutover until after peak season.",
+   "Defer cutover until January after peak season.",
+   "Defer cutover until January."
+  ],
+  "M06": [
+   "Negotiate the contract terms carefully.",
+   "Decline the offer immediately.",
+   "Negotiate terms to mitigate risks.",
+   "Decline the offer immediately.",
+   "Decline the offer immediately."
+  ],
+  "S01": [
+   "Recertify trailers first immediately.",
+   "Prioritize trailer recertification immediately.",
+   "Prioritize trailer recertification immediately.",
+   "Recertify trailers first immediately.",
+   "Prioritize trailer recertification immediately."
+  ],
+  "S02": [
+   "Migrate Vessel immediately.",
+   "Migrate Vessel immediately.",
+   "Migrate Vessel immediately.",
+   "Migrate Vessel immediately.",
+   "Migrate Vessel immediately."
+  ],
+  "S03": [
+   "Implement lead technologist's optimization plan immediately.",
+   "Implement the lead technologist's proposal immediately.",
+   "Implement lead technologist's optimization proposal immediately",
+   "Implement lead technologist's proposal immediately.",
+   "Implement lead technologist's proposal immediately."
+  ],
+  "S04": [
+   "Replace the worn locating fixture now.",
+   "Replace the worn locating fixture now.",
+   "Replace the worn locating fixture now.",
+   "Replace the fixture now.",
+   "Replace the worn locating fixture now."
+  ],
+  "S05": [
+   "Renew Nadia's contract immediately.",
+   "Renew Nadia's contract immediately.",
+   "Renew Nadia's contract immediately.",
+   "Renew Nadia's contract immediately.",
+   "Renew Nadia's contract immediately."
+  ],
+  "S06": [
+   "Prioritize residential installations first.",
+   "Prioritize residential installations immediately.",
+   "Prioritize residential installations immediately.",
+   "Prioritize residential installations first.",
+   "Prioritize residential installations first."
+  ],
+  "L001": [
+   "Invest in the warehouse space immediately.",
+   "Invest in the warehouse space immediately.",
+   "Invest in warehouse space now.",
+   "Invest in the warehouse space now.",
+   "Invest in warehouse space immediately."
+  ],
+  "L002": [
+   "Allocate resources for 20% increase immediately.",
+   "Allocate resources for 20% increase immediately.",
+   "Allocate for 20% increase immediately.",
+   "Allocate resources for 20% increase immediately.",
+   "Allocate resources based on Dr Kim's estimate immediately."
+  ],
+  "L003": [
+   "Invest in retooling immediately.",
+   "Invest $1.2 million in retooling immediately.",
+   "Invest in retooling immediately.",
+   "Invest $1.2 million in retooling immediately.",
+   "Invest in retooling immediately."
+  ],
+  "L004": [
+   "Invest $1.2 million in Nova Credit partnership.",
+   "Invest in Nova Credit partnership immediately.",
+   "Invest $1.2 million in Nova Credit partnership.",
+   "Invest $1.2 million in Nova Credit partnership.",
+   "Invest in Nova Credit partnership now."
+  ],
+  "L005": [
+   "Invest in the plugin development now.",
+   "Invest in the plugin development now.",
+   "Invest in the plugin development now.",
+   "Invest in the plugin development now.",
+   "Invest in the plugin development now."
+  ],
+  "L006": [
+   "Invest in QuickDeliver partnership immediately.",
+   "Invest in QuickDeliver partnership now.",
+   "Invest in QuickDeliver partnership immediately.",
+   "Invest in QuickDeliver partnership immediately.",
+   "Negotiate the partnership terms carefully now."
+  ],
+  "L007": [
+   "Accept Tesla's proposal immediately.",
+   "Accept Tesla's proposal immediately.",
+   "Accept Tesla's proposal immediately.",
+   "Accept Tesla's proposal immediately.",
+   "Accept Tesla's proposal immediately."
+  ],
+  "L008": [
+   "Offer Rachel 20% revenue share deal.",
+   "Offer Rachel a 20% revenue share deal.",
+   "Offer Rachel Lee a 20% revenue share.",
+   "Offer Rachel Lee a 20% revenue share.",
+   "Offer Rachel a revenue share deal immediately."
+  ],
+  "L009": [
+   "Lease the irrigation system for one year.",
+   "Lease the irrigation system for one year immediately.",
+   "Lease the irrigation system for one year.",
+   "Lease the irrigation system for one year.",
+   "Lease the irrigation system for one year."
+  ],
+  "L010": [
+   "Proceed with the highway interchange proposal immediately.",
+   "Proceed with the highway interchange proposal immediately.",
+   "Proceed with the highway interchange proposal immediately.",
+   "Proceed with the highway interchange proposal immediately.",
+   "Proceed with the highway interchange proposal immediately."
+  ],
+  "L011": [
+   "Launch the renewable energy program immediately.",
+   "Launch the renewable energy program immediately.",
+   "Launch the renewable energy program immediately.",
+   "Launch the renewable energy program immediately.",
+   "Launch the renewable energy program immediately."
+  ],
+  "L012": [
+   "Wait for market clarity before investing.",
+   "Delay investment until more clarity is obtained.",
+   "",
+   "Wait for Pfizer commitment.",
+   "Delay investment until more clarity is achieved."
+  ],
+  "L013": [
+   "Proceed with the product launch immediately.",
+   "Proceed with cautious product launch immediately.",
+   "Proceed with the product launch immediately.",
+   "Proceed with the product launch immediately.",
+   "Proceed with the product launch immediately."
+  ],
+  "L014": [
+   "Upgrade stormwater drainage network immediately.",
+   "Upgrade stormwater drainage network immediately.",
+   "Upgrade stormwater drainage network immediately.",
+   "Upgrade stormwater drainage network immediately.",
+   "Upgrade stormwater drainage network immediately."
+  ],
+  "L015": [
+   "Decline the policy offer immediately.",
+   "Offer policy at increased premium price.",
+   "Offer policy with increased premium price.",
+   "Decline the policy offer to Omega Shipping immediately.",
+   "Offer policy at increased premium price."
+  ],
+  "L016": [
+   "Invest in the new cell tower now.",
+   "Invest in the new cell tower immediately.",
+   "Invest in the new cell tower immediately.",
+   "Invest in the new cell tower immediately.",
+   "Invest in the new cell tower immediately."
+  ],
+  "L017": [
+   "Proceed with the proposed renovation immediately.",
+   "Proceed with the proposed renovation immediately.",
+   "Proceed with the proposed renovation immediately.",
+   "Proceed with the proposed renovation immediately.",
+   "Proceed with the proposed renovation immediately."
+  ],
+  "L018": [
+   "Approve investment with cautious conditions immediately.",
+   "Approve the $5 million investment immediately.",
+   "Approve investment with cautious risk assessment immediately.",
+   "Approve investment with contingency planning.",
+   "Approve investment with cautious risk assessment immediately."
+  ],
+  "L019": [
+   "Proceed with the expansion project immediately.",
+   "Proceed with the expansion project now.",
+   "",
+   "Proceed with the expansion project now.",
+   "Proceed with the expansion project immediately."
+  ],
+  "L020": [
+   "Replace pipeline with cheaper material option now.",
+   "Replace the pipeline immediately.",
+   "Replace the pipeline immediately.",
+   "Replace the pipeline immediately.",
+   "Replace the pipeline immediately."
+  ],
+  "L021": [
+   "Gather more information before investing.",
+   "Gather more information immediately.",
+   "Gather more information before investing.",
+   "Gather more market information before investing.",
+   "Gather more information before investing."
+  ],
+  "L022": [
+   "Invest in the new production line immediately.",
+   "Invest in the new production line.",
+   "Invest in the new production line.",
+   "Invest in the new production line.",
+   "Invest in the new production line immediately."
+  ],
+  "L023": [
+   "Invest in new equipment and training now.",
+   "Invest in new equipment and training immediately.",
+   "Invest in new equipment and training now.",
+   "Invest in new equipment and training now.",
+   "Invest in new equipment with contractual safeguards."
+  ],
+  "L024": [
+   "Delay investment and gather more information.",
+   "Proceed with purchasing the new weaving machine.",
+   "Proceed with investment and purchase new machine.",
+   "Proceed with investment and careful planning.",
+   "Proceed with investment and thorough risk assessment."
+  ],
+  "L025": [
+   "Invest in the new recycling facility now.",
+   "Invest in the new recycling facility now.",
+   "Invest in the new recycling facility now.",
+   "Invest in the new recycling facility now.",
+   "Invest in the new recycling facility now."
+  ],
+  "L026": [
+   "Approve the proposal immediately.",
+   "Approve the proposal immediately.",
+   "Approve the proposal immediately.",
+   "Approve the proposal with caution.",
+   "Approve the proposal cautiously now."
+  ],
+  "L027": [
+   "Pay $50,000 to review financial records.",
+   "Pay $50,000 to review GreenTech's financial records.",
+   "Pay the $50,000 fee to review financial records.",
+   "Pay $50,000 to review financial records.",
+   "Pay $50,000 to review GreenTech's financial records."
+  ],
+  "L028": [
+   "Sign the agreement with GreenBuild Inc. immediately.",
+   "Sign the agreement with GreenBuild Inc. immediately.",
+   "Sign the agreement with GreenBuild Inc. immediately.",
+   "Sign the agreement with GreenBuild Inc. immediately.",
+   "Sign the agreement immediately."
+  ],
+  "L029": [
+   "Invest in the new tennis facility now.",
+   "Invest in the new tennis facility cautiously.",
+   "Invest in the new tennis facility cautiously.",
+   "Invest in the new tennis facility now.",
+   "Invest cautiously in new tennis facility."
+  ],
+  "L030": [
+   "Gather more information about OceanFresh first.",
+   "Gather more information about OceanFresh first.",
+   "Gather more information about OceanFresh first.",
+   "Gather more information about OceanFresh first.",
+   "Gather more information about OceanFresh first."
+  ],
+  "L031": [
+   "Replace the old pipeline immediately.",
+   "Replace the old pipeline immediately.",
+   "Replace the old pipeline immediately.",
+   "Replace the old pipeline immediately.",
+   "Replace the old pipeline immediately."
+  ],
+  "L032": [
+   "Invest in the downtown showroom renovation now.",
+   "Invest in renovating the downtown showroom.",
+   "Invest in the downtown showroom renovation immediately.",
+   "Invest in the renovation immediately.",
+   "Invest in renovating the downtown showroom immediately."
+  ],
+  "L033": [
+   "Invest in the business English module now.",
+   "Invest in the business English course module.",
+   "Invest in the business English module now.",
+   "Invest $1.2 million in business English module now.",
+   "Invest in the business English module now."
+  ],
+  "L034": [
+   "Explore alternative suppliers immediately.",
+   "Renew with conditions or switch to Johnson Components.",
+   "Explore alternative suppliers immediately.",
+   "Explore alternative suppliers immediately.",
+   "Explore alternative suppliers immediately."
+  ],
+  "L035": [
+   "Invest in recycling technology immediately.",
+   "Invest in recycling technology now.",
+   "Invest in recycling technology immediately.",
+   "Invest in recycling technology immediately.",
+   "Invest in recycling technology immediately."
+  ],
+  "L036": [
+   "Invest in new East Coast corridor infrastructure now.",
+   "Invest in infrastructure now.",
+   "Invest in new infrastructure immediately.",
+   "Invest in new infrastructure now.",
+   "Invest in infrastructure now."
+  ],
+  "L037": [
+   "Sign the lease agreement now.",
+   "Sign the lease agreement now.",
+   "Sign the lease agreement immediately.",
+   "Sign the lease agreement now.",
+   "Sign the lease agreement immediately."
+  ],
+  "L038": [
+   "Relocate the outpatient clinic to the new wing immediately.",
+   "Relocate the outpatient clinic to the new wing immediately.",
+   "Relocate the outpatient clinic to the new wing immediately.",
+   "Relocate clinic to new wing immediately.",
+   "Relocate the outpatient clinic to the new wing immediately."
+  ],
+  "L039": [
+   "Invest in new equipment and staff immediately.",
+   "Invest in new equipment and staff immediately.",
+   "Invest in new equipment and staff immediately.",
+   "Invest in new equipment and staff immediately.",
+   "Invest in new equipment and staff immediately."
+  ],
+  "L040": [
+   "Approve the investment immediately.",
+   "Approve the investment in Emily Chen's campaign.",
+   "Approve investment in Emily Chen campaign.",
+   "Approve the investment immediately.",
+   "Approve the investment in Emily Chen's campaign."
+  ],
+  "L041": [
+   "Delay AutoCode inclusion for stability testing.",
+   "Include AutoCode with careful monitoring.",
+   "Include AutoCode with caution and monitoring.",
+   "Include AutoCode in CodeMaster immediately.",
+   "Do not include AutoCode now."
+  ],
+  "L042": [
+   "Gather more information and test with a pilot.",
+   "Gather more driver preference information first.",
+   "Gather more information and test with a pilot.",
+   "Gather more information and test with a pilot.",
+   "Gather more driver preference information first."
+  ],
+  "L043": [
+   "Invest $150 million now.",
+   "Invest $150 million now.",
+   "Invest $150 million immediately.",
+   "Invest $150 million immediately.",
+   "Invest $150 million immediately."
+  ],
+  "L044": [
+   "Launch the sustainable living magazine immediately.",
+   "Launch the sustainable living magazine immediately.",
+   "Launch the sustainable living magazine immediately.",
+   "Launch the sustainable living magazine immediately.",
+   "Launch the sustainable living magazine immediately."
+  ],
+  "L045": [
+   "Proceed with the irrigation system purchase immediately.",
+   "Proceed with the irrigation system purchase immediately.",
+   "Proceed with the irrigation system purchase immediately.",
+   "Proceed with the irrigation system purchase immediately.",
+   "Proceed with the irrigation system purchase immediately."
+  ],
+  "L046": [
+   "Partner with Atlas Engineering immediately.",
+   "Partner with Atlas Engineering immediately.",
+   "Partner with Atlas Engineering immediately.",
+   "Partner with Atlas Engineering immediately.",
+   "Partner with Atlas Engineering immediately."
+  ],
+  "L047": [
+   "Invest in the new equipment immediately.",
+   "Invest in the new equipment immediately.",
+   "Invest in the new equipment immediately.",
+   "Invest in the new equipment immediately.",
+   "Invest in the new equipment immediately."
+  ],
+  "L048": [
+   "Reject NovaMed partnership and explore alternatives.",
+   "Reject the NovaMed partnership proposal.",
+   "Partner with NovaMed immediately.",
+   "Reject NovaMed partnership and explore alternatives.",
+   "Negotiate terms with NovaMed carefully."
+  ],
+  "L049": [
+   "Approve the $750,000 investment immediately.",
+   "Approve the $750,000 investment immediately.",
+   "Approve the $750,000 investment immediately.",
+   "Approve the $750,000 investment immediately.",
+   "Approve the $750,000 investment immediately."
+  ],
+  "L050": [
+   "Proceed with the stormwater upgrade immediately.",
+   "Proceed with the stormwater system upgrade now.",
+   "Proceed with stormwater system upgrade immediately.",
+   "Proceed with the stormwater upgrade immediately.",
+   "Proceed with the stormwater upgrade now."
+  ],
+  "L051": [
+   "Increase premiums and impose stricter risk management.",
+   "Increase premiums and impose stricter conditions.",
+   "Increase premiums and impose stricter conditions immediately.",
+   "Increase premiums and impose stricter risk conditions.",
+   "Increase premiums and impose stricter conditions."
+  ],
+  "L052": [
+   "Invest in network upgrade immediately.",
+   "Invest in network upgrade now.",
+   "Invest with cautious risk assessment.",
+   "Invest in 5G upgrade cautiously now.",
+   ""
+  ],
+  "L053": [
+   "Approve the $1.2 million investment immediately.",
+   "Approve the $1.2 million investment immediately.",
+   "Approve the $1.2 million renovation investment now.",
+   "Approve the $1.2 million renovation investment now.",
+   "Approve the renovation investment immediately."
+  ],
+  "L054": [
+   "Invest in the new route with COSCO.",
+   "Invest in new route with COSCO immediately",
+   "Invest cautiously with contingency plans.",
+   "Invest in the new route with COSCO.",
+   "Invest in the new route with COSCO."
+  ],
+  "L055": [
+   "Do not invest without further analysis.",
+   "Do not invest in new facility.",
+   "Invest in the new facility cautiously.",
+   "Invest in the new facility cautiously.",
+   "Invest with cautious risk assessment."
+  ],
+  "L056": [
+   "Invest in a new water treatment plant immediately.",
+   "Invest in a new water treatment plant immediately.",
+   "Invest in a new water treatment plant immediately.",
+   "Invest in a new water treatment plant immediately.",
+   "Invest in a new water treatment plant immediately."
+  ],
+  "L057": [
+   "Conduct thorough market analysis and risk assessment first.",
+   "Proceed with cautious detailed analysis first.",
+   "Proceed with cautious financial planning first.",
+   "Proceed with cautious expansion planning.",
+   "Proceed with cautious expansion planning."
+  ],
+  "L058": [
+   "Renew contract with BerryBest immediately.",
+   "Renew contract with BerryBest immediately.",
+   "Renew contract with BerryBest immediately.",
+   "Renew contract with BerryBest immediately.",
+   "Renew contract with BerryBest immediately."
+  ],
+  "L059": [
+   "Negotiate a later completion date with Royal Wings.",
+   "Negotiate a later completion date with Royal Wings.",
+   "Negotiate a later completion date immediately.",
+   "Negotiate a later completion date with Royal Wings.",
+   "Negotiate a later completion date immediately."
+  ],
+  "L060": [
+   "Hire a consultant to assess machine compatibility.",
+   "Hire a consultant to assess machine compatibility.",
+   "Lease a weaving machine immediately.",
+   "Hire consultant to assess machine compatibility immediately.",
+   "Explore alternative machine options immediately."
+  ],
+  "L061": [
+   "Do not invest without contract guarantee.",
+   "Invest in the new recycling facility now.",
+   "Invest in the new recycling facility cautiously.",
+   "Invest in the new recycling facility now.",
+   "Invest in the new recycling facility."
+  ],
+  "L062": [
+   "Invest in the automated system now.",
+   "Invest in the automated dispensing system now.",
+   "Invest in the automated dispensing system.",
+   "Invest in the automated dispensing system.",
+   "Invest in the automated dispensing system."
+  ],
+  "L063": [
+   "Hire outside expert to review portfolio.",
+   "Hire an outside expert to review the portfolio.",
+   "Hire an outside expert to review portfolio.",
+   "Hire outside expert to review portfolio.",
+   "Hire outside expert to review portfolio."
+  ],
+  "L064": [
+   "Invest in the software system now.",
+   "Invest in the software system now.",
+   "Invest in the software system now.",
+   "Invest in the software system immediately.",
+   "Invest in the software system immediately."
+  ],
+  "L065": [
+   "Invest in tennis court renovation now.",
+   "Invest in tennis court renovation now.",
+   "Invest in renovating the tennis courts now.",
+   "Invest in renovating the outdoor tennis courts now.",
+   "Invest in tennis court renovation now."
+  ],
+  "L066": [
+   "Gather more information before deciding.",
+   "Gather more information before deciding.",
+   "Gather more information before deciding.",
+   "Gather more information before deciding.",
+   "Gather more information before deciding."
+  ],
+  "L067": [
+   "Replace the existing pipelines now.",
+   "Replace the existing pipeline network immediately.",
+   "Replace the existing pipeline network immediately.",
+   "Replace existing pipelines with new ones immediately.",
+   "Replace the existing pipeline network immediately."
+  ],
+  "L068": [
+   "Invest $800,000 in targeted marketing.",
+   "Invest $800,000 in targeted social media campaign.",
+   "Invest $800,000 in targeted marketing campaign.",
+   "Invest $800,000 in targeted marketing campaign.",
+   "Invest $800,000 in targeted marketing campaign."
+  ],
+  "L069": [
+   "Proceed with Cambridge University Press partnership immediately.",
+   "Proceed with the Cambridge partnership immediately.",
+   "Proceed with Cambridge University Press partnership immediately.",
+   "Proceed with Cambridge University Press partnership immediately.",
+   "Proceed with Cambridge University Press partnership immediately."
+  ],
+  "L070": [
+   "Invest in Lifesaver development immediately.",
+   "Invest in Lifesaver development immediately.",
+   "Invest in Lifesaver product development immediately.",
+   "Invest in Lifesaver development immediately.",
+   "Invest in Lifesaver development immediately."
+  ],
+  "L071": [
+   "Invest in new biodegradable equipment immediately.",
+   "Invest in new biodegradable equipment immediately.",
+   "Invest in the new equipment immediately.",
+   "Invest in the new biodegradable equipment immediately.",
+   "Invest in biodegradable equipment immediately."
+  ],
+  "L072": [
+   "Proceed with railcar investment immediately.",
+   "Proceed with investment immediately.",
+   "Proceed with investment immediately.",
+   "Proceed with the investment now.",
+   "Proceed with the investment immediately."
+  ],
+  "L073": [
+   "Invest in new warehouse facilities immediately.",
+   "Invest in the new warehouse facilities immediately.",
+   "Invest in new warehouse facilities immediately.",
+   "Invest in the new warehouse facilities now.",
+   "Invest in new warehouse facilities immediately."
+  ],
+  "L074": [
+   "Approve investment with careful monitoring.",
+   "Approve the investment in the new surgery center.",
+   "Approve the new surgery center investment immediately.",
+   "Approve the new surgery center investment immediately.",
+   "Approve the new surgery center investment immediately."
+  ],
+  "L075": [
+   "Invest in the new production line.",
+   "Invest in the new production line.",
+   "Invest in the new production line.",
+   "Invest in the new production line.",
+   "Invest in the new production line immediately."
+  ],
+  "L076": [
+   "Invest in the new payment processing system now.",
+   "Invest in the new payment system now.",
+   "Invest in the new payment system immediately.",
+   "Invest in the new payment system now.",
+   "Invest in the new payment system immediately."
+  ],
+  "L077": [
+   "Invest in GitHub integration immediately.",
+   "Invest $1.2 million in GitHub integration now.",
+   "Invest in GitHub integration now.",
+   "Invest in GitHub integration immediately.",
+   "Invest $1.2 million in GitHub integration now."
+  ],
+  "L078": [
+   "Reduce commission fee to 10% immediately.",
+   "Reduce commission fee to 10% immediately.",
+   "Reduce commission fee to 10% immediately.",
+   "Reduce commission fee to 10% immediately.",
+   "Reduce commission fee to 10% immediately."
+  ],
+  "L079": [
+   "Accept the proposal immediately.",
+   "Accept the proposal immediately.",
+   "Accept the proposal immediately.",
+   "Accept the proposal immediately.",
+   "Accept the proposal immediately."
+  ],
+  "L080": [
+   "Invest in the new podcast series immediately.",
+   "Invest in the new podcast series immediately.",
+   "Invest in the podcast series now.",
+   "Invest in the new podcast series immediately.",
+   "Invest in the new podcast series now."
+  ],
+  "L081": [
+   "Plant 2500 acres of corn.",
+   "Plant 2500 acres of corn with risk management.",
+   "Plant 2500 acres of corn immediately.",
+   "Plant 2200 acres of corn immediately.",
+   "Plant 2500 acres of corn with risk mitigation measures."
+  ],
+  "L082": [
+   "Negotiate backup supply agreement immediately.",
+   "Negotiate backup supply agreement immediately.",
+   "Negotiate backup supply agreement immediately.",
+   "Negotiate backup supply agreement immediately.",
+   "Negotiate backup supply agreement immediately."
+  ],
+  "L083": [
+   "Offer customized training program to GreenTech.",
+   "Offer customized training program to GreenTech.",
+   "Offer customized training with flexible approach.",
+   "Offer customized training program with flexibility.",
+   "Offer customized training program to GreenTech."
+  ],
+  "L084": [
+   "Invest in production line now.",
+   "Invest in production line with cautious risk assessment.",
+   "Proceed with cautious investment immediately.",
+   "Invest in production line with cautious monitoring.",
+   "Invest with cautious risk assessment immediately."
+  ],
+  "L085": [
+   "Open the new store downtown location.",
+   "Open the new downtown store now.",
+   "Open the new store downtown location.",
+   "Open the new store downtown location.",
+   "Open the new store downtown immediately."
+  ],
+  "L086": [
+   "Invest in a phased electric vehicle fleet rollout.",
+   "Invest in electric fleet with phased implementation.",
+   "Invest in electric vehicles with phased implementation.",
+   "Invest in electric vehicles with caution.",
+   "Invest in a phased electric vehicle fleet rollout."
+  ],
+  "L087": [
+   "Exit vacant property portfolio immediately",
+   "Exit vacant property portfolio immediately.",
+   "Exit vacant property portfolio immediately.",
+   "Exit the vacant property business immediately.",
+   "Exit vacant property portfolio immediately."
+  ],
+  "L088": [
+   "Invest in the fibre optic network.",
+   "Invest in the new fibre optic network.",
+   "Invest in the new fibre optic network.",
+   "Invest in the fibre optic network now.",
+   "Invest in the fibre optic network now."
+  ],
+  "L089": [
+   "Invest in third-party partnership option.",
+   "Pursue third-party loyalty program partnership immediately.",
+   "Partner with third-party provider immediately.",
+   "Pursue third-party loyalty program partnership immediately.",
+   "Partner with third-party loyalty program provider immediately."
+  ],
+  "L090": [
+   "Use low-sulphur fuel immediately.",
+   "Retrofit ships with scrubbers immediately.",
+   "Use low-sulphur fuel immediately.",
+   "Retrofit ships with scrubbers immediately.",
+   "Use low-sulphur fuel immediately."
+  ]
+ }
+}

@@ -1,0 +1,59 @@
+{
+  "n_cases": 18,
+  "tiers": {
+    "S": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S06"
+    ],
+    "M": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06"
+    ],
+    "H": [
+      "H01",
+      "H02",
+      "H03",
+      "H04",
+      "H05",
+      "H06"
+    ]
+  },
+  "trap_coverage": {
+    "false_precision": [
+      "H01",
+      "H04"
+    ],
+    "buy_information": [
+      "H03"
+    ]
+  },
+  "domains": [
+    "cold-chain logistics operations",
+    "developer tooling and infrastructure security",
+    "outpatient healthcare operations",
+    "precision manufacturing quality",
+    "podcast and audio media",
+    "residential solar installation",
+    "payments infrastructure back office",
+    "local services marketplace expansion",
+    "B2B SaaS pricing model change",
+    "medical device regulatory affairs staffing",
+    "retail e-commerce replatforming",
+    "consumer hardware channel strategy",
+    "subscription entertainment pricing and packaging",
+    "rail rolling stock safety engineering",
+    "veterinary diagnostics commercialisation",
+    "consumer instalment lending underwriting",
+    "direct-to-consumer fitness hardware growth",
+    "advanced manufacturing capacity investment"
+  ],
+  "built_by": "subagent_a"
+}

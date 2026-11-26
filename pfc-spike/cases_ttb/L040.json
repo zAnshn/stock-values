@@ -1,0 +1,16 @@
+{
+ "id": "L040",
+ "domain": "consumer fintech",
+ "case_text": "At Finverge, a consumer fintech company, the management team is considering a proposal to invest $1.2 million in a new marketing campaign with social media influencer, Emily Chen, who has 3.5 million followers. The campaign is expected to run for 6 weeks, starting from January 15th, and the team needs to make a decision by December 20th to ensure timely execution. \n\nThe marketing team, led by Rachel Lee, believes that partnering with Emily Chen will increase brand awareness and drive new customer acquisitions. Emily Chen has a proven track record of promoting financial products to her followers, with an average engagement rate of 2.5%. The team estimates that the campaign will reach 70% of Finverge's target audience and generate 20,000 new leads.\n\nHowever, the finance team, led by David Kim, is concerned about the high upfront cost of the campaign. He suggests that the money could be recovered if the campaign does not meet expectations, as it could be redeployed to other marketing channels or used to develop new products. David also notes that the company's existing customer base could be leveraged to promote the brand, potentially reducing the need for external marketing efforts.\n\nEmily Chen's team has confirmed that she is available to partner with Finverge, but only if the company commits to the full $1.2 million investment. The contract would include a clause allowing Finverge to resell or reuse any created content, minimizing potential losses.\n\nFinverge's CEO, Michael Patel, needs to weigh the potential benefits of the campaign against the significant upfront cost. He has discussed the proposal with Rachel and David, and they have presented their respective views. Michael must now decide whether to invest $1.2 million in the marketing campaign with Emily Chen.\n\nShould Michael Patel approve the $1.2 million investment in the marketing campaign with Emily Chen?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": false,
+  "counterparty": true,
+  "recovery": true,
+  "precedent": false,
+  "shock": false,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

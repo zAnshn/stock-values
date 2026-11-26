@@ -1,0 +1,16 @@
+{
+ "id": "L001",
+ "domain": "regional logistics",
+ "case_text": "Regional Logistics Inc. is considering whether to invest in additional warehouse space to meet the anticipated demand from its major client, Procter & Gamble. The decision needs to be made by March 15th, as Procter & Gamble is expected to confirm its summer shipping schedule by then. The company's logistics manager, John Lee, estimates that the new warehouse space will be utilized at 80% capacity, while the operations manager, Emily Patel, forecasts a utilization rate of only 50%. John Lee's estimate is based on Procter & Gamble's historical shipping data, while Emily Patel's forecast takes into account the recent announcement by Amazon to expand its logistics operations in the region, which may lead to increased competition for warehouse space.\n\nThe investment in the new warehouse space is estimated to be $1.2 million, which can be recovered if the space is resold or redeployed for other clients. Procter & Gamble has been a long-standing partner of Regional Logistics Inc., and the company is keen to maintain a good relationship with them. The recent implementation of the new transportation regulations in the state has also increased the demand for logistics services, and Regional Logistics Inc. wants to be well-positioned to take advantage of this trend.\n\nJohn Lee and Emily Patel have different views on the potential benefits of investing in the new warehouse space. John Lee believes that it will enable the company to increase its revenue and strengthen its relationship with Procter & Gamble, while Emily Patel is concerned that the investment may not generate sufficient returns. The company's management needs to weigh the potential benefits of the investment against the risks and make a decision by March 15th.\n\nIf the investment is made and the warehouse space is not utilized as expected, the assets can be resold or redeployed for other purposes. The company's CFO, Michael Kim, has confirmed that the funds for the investment are available and can be allocated by the end of the month. Should Regional Logistics Inc. invest in the additional warehouse space to meet the anticipated demand from Procter & Gamble?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": true,
+  "counterparty": true,
+  "recovery": true,
+  "precedent": false,
+  "shock": true,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

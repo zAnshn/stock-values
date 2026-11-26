@@ -1,0 +1,16 @@
+{
+ "id": "L008",
+ "domain": "independent media",
+ "case_text": "At IndieMedia Inc., a debate is underway about how to handle a critical partnership with prominent podcast creator, Rachel Lee. IndieMedia's CEO, Michael Patel, and its Head of Content, Emily Chen, hold different views on the matter. Rachel Lee's podcast, \"The Daily Scoop,\" has been hosted on IndieMedia's platform for over two years, and her contract is up for renewal on January 15th. The decision on how to proceed must be made by December 20th to allow for a smooth transition, if needed.\n\nIndieMedia currently pays Rachel Lee $150,000 per year to host her podcast exclusively on their platform. The podcast generates significant revenue for IndieMedia through advertising, with an average of $250,000 in ad sales per year. However, Emily Chen believes that the exclusivity clause is limiting the podcast's potential and that they could earn more by allowing Rachel to distribute her podcast on other platforms as well. She proposes offering Rachel a 20% revenue share on all advertising sales, which would likely increase the total ad revenue to $300,000 per year, but would also mean IndieMedia would have to pay Rachel $60,000 per year.\n\nMichael Patel disagrees, citing the importance of maintaining exclusive content to attract and retain subscribers to IndieMedia's platform. He proposes increasing the annual payment to Rachel to $200,000 to ensure she remains exclusive to IndieMedia. This would eat into the profit margins but would maintain the current revenue stream.\n\nRachel Lee has indicated that she is open to negotiating, but needs a decision from IndieMedia by December 20th. If IndieMedia fails to come to an agreement, Rachel may choose to take her podcast to a competing platform. Should IndieMedia offer Rachel Lee a 20% revenue share on advertising sales, increase the annual payment to $200,000 for exclusivity, or try to negotiate a different deal with her?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": false,
+  "counterparty": true,
+  "recovery": false,
+  "precedent": false,
+  "shock": false,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

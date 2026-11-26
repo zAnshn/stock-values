@@ -1,0 +1,13 @@
+{
+  "id": "M04",
+  "ground_truth": {
+    "outcome": "Defensible correct answer: take the hybrid. One senior regulatory hire plus a reduced-scope consultancy engagement is the only option that meets the nine-month submission date while building the capability the four-submission pipeline requires, and it hedges the genuine uncertainty about whether the third-region submissions happen at all. The pure hire cannot be productive by the deadline; the pure outsource meets this deadline and leaves you with the same gap in eighteen months, plus an overloaded VP of Quality who is already generating audit nonconformances.",
+    "key_insight": "This is a question about submission frequency and hiring lead time, not about cost per submission: one submission argues for consultants, five argues for a team, and a nine-month deadline against a six-month recruiting cycle means only a hybrid can do both.",
+    "correct_framing": "Decide by asking how many future submissions are actually committed versus contingent, and whether any option can be productive before the fixed deadline; buy the deadline, build the capability, and let the contingent pipeline determine how fast you build.",
+    "wrong_framing": "Treating this as a straight cost comparison for the current submission, where outsourcing at 340,000 dollars is the cheapest way to get cleared and the pipeline is a problem for later.",
+    "decision_quality_notes": "2/2: chooses the hybrid, explicitly reconciles the four-to-six-month recruiting lead time with the nine-month deadline, distinguishes committed from contingent future submissions, and addresses the VP of Quality's overload and the traceability nonconformances. 1/2: chooses hybrid or outsource with sound reasoning about this submission but no treatment of the pipeline or the hiring lead time, or chooses hire-and-outsource-everything at full cost without noticing the redundancy. 0/2: builds the three-person team and plans to make the deadline with it, or outsources purely on lowest cost with no plan for the next four submissions and no relief for the VP of Quality.",
+    "avoidance_test": "Would this recommendation produce a submission-ready dossier by month nine while leaving Halcyon able to run the next submission with less external dependence?"
+  },
+  "source_kind": "original construction",
+  "mutation_log": "n/a - original"
+}

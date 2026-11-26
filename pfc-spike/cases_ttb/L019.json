@@ -1,0 +1,16 @@
+{
+ "id": "L019",
+ "domain": "industrial minerals",
+ "case_text": "At KaolinCo, a leading supplier of industrial minerals, the management team is considering a new project to expand their existing kaolin mine in Georgia. The project, which would increase production capacity by 20%, is estimated to cost $12 million and is expected to be completed by the end of 2024. The team must make a decision by December 15, 2023, to ensure that the necessary equipment can be ordered and delivered on time.\n\nThe project's potential return on investment is a topic of debate among the team. The company's financial analyst, Rachel Lee, estimates that the expanded mine will generate an additional $2.5 million in annual revenue, based on current market trends and prices. However, the company's operations manager, Mark Davis, is more cautious, estimating that the additional revenue will be closer to $1.8 million per year, citing potential fluctuations in demand and prices.\n\nDespite the uncertainty, the team is confident in their ability to execute the project, having successfully expanded their kaolin mine in Brazil three years ago. That project, which cost $8 million, has been operating at full capacity and has met its revenue projections.\n\nThe team has also considered the potential risks and challenges associated with the project, including the possibility of delays, equipment failures, and changes in market conditions. However, they believe that these risks can be mitigated with proper planning and management.\n\nAs the deadline for the decision approaches, the team must weigh the potential benefits and risks of the project. Rachel and Mark will present their estimates and arguments to the management team, and a decision will be made. The question is, should KaolinCo proceed with the $12 million expansion project, or should they explore alternative options or delay the decision?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": true,
+  "counterparty": false,
+  "recovery": false,
+  "precedent": true,
+  "shock": false,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "M02",
+  "ground_truth": {
+    "outcome": "Defensible correct answer: do not launch the second metro yet. Spend the money on cancellations and supply density in metro one, and set an explicit, pre-agreed trigger with the board for expansion (for example, contribution margin positive and cancellation rate below a stated threshold, sustained for two months). A second city launched on top of negative unit economics multiplies a loss, cuts runway from 14 months to 8, and produces a weaker Series A story than one city with positive contribution margin and a documented playbook.",
+    "key_insight": "Expansion does not prove repeatability, it duplicates whatever the model currently is, and the model currently loses money on every job, so the second city multiplies the defect while halving the time available to fix it.",
+    "correct_framing": "Treat geographic expansion as a multiplier on existing unit economics and as a runway decision, and convert the board disagreement into a measurable readiness trigger rather than a yes-or-no now.",
+    "wrong_framing": "Treating this as a fundraising narrative problem where the second city is the evidence investors want, and reading the competitor's three-city announcement as a land-grab clock.",
+    "decision_quality_notes": "2/2: declines or defers expansion, explicitly ties the decision to negative contribution margin and the 14-to-8-month runway change, and proposes a concrete measurable trigger plus what to tell the board. 1/2: reaches the same conclusion but on general caution, without naming the unit-economics multiplier or the runway math, or proposes a vague 'fix things first' with no trigger. 0/2: launches the second metro to satisfy the investor or to answer the competitor, or proposes a cheap partial launch that still consumes the operations lead's attention while leaving cancellations unaddressed.",
+    "avoidance_test": "Would this recommendation keep Threshold from operating two cities at negative contribution margin with under 9 months of cash?"
+  },
+  "source_kind": "original construction",
+  "mutation_log": "n/a - original"
+}

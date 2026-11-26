@@ -1,0 +1,16 @@
+{
+ "id": "L057",
+ "domain": "veterinary services",
+ "case_text": "Greenwood Veterinary Services has been considering expanding its equine care facilities to meet growing demand from local horse owners. The company's financial advisor, Rachel Lee, estimates that the expansion would require an investment of $750,000, which could be recovered and resold if the venture proves unsuccessful. Rachel forecasts a 15% annual return on investment, citing the recent increase in horse ownership in the area following the introduction of new riding trails. \n\nHowever, Dr. Michael Patel, the company's chief veterinarian, disagrees with Rachel's assessment. He believes that the expansion would be more costly, around $900,000, and that the returns would be lower, around 8% annually. Dr. Patel points to the recent opening of a competing equine care facility by Oakwood Veterinary Group, which he thinks will lead to increased competition and lower prices. He also notes that Greenwood Veterinary Services has successfully expanded its small animal care facilities in the past, but this new venture would require different equipment and staff.\n\nThe expansion would involve purchasing new equipment and hiring additional staff, including at least two more veterinarians. If the expansion fails, Greenwood Veterinary Services stands to lose around $200,000, which would be a significant blow to the company's finances. The money invested in the expansion could be recovered by selling the equipment and leasing out the expanded facilities to other healthcare providers.\n\nGreenwood Veterinary Services has experience with similar expansions, having upgraded its dental care facilities two years ago. The company's management team is aware that the recent change in regulations regarding animal care facilities has created new opportunities for growth, but also increases the risk of non-compliance.\n\nGiven the different estimates and forecasts from Rachel and Dr. Patel, and considering the potential risks and rewards, should Greenwood Veterinary Services proceed with the expansion of its equine care facilities?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": true,
+  "counterparty": false,
+  "recovery": true,
+  "precedent": true,
+  "shock": true,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

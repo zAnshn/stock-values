@@ -1,0 +1,16 @@
+{
+ "id": "L090",
+ "domain": "container shipping",
+ "case_text": "Oceanic Transport Corporation is facing a critical decision regarding the deployment of its container ships. The company has a fleet of 20 ships, and with the recent implementation of the International Maritime Organization's sulphur cap regulation, which came into effect on January 1, 2020, Oceanic Transport must decide how to comply with the new rules. The regulation requires ships to use fuel with a sulphur content of no more than 0.5%, down from 3.5% previously. \n\nThe company's operations manager, Rachel Lee, estimates that retrofitting the ships with scrubbers to remove sulphur from the exhaust gas will cost $1.2 million per ship, while the procurement manager, Michael Patel, forecasts that using low-sulphur fuel will increase fuel costs by $500,000 per ship per year. However, Michael Patel also notes that the price of low-sulphur fuel is expected to decrease over time as more suppliers enter the market, while Rachel Lee argues that the cost of scrubbers will not decrease significantly. \n\nOceanic Transport has previously retrofitted ships with ballast water treatment systems, so the company has experience with similar projects. However, the recent move by competitor Maersk to use low-sulphur fuel has put pressure on Oceanic Transport to make a decision quickly. The company needs to make a decision by March 15, 2023, as any delay beyond that date will result in non-compliance with the regulation and a loss of $2.5 million per ship. \n\nThe CEO, James Chen, is concerned about the potential losses and has asked the operations and procurement teams to provide a recommendation. Rachel Lee and Michael Patel have different views on the best course of action, and James Chen needs to make a decision that will ensure the company's competitiveness in the market. \n\nShould Oceanic Transport Corporation retrofit its ships with scrubbers or use low-sulphur fuel to comply with the sulphur cap regulation?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": true,
+  "counterparty": false,
+  "recovery": false,
+  "precedent": true,
+  "shock": true,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

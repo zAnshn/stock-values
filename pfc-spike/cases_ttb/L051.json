@@ -1,0 +1,16 @@
+{
+ "id": "L051",
+ "domain": "commercial insurance",
+ "case_text": "Atlas Insurance Company is considering whether to continue offering coverage to Viking Shipping, a major client in the maritime industry. Viking Shipping's fleet of cargo vessels operates globally, and Atlas has been their primary insurer for the past five years. Recently, Neptune Insurance, a competitor, announced that it would be exiting the maritime insurance market, citing increased risk and uncertainty. This move has led to a surge in demand for Atlas's services, but it also raises concerns about the potential risks associated with Viking Shipping's operations.\n\nJohn Lee, Atlas's underwriting manager, estimates that Viking Shipping's vessels have a 2% chance of being involved in a major accident in the next year, based on historical data and industry trends. However, Emily Patel, a risk analyst at Atlas, disagrees, citing a recent report from the International Maritime Organization that suggests the actual risk may be closer to 5%. Emily points to the increasing number of pirate attacks and cyber threats targeting maritime vessels as evidence of the growing risks.\n\nViking Shipping's CEO, Lars Jensen, has assured Atlas that his company is taking all necessary precautions to mitigate these risks, including implementing enhanced security measures and conducting regular safety audits. Despite these assurances, John and Emily remain concerned about the potential exposure to Atlas. The recent implementation of the International Maritime Organization's new fuel efficiency regulations has also increased the complexity and cost of operating a maritime fleet, which may impact Viking Shipping's ability to maintain its safety standards.\n\nIn light of these factors, Atlas must decide whether to continue offering coverage to Viking Shipping, potentially putting the company at risk of significant losses, or to decline the business and potentially miss out on a major revenue opportunity. Should Atlas continue to insure Viking Shipping, and if so, under what terms and conditions, or should they decline to offer coverage to this key client?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": true,
+  "counterparty": true,
+  "recovery": false,
+  "precedent": false,
+  "shock": true,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

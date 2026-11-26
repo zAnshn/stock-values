@@ -1,0 +1,16 @@
+{
+ "id": "L004",
+ "domain": "consumer fintech",
+ "case_text": "At Finverge, a consumer fintech company, the management team is considering a proposal to invest $1.2 million in a new partnership with Nova Credit, a credit scoring firm. The partnership aims to offer more personalized loan products to Finverge's customers. Emily Chen, Finverge's CEO, believes that this investment will yield a significant return, estimating that it will increase revenue by 15% within the next year. However, David Lee, Finverge's CFO, is more cautious, forecasting a revenue increase of only 5%. Despite their differing estimates, both agree that the investment is relatively low-risk, as the $1.2 million could be recovered and redeployed if the partnership does not yield the expected results.\n\nFinverge has successfully partnered with other companies in the past, such as its collaboration with Lendify, a peer-to-peer lending platform. The experience gained from that partnership has given Finverge's management team confidence in their ability to navigate similar collaborations. In the case of the Nova Credit partnership, Finverge's team has identified specific areas where they can leverage Nova Credit's expertise to improve their own services.\n\nThe partnership's success largely depends on Nova Credit's ability to deliver high-quality credit scoring data. If the partnership fails, Finverge stands to lose $750,000, which is the estimated cost of integrating Nova Credit's services into their platform. This loss would be significant, but not catastrophic, for Finverge. The company's management team is aware that they have the option to resell or redeploy the assets and resources committed to the partnership if it does not work out.\n\nAs Finverge's management team weighs the potential benefits and risks of the partnership, they must consider the views of both Emily and David. The decision to invest in the partnership with Nova Credit will have a significant impact on Finverge's future growth and profitability. Should Finverge invest $1.2 million in the partnership with Nova Credit?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": true,
+  "counterparty": true,
+  "recovery": true,
+  "precedent": true,
+  "shock": false,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

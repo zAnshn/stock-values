@@ -1,0 +1,16 @@
+{
+ "id": "L055",
+ "domain": "industrial minerals",
+ "case_text": "Nova Minerals, a leading supplier of industrial minerals, is considering a significant investment in a new processing facility to increase its production of kaolin, a key ingredient in ceramics and paper production. The investment would allow Nova to capitalize on the growing demand for kaolin, driven by the recent announcement of a major new ceramics manufacturing plant in the region. This development is expected to increase demand for kaolin by 15% over the next year. \n\nThe company's CEO, Rachel Lee, is keen to proceed with the investment, citing estimates from the company's operations manager, John Taylor, that the new facility would increase Nova's kaolin production by 20% and generate an additional $1.2 million in revenue per year. However, the company's financial controller, Emily Patel, is more cautious, warning that the investment would require a significant outlay of $5 million and that her own estimates suggest that the new facility would only increase production by 10%, generating an additional $600,000 in revenue per year.\n\nIf the investment fails to deliver the expected returns, Nova stands to lose $2.5 million in wasted capital expenditure. The recent introduction of stricter environmental regulations on mining operations has also increased the complexity and cost of the investment. Despite these concerns, Rachel Lee believes that the potential rewards are worth the risk, pointing to the recent move by competitor, Atlas Minerals, to increase its own kaolin production capacity. \n\nJohn Taylor and Emily Patel have been tasked with refining their estimates and presenting a final recommendation to Rachel Lee. They are currently reviewing the plans and assessing the potential risks and benefits. The decision on whether to proceed with the investment in the new processing facility is now pending. Should Nova Minerals invest in the new kaolin processing facility?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": true,
+  "counterparty": false,
+  "recovery": false,
+  "precedent": false,
+  "shock": true,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

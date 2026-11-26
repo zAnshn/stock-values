@@ -1,0 +1,16 @@
+{
+ "id": "L078",
+ "domain": "two-sided marketplace",
+ "case_text": "EzBuy, a two-sided marketplace connecting freelance software developers with small businesses, is facing a critical decision. Last week, a major competitor, CodePro, announced a significant reduction in commission fees, from 15% to 10%, in an effort to gain market share. This move has put pressure on EzBuy to reconsider its own pricing strategy. The company's commission fee stands at 12%, and management is concerned that failing to respond to CodePro's move could result in a loss of developers and clients. \n\nAccording to EzBuy's CFO, Rachel Lee, if the company fails to adjust its commission fee and loses market share as a result, it stands to lose $1.2 million in revenue over the next quarter. The company's CEO, Michael Patel, is inclined to match CodePro's 10% commission fee to remain competitive, but the company's COO, David Kim, is cautious, citing concerns about the potential impact on EzBuy's bottom line. \n\nEzBuy's developers are currently earning an average of $50 per hour, and the company's commission fee is a significant contributor to its revenue. Reducing the commission fee to 10% would require the company to find alternative revenue streams or reduce its costs. The company has until December 15th to make a decision, as it needs to finalize its pricing strategy before the start of the new quarter. \n\nThe recent introduction of the Digital Services Tax, which came into effect on November 1st, has also added complexity to the company's decision-making process. The tax imposes a 5% levy on digital services, including freelance work arranged through online marketplaces. EzBuy's management team is divided on how to proceed, with some arguing that the company should focus on maintaining its current pricing strategy and others advocating for a more aggressive approach to stay competitive. \n\nAs the deadline for the decision approaches, EzBuy's management team must weigh the potential risks and benefits of each option. Should EzBuy reduce its commission fee to 10% to match CodePro's pricing, potentially sacrificing $1.2 million in revenue if the move fails?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": false,
+  "counterparty": false,
+  "recovery": false,
+  "precedent": false,
+  "shock": true,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

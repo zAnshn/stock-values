@@ -1,0 +1,16 @@
+{
+ "id": "L081",
+ "domain": "commercial agriculture",
+ "case_text": "AgroPlus, a commercial agriculture company, is considering expanding its corn production in the upcoming season. The company has done something comparable before, having successfully expanded its soybean production three years ago. The decision must be made by February 15th, as this will allow for timely preparation of the land and procurement of necessary equipment.\n\nThe company's agronomist, Dr. Patel, estimates that the optimal planting time for corn in the region is between April 20th and May 10th, and recommends planting 2,500 acres of corn. She forecasts a yield of 180 bushels per acre, based on historical climate data and soil conditions. In contrast, the company's operations manager, Tom Harris, is more cautious and estimates that the optimal planting time is between May 1st and May 20th. He recommends planting only 1,800 acres of corn and forecasts a yield of 150 bushels per acre, citing potential risks from unpredictable weather patterns.\n\nBoth Dr. Patel and Tom Harris agree that the market demand for corn is strong, with prices expected to remain high throughout the year. However, they disagree on the potential impact of weather conditions on the crop. Dr. Patel believes that the region's weather patterns are becoming more predictable, while Tom Harris thinks that the risk of drought or excessive rainfall is still high.\n\nThe company's CEO, Rachel Lee, is aware of the different estimates and forecasts, and is considering the potential risks and benefits of each option. AgroPlus has a team of experienced farmers and a well-established infrastructure, which could support a larger planting operation. However, the company also has to balance its resources and prioritize its investments.\n\nShould AgroPlus plant 2,500 acres of corn as recommended by Dr. Patel, or 1,800 acres as recommended by Tom Harris, or should it consider alternative options, such as planting a combination of corn and other crops, or delaying the decision to gather more information?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": true,
+  "counterparty": false,
+  "recovery": false,
+  "precedent": true,
+  "shock": false,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

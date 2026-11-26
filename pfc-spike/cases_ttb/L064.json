@@ -1,0 +1,16 @@
+{
+ "id": "L064",
+ "domain": "architectural practice",
+ "case_text": "Architects Unlimited has been considering whether to invest in a new software system to improve the efficiency of their design process. The system would cost $150,000 to purchase and implement, but it is expected to save the company $30,000 per year in reduced labor costs. The company's IT manager, Rachel Lee, estimates that the system will be fully integrated into their operations within six months, while the design director, Michael Patel, believes it will take at least a year to fully realize the benefits. Rachel forecasts that the system will pay for itself within five years, while Michael thinks it will take seven years. \n\nThe company has invested in similar technology before, such as their computer-aided design software, which has been a success. If the new system does not work out as planned, the company could resell it or redeploy it to other areas of the business, potentially recovering up to 70% of the initial cost. However, if the system fails to deliver the expected savings, the company would lose $20,000 per year in unnecessary expenses. \n\nThe decision needs to be made by the end of the month, as the software vendor has offered a discount for purchases made before then. Architects Unlimited has a strong financial position and can afford to take on the investment, but they want to make sure it is a wise use of their resources. Rachel and Michael have been discussing the pros and cons, but they have not been able to come to an agreement. \n\nThe company's management team is scheduled to meet on the 30th to make a decision, and they need to consider all the factors before making a choice. If the system is purchased and fails to deliver the expected benefits, the company would lose a total of $100,000 over the next five years. \n\nShould Architects Unlimited invest in the new software system by the end of the month?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": true,
+  "counterparty": false,
+  "recovery": true,
+  "precedent": true,
+  "shock": false,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

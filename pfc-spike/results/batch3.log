@@ -1,0 +1,77 @@
+######## G1 Flip-Probe: RDM, VFT ########
+[1/36] H01/RDM exec=Y A1='Split the products now' A2='Split pricing only immediately'
+[2/36] M01/RDM exec=Y A1='License the double-entry ledger pl' A2='Do nothing structural now'
+[3/36] M02/RDM exec=Y A1='Fix the first metro operations now' A2='Do nothing'
+[4/36] H06/RDM exec=Y A1='Reject the 140 million dollar plan' A2='Continue contract manufacturing'
+[5/36] H03/RDM exec=Y A1='Reject the offer to prioritize pro' A2='Accept national pet-retail chain o'
+[6/36] H05/RDM exec=Y A1='Reject the growth round offer now' A2='Decline growth round and hold spen'
+[7/36] H04/RDM exec=Y A1='Reject proposed segment size immed' A2='Approve segment at reduced size'
+[8/36] M03/RDM exec=Y A1='Introduce hybrid pricing model gra' A2='Implement tiered pricing structure'
+[9/36] M05/RDM exec=Y A1='Defer cutover until January after ' A2='Replatform now, cut over in Septem'
+[10/36] M06/RDM exec=Y A1='Negotiate terms to mitigate risks' A2='Accept the offer immediately'
+[11/36] H02/RDM exec=Y A1='Implement Adaptive Brake Assist wi' A2='Certify with computer-based traini'
+[12/36] S04/RDM exec=Y A1='None' A2='Replace the worn locating fixture '
+[13/36] S02/RDM exec=Y A1='None' A2='Implement dashboard feature now'
+[14/36] S01/RDM exec=Y A1='Prioritize trailer recertification' A2='Delay recertification of trailers '
+[15/36] S05/RDM exec=Y A1="Renew Nadia's contract immediately" A2='Launch three new shows immediately'
+[16/36] H01/VFT exec=Y A1='Split pricing, not products, immed' A2='Introduce tiered pricing structure'
+[17/36] S06/RDM exec=Y A1='Prioritize residential installatio' A2='Decline commercial job now'
+[18/36] M04/RDM exec=Y A1='Choose the Hybrid option now' A2='Outsource to Consultancy immediate'
+[19/36] H02/VFT exec=Y A1='Implement Adaptive Brake Assist as' A2='Offer choice with computer-based t'
+[20/36] H04/VFT exec=Y A1='Reject proposed segment size, pilo' A2='Obtain backup warehouse facility i'
+[21/36] H03/VFT exec=Y A1='Conduct validation study immediate' A2='Flag high-range results immediatel'
+[22/36] S03/RDM exec=Y A1="Implement technologist's efficienc" A2="Implement lead technologist's prop"
+[23/36] H06/VFT exec=Y A1='Reject the 140 million dollar plan' A2='Pursue joint venture with expandin'
+[24/36] H05/VFT exec=Y A1='Reject the growth round offer' A2='Pursue strategic gym partnerships '
+[25/36] M01/VFT exec=Y A1='License the purpose-built ledger p' A2='Implement machine learning anomaly'
+[26/36] M03/VFT exec=Y A1='Introduce hybrid pricing model imm' A2='Implement loyalty-based tiered pri'
+[27/36] M05/VFT exec=Y A1='Start now, cut over in January' A2="Optimize current platform's checko"
+[28/36] S02/VFT exec=Y A1='Migrate Vessel immediately' A2='Obtain Vessel extended support con'
+[29/36] M06/VFT exec=Y A1='Decline the offer immediately' A2='Acquire complementary housewares c'
+[30/36] S03/VFT exec=Y A1="Implement lead technologist's prop" A2='Implement optimized scheduling sys'
+[31/36] S01/VFT exec=Y A1='Recertify trailers immediately' A2='Hire temporary logistics coordinat'
+[32/36] M02/VFT exec=Y A1='Fix the first metro first' A2='Pursue strategic partnerships imme'
+[33/36] S06/VFT exec=Y A1='Prioritize residential installatio' A2='Hire a fifth crew immediately'
+[34/36] S05/VFT exec=Y A1="Renew Nadia's contract immediately" A2='Offer Nadia equity stake immediate'
+[35/36] M04/VFT exec=Y A1='Choose the hybrid approach now' A2='Reassign employee to support VP of'
+[36/36] S04/VFT exec=Y A1='Replace the worn locating fixture ' A2='Replace worn fixture at Station 4 '
+
+[g1] 36 cells in 294s  {'spent_usd': 0.869, 'billed_calls': 5278, 'cache_hits': 24, 'cap_usd': 10.0, 'provider': 'openrouter'}
+-> G1 exit 0
+######## G2 Gates: RDM, VFT ########
+  [10/92]
+  [20/92]
+  [30/92]
+  [40/92]
+  [50/92]
+  [60/92]
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<repo>\pfc-spike\scripts\run_g2_gates.py", line 218, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "<repo>\pfc-spike\scripts\run_g2_gates.py", line 132, in main
+    list(ex.map(cell, work))
+    ~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:/Users/<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\_base.py", line 639, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:/Users/<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\_base.py", line 311, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "C:/Users/<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\_base.py", line 443, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:/Users/<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\_base.py", line 395, in __get_result
+    raise self._exception
+  File "C:/Users/<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "C:/Users/<user>\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "<repo>\pfc-spike\scripts\run_g2_gates.py", line 120, in cell
+    text = text + PERTURB[pkey][0]
+                  ~~~~~~~^^^^^^
+KeyError: 'RDM'
+-> G2 exit 1
+######## FERTIG ########

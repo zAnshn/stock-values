@@ -1,0 +1,16 @@
+{
+ "id": "L087",
+ "domain": "commercial insurance",
+ "case_text": "At Atlas Insurance, a mid-sized commercial insurer, the executive team is weighing options for its portfolio of vacant property policies. Recently, a competitor, Nova Insurance, announced it would no longer offer such policies due to rising claims and decreasing profitability. This move, combined with a new regulation requiring insurers to hold more capital against vacant property risks, has prompted Atlas to reassess its own strategy. The company has experience with adjusting its portfolio in response to changing market conditions, having successfully exited the flood insurance market five years ago.\n\nThe vacant property portfolio generates $15 million in annual premiums and has $20 million in associated assets, which could be recovered, resold, or redeployed if the business is exited. Chief Underwriting Officer, Rachel Lee, advocates for maintaining the current portfolio, citing the potential for rate increases to offset rising claims costs. She points to the company's history of navigating similar challenges and believes that with careful risk selection and pricing adjustments, Atlas can continue to profitably serve this market.\n\nIn contrast, Chief Financial Officer, Michael Patel, recommends exiting the vacant property line, citing the increased capital requirements and the potential for further regulatory changes. He notes that the $20 million in assets tied to this business could be better deployed in other areas, such as the growing cyber insurance market. Michael also highlights the recent surge in arson-related claims in vacant properties, which he believes poses a significant tail risk to the company's profitability.\n\nAs the executive team deliberates, they are aware that the decision will have significant implications for the company's risk profile and resource allocation. The money invested in the vacant property portfolio is not sunk and could be redirected to other business lines or investments. Given the experience of Nova Insurance and the changing regulatory landscape, the team must carefully consider the potential consequences of their choice. Should Atlas Insurance maintain its vacant property portfolio or exit the business?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": false,
+  "counterparty": false,
+  "recovery": true,
+  "precedent": true,
+  "shock": true,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

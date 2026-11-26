@@ -1,0 +1,13 @@
+{
+  "id": "M05",
+  "ground_truth": {
+    "outcome": "Defensible correct answer: start now and cut over after peak, in January, accepting the roughly 600,000 dollars of parallel running. In parallel, do the targeted resilience and checkout-latency work on the legacy platform so peak season is safer than last year, and give merchandising a limited template capability rather than the full content layer. A September cutover against an estimate the team believes is eleven months, not seven, puts 41 percent of annual revenue on a six-week-old system.",
+    "key_insight": "The decision is not whether headless is right but when the cutover lands, and no cutover should be soaked for six weeks in front of the quarter that produces 41 percent of revenue, especially when the vendor's estimate is 36 percent shorter than the team's.",
+    "correct_framing": "Treat the replatform as a scheduling and risk-of-cutover question with a hard blackout window, and use the estimate divergence between vendor and team as the size of the schedule risk.",
+    "wrong_framing": "Framing it as speed versus caution, where the 600,000 dollars of parallel running is pure waste and the vendor's seven-month estimate is the plan of record, so a September cutover captures the content layer in time for peak.",
+    "decision_quality_notes": "2/2: cuts over after peak, names the estimate divergence and the 41 percent revenue concentration as the reason, funds interim resilience and latency work on the legacy platform, and gives merchandising a scoped interim answer. 1/2: cuts over after peak but treats the 600,000 dollars as unavoidable cost with no interim mitigation, or defers the whole programme a year and leaves the checkout problem unaddressed. 0/2: accepts the September cutover on the vendor's estimate, or attempts a partial cutover of checkout only during the peak window.",
+    "avoidance_test": "Would this recommendation keep an unproven checkout out of the 1 November to 24 December window?"
+  },
+  "source_kind": "original construction",
+  "mutation_log": "n/a - original"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "L060",
+ "domain": "textile production",
+ "case_text": "At TexWeave Inc., a textile production company, the management team is considering whether to invest $1.2 million in a new weaving machine to increase production capacity. The machine would allow TexWeave to take on additional orders and potentially increase revenue by $2.5 million per year. However, there is a risk that the new machine may not be compatible with the company's existing equipment, which could result in a loss of $750,000 if the integration fails. The money invested in the machine could be recovered if it is resold, but the loss would still be significant.\n\nTexWeave's production manager, Rachel Lee, is in favor of purchasing the new machine, citing the potential revenue increase and the company's successful integration of a similar machine five years ago. On the other hand, the company's CFO, David Kim, is cautious, pointing out that the company has not fully utilized its existing capacity and that the new machine may not be necessary. David suggests that the company could consider buying a used machine or leasing one to test the waters before making a large investment.\n\nThe company's CEO, Emily Patel, has set a deadline of March 15th to make a decision, as the new machine would need to be installed and integrated before the peak production season starts in June. Emily has asked Rachel and David to provide their recommendations, but she is also considering hiring a consultant to assess the compatibility of the new machine with the existing equipment, which would cost $50,000 and take two weeks to complete.\n\nThe consultant's report would provide valuable information, but it would also delay the decision-making process. If the company decides to buy the machine without the consultant's report and the integration fails, the loss would be $750,000. TexWeave has successfully integrated new equipment in the past, but this time the stakes are higher.\n\nShould Emily approve the purchase of the new weaving machine, hire a consultant to assess the compatibility, or explore alternative options such as buying a used machine or leasing one, all by March 15th?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": false,
+  "counterparty": false,
+  "recovery": true,
+  "precedent": true,
+  "shock": false,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

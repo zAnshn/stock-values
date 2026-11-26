@@ -1,0 +1,16 @@
+{
+ "id": "L042",
+ "domain": "two-sided marketplace",
+ "case_text": "At RideHub, a two-sided marketplace connecting freelance drivers with customers, the management team is considering expanding its services to include logistics and delivery for local businesses. The company has successfully launched similar services in other cities, with its Vice President of Operations, Rachel Lee, overseeing the rollout. RideHub's CEO, Michael Patel, believes that expanding into logistics will increase the platform's appeal to drivers, who can choose from a variety of jobs, and to customers, who will have more options for same-day delivery. He estimates that the new service will require an initial investment of $1.5 million to cover marketing, technology upgrades, and staffing costs.\n\nHowever, RideHub's Chief Financial Officer, Emily Chen, is cautious about the expansion, citing concerns about the potential cannibalization of existing ride-hailing demand. She notes that the company's drivers may prefer the flexibility of choosing between ride-hailing and logistics jobs, but may not be willing to do both. Emily suggests that the company should conduct further market research to better understand driver preferences and behavior before making a decision.\n\nRideHub's Head of Driver Relations, David Kim, agrees with Emily, pointing out that the company has seen a significant increase in driver churn in cities where it has introduced new services without properly understanding driver needs. He recommends that the company gather more data on driver preferences and test the logistics service with a small pilot group before scaling up.\n\nMichael, on the other hand, believes that the potential benefits of expanding into logistics outweigh the risks, and that the company can adjust its strategy as it gathers more data. He notes that RideHub has successfully launched new services in the past, and that the company has a strong team in place to manage the rollout.\n\nShould RideHub invest $1.5 million to launch its logistics and delivery service, or should it gather more information about driver preferences and test the service with a small pilot group before making a decision?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": false,
+  "counterparty": false,
+  "recovery": false,
+  "precedent": true,
+  "shock": false,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

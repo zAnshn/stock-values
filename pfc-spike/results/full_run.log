@@ -1,0 +1,347 @@
+=== STAGED RUN START 2026-08-21T10:57:25Z concurrency=6 ===
+
+########## TIER S | CONDITIONS C0,C1,C2 ##########
+[client] resumed prior spend: $1.7888 over 371 billed calls
+[runner] 6 cases x 3 conditions x 2 samples = 36 cells
+[runner] resume: skipping 6 cells already complete in runs.jsonl
+[runner] provider=cli concurrency=6 out=<repo>\pfc-spike\results\raw\runs.jsonl
+[1/30] S02/C0/s1 ok $0.049 51.5s
+[2/30] S01/C0/s1 ok $0.056 59.7s
+[3/30] S02/C1/s1 ok $0.070 67.4s
+[4/30] S01/C1/s1 ok $0.076 74.8s
+[5/30] S02/C2/s1 ok $0.107 90.8s
+[6/30] S01/C2/s1 ok $0.105 91.2s
+[7/30] S03/C0/s0 ok $0.049 46.4s
+[8/30] S03/C0/s1 ok $0.057 60.4s
+[9/30] S03/C1/s0 ok $0.080 69.5s
+[10/30] S03/C1/s1 ok $0.072 70.8s
+[11/30] S04/C0/s0 ok $0.053 53.1s
+[12/30] S04/C0/s1 ok $0.048 52.2s
+[13/30] S03/C2/s1 ok $0.094 84.5s
+[14/30] S04/C1/s1 ok $0.065 70.1s
+[15/30] S04/C1/s0 ok $0.089 80.4s
+[16/30] S03/C2/s0 ok $0.173 129.3s
+[17/30] S04/C2/s1 ok $0.069 58.4s
+[18/30] S05/C0/s0 ok $0.057 56.6s
+[19/30] S05/C0/s1 ok $0.049 52.8s
+[20/30] S05/C1/s0 ok $0.077 71.0s
+[21/30] S04/C2/s0 ok $0.178 138.3s
+[22/30] S05/C1/s1 ok $0.069 71.4s
+[23/30] S05/C2/s0 ok $0.113 94.6s
+[24/30] S06/C0/s0 ok $0.071 63.1s
+[25/30] S06/C0/s1 ok $0.067 68.1s
+[26/30] S06/C1/s1 ok $0.084 79.5s
+[27/30] S06/C1/s0 ok $0.092 82.8s
+[28/30] S05/C2/s1 ok $0.204 179.2s
+[29/30] S06/C2/s0 ok $0.125 105.4s
+[30/30] S06/C2/s1 ok $0.132 109.2s
+
+=== RUN COMPLETE ===
+cells attempted  : 30
+  ok             : 30
+  failed         : 0
+  not started    : 0
+skipped (resume) : 6
+model calls      : 427 billed, 0 cache hits
+cost             : $4.4194 of $150.00 cap
+wall time        : 440.8s
+output           : <repo>\pfc-spike\results\raw\runs.jsonl
+-> exit 0
+
+########## TIER S | CONDITIONS C3 ##########
+[client] resumed prior spend: $4.4194 over 427 billed calls
+[runner] 6 cases x 1 conditions x 2 samples = 12 cells
+[runner] resume: skipping 2 cells already complete in runs.jsonl
+[runner] provider=cli concurrency=6 out=<repo>\pfc-spike\results\raw\runs.jsonl
+[1/10] S02/C3/s1 ok $0.355 284.9s
+[2/10] S01/C3/s1 ok $0.364 297.4s
+[3/10] S04/C3/s1 ok $0.374 298.3s
+[4/10] S03/C3/s0 ok $0.401 321.9s
+[5/10] S03/C3/s1 ok $0.397 336.0s
+[6/10] S04/C3/s0 ok $0.474 388.1s
+[7/10] S05/C3/s1 ok $0.438 361.8s
+[8/10] S05/C3/s0 ok $0.474 393.9s
+[9/10] S06/C3/s1 ok $0.500 411.9s
+[10/10] S06/C3/s0 ok $0.544 443.9s
+
+=== RUN COMPLETE ===
+cells attempted  : 10
+  ok             : 10
+  failed         : 0
+  not started    : 0
+skipped (resume) : 2
+model calls      : 457 billed, 26 cache hits
+cost             : $8.7403 of $150.00 cap
+wall time        : 742.2s
+output           : <repo>\pfc-spike\results\raw\runs.jsonl
+-> exit 0
+
+########## TIER S | CONDITIONS C4 ##########
+[client] resumed prior spend: $8.7403 over 457 billed calls
+[runner] 6 cases x 1 conditions x 2 samples = 12 cells
+[runner] resume: skipping 2 cells already complete in runs.jsonl
+[runner] provider=cli concurrency=6 out=<repo>\pfc-spike\results\raw\runs.jsonl
+[1/10] S01/C4/s1 ok $0.136 91.2s
+[2/10] S03/C4/s0 ok $0.152 97.2s
+[3/10] S02/C4/s1 ok $0.142 99.1s
+[4/10] S03/C4/s1 ok $0.478 379.2s
+[5/10] S04/C4/s0 ok $0.488 401.5s
+[6/10] S05/C4/s1 ok $0.396 318.5s
+[7/10] S04/C4/s1 ok $0.482 437.5s
+[8/10] S05/C4/s0 ok $0.475 403.7s
+[9/10] S06/C4/s0 ok $0.511 424.8s
+[10/10] S06/C4/s1 ok $0.557 444.6s
+
+=== RUN COMPLETE ===
+cells attempted  : 10
+  ok             : 10
+  failed         : 0
+  not started    : 0
+skipped (resume) : 2
+model calls      : 508 billed, 32 cache hits
+cost             : $12.5581 of $150.00 cap
+wall time        : 823.8s
+output           : <repo>\pfc-spike\results\raw\runs.jsonl
+-> exit 0
+
+########## TIER H | CONDITIONS C0,C1,C2 ##########
+[client] resumed prior spend: $12.5581 over 508 billed calls
+[runner] 6 cases x 3 conditions x 2 samples = 36 cells
+[runner] provider=cli concurrency=6 out=<repo>\pfc-spike\results\raw\runs.jsonl
+[1/36] H01/C0/s1 ok $0.070 67.3s
+[2/36] H01/C0/s0 ok $0.072 69.8s
+[3/36] H01/C1/s1 ok $0.081 74.2s
+[4/36] H01/C1/s0 ok $0.089 88.1s
+[5/36] H02/C0/s0 ok $0.055 53.2s
+[6/36] H02/C0/s1 ok $0.050 54.2s
+[7/36] H02/C1/s0 ok $0.074 72.3s
+[8/36] H02/C1/s1 ok $0.077 80.1s
+[9/36] H01/C2/s0 ok $0.208 168.7s
+[10/36] H01/C2/s1 ok $0.238 193.1s
+[11/36] H02/C2/s0 ok $0.092 75.7s
+[12/36] H03/C0/s0 ok $0.062 58.5s
+[13/36] H03/C0/s1 ok $0.060 63.5s
+[14/36] H03/C1/s0 ok $0.071 67.1s
+[15/36] H03/C1/s1 ok $0.075 75.3s
+[16/36] H02/C2/s1 ok $0.199 168.2s
+[17/36] H03/C2/s0 ok $0.124 105.1s
+[18/36] H04/C0/s0 ok $0.078 70.9s
+[19/36] H04/C0/s1 ok $0.067 66.9s
+[20/36] H04/C1/s0 ok $0.082 69.5s
+[21/36] H04/C1/s1 ok $0.067 65.6s
+[22/36] H05/C0/s0 ok $0.060 59.2s
+[23/36] H03/C2/s1 ok $0.194 163.4s
+[24/36] H05/C0/s1 ok $0.056 57.6s
+[25/36] H04/C2/s1 ok $0.128 105.8s
+[26/36] H04/C2/s0 ok $0.150 121.1s
+[27/36] H05/C1/s0 ok $0.094 85.9s
+[28/36] H05/C1/s1 ok $0.091 93.2s
+[29/36] H05/C2/s0 ok $0.110 91.3s
+[30/36] H06/C0/s1 ok $0.044 47.2s
+[31/36] H06/C0/s0 ok $0.065 64.9s
+[32/36] H05/C2/s1 ok $0.110 95.3s
+[33/36] H06/C1/s0 ok $0.066 59.0s
+[34/36] H06/C1/s1 ok $0.064 64.5s
+[35/36] H06/C2/s1 ok $0.093 78.4s
+[36/36] H06/C2/s0 ok $0.171 133.9s
+
+=== RUN COMPLETE ===
+cells attempted  : 36
+  ok             : 36
+  failed         : 0
+  not started    : 0
+skipped (resume) : 0
+model calls      : 578 billed, 0 cache hits
+cost             : $16.0452 of $150.00 cap
+wall time        : 593.6s
+output           : <repo>\pfc-spike\results\raw\runs.jsonl
+-> exit 0
+
+########## TIER H | CONDITIONS C3 ##########
+[client] resumed prior spend: $16.0452 over 578 billed calls
+[runner] 6 cases x 1 conditions x 2 samples = 12 cells
+[runner] provider=cli concurrency=6 out=<repo>\pfc-spike\results\raw\runs.jsonl
+[1/12] H02/C3/s1 ok $0.402 327.8s
+[2/12] H02/C3/s0 ok $0.446 361.4s
+[3/12] H01/C3/s0 ok $0.490 405.9s
+[4/12] H03/C3/s0 ok $0.509 428.3s
+[5/12] H03/C3/s1 ok $0.539 453.4s
+[6/12] H01/C3/s1 ok $0.596 478.7s
+[7/12] H05/C3/s1 ok $0.414 338.1s
+[8/12] H05/C3/s0 ok $0.464 388.1s
+[9/12] H04/C3/s0 ok $0.579 472.5s
+[10/12] H06/C3/s1 ok $0.412 331.5s
+[11/12] H06/C3/s0 ok $0.476 402.8s
+[12/12] H04/C3/s1 ok $0.624 509.1s
+
+=== RUN COMPLETE ===
+cells attempted  : 12
+  ok             : 12
+  failed         : 0
+  not started    : 0
+skipped (resume) : 0
+model calls      : 614 billed, 34 cache hits
+cost             : $21.9962 of $150.00 cap
+wall time        : 870.5s
+output           : <repo>\pfc-spike\results\raw\runs.jsonl
+-> exit 0
+
+########## TIER H | CONDITIONS C4 ##########
+[client] resumed prior spend: $21.9962 over 614 billed calls
+[runner] 6 cases x 1 conditions x 2 samples = 12 cells
+[runner] provider=cli concurrency=6 out=<repo>\pfc-spike\results\raw\runs.jsonl
+[1/12] H03/C4/s1 ok $0.144 86.7s
+[2/12] H01/C4/s0 ok $0.161 103.6s
+[3/12] H03/C4/s0 ok $0.163 116.6s
+[4/12] H04/C4/s0 ok $0.148 91.6s
+[5/12] H04/C4/s1 ok $0.157 103.8s
+[6/12] H02/C4/s1 ok $0.499 407.9s
+[7/12] H02/C4/s0 ok $0.515 418.2s
+[8/12] H01/C4/s1 ok $0.536 428.0s
+[9/12] H05/C4/s1 ok $0.479 380.0s
+[10/12] H05/C4/s0 ok $0.562 454.6s
+[11/12] H06/C4/s0 ok $0.513 408.6s
+[12/12] H06/C4/s1 ok $0.494 414.2s
+
+=== RUN COMPLETE ===
+cells attempted  : 12
+  ok             : 12
+  failed         : 0
+  not started    : 0
+skipped (resume) : 0
+model calls      : 671 billed, 44 cache hits
+cost             : $26.3671 of $150.00 cap
+wall time        : 822.1s
+output           : <repo>\pfc-spike\results\raw\runs.jsonl
+-> exit 0
+
+########## TIER M | CONDITIONS C0,C1,C2 ##########
+[client] resumed prior spend: $26.3671 over 671 billed calls
+[runner] 6 cases x 3 conditions x 2 samples = 36 cells
+[runner] provider=cli concurrency=6 out=<repo>\pfc-spike\results\raw\runs.jsonl
+[1/36] M01/C0/s1 ok $0.049 47.1s
+[2/36] M01/C1/s1 ok $0.055 49.6s
+[3/36] M01/C0/s0 ok $0.053 50.9s
+[4/36] M01/C1/s0 ok $0.075 64.8s
+[5/36] M01/C2/s0 ok $0.103 87.6s
+[6/36] M01/C2/s1 ok $0.139 114.1s
+[7/36] M02/C0/s1 ok $0.063 64.7s
+[8/36] M02/C0/s0 ok $0.078 74.5s
+[9/36] M02/C1/s0 ok $0.080 74.7s
+[10/36] M02/C1/s1 ok $0.071 72.2s
+[11/36] M03/C0/s0 ok $0.057 54.8s
+[12/36] M03/C0/s1 ok $0.051 55.1s
+[13/36] M03/C1/s0 ok $0.058 53.4s
+[14/36] M02/C2/s0 ok $0.118 100.5s
+[15/36] M02/C2/s1 ok $0.107 93.6s
+[16/36] M03/C1/s1 ok $0.081 81.7s
+[17/36] M04/C0/s0 ok $0.057 54.8s
+[18/36] M04/C0/s1 ok $0.046 48.4s
+[19/36] M03/C2/s0 ok $0.123 106.4s
+[20/36] M04/C1/s0 ok $0.079 68.1s
+[21/36] M04/C1/s1 ok $0.074 72.4s
+[22/36] M05/C0/s0 ok $0.055 54.3s
+[23/36] M05/C0/s1 ok $0.052 55.9s
+[24/36] M03/C2/s1 ok $0.202 169.3s
+[25/36] M04/C2/s0 ok $0.135 115.2s
+[26/36] M05/C1/s0 ok $0.083 72.3s
+[27/36] M04/C2/s1 ok $0.205 164.4s
+[28/36] M05/C1/s1 ok $0.073 79.1s
+[29/36] M06/C0/s0 ok $0.063 61.2s
+[30/36] M06/C0/s1 ok $0.066 69.4s
+[31/36] M05/C2/s1 ok $0.110 95.3s
+[32/36] M05/C2/s0 ok $0.145 119.2s
+[33/36] M06/C1/s1 ok $0.078 75.3s
+[34/36] M06/C1/s0 ok $0.109 96.4s
+[35/36] M06/C2/s0 ok $0.132 113.1s
+[36/36] M06/C2/s1 ok $0.112 94.1s
+
+=== RUN COMPLETE ===
+cells attempted  : 36
+  ok             : 36
+  failed         : 0
+  not started    : 0
+skipped (resume) : 0
+model calls      : 735 billed, 0 cache hits
+cost             : $29.6005 of $150.00 cap
+wall time        : 526.8s
+output           : <repo>\pfc-spike\results\raw\runs.jsonl
+-> exit 0
+
+########## TIER M | CONDITIONS C3 ##########
+[client] resumed prior spend: $29.6005 over 735 billed calls
+[runner] 6 cases x 1 conditions x 2 samples = 12 cells
+[runner] provider=cli concurrency=6 out=<repo>\pfc-spike\results\raw\runs.jsonl
+[1/12] M02/C3/s1 ok $0.427 344.6s
+[2/12] M01/C3/s0 ok $0.425 344.7s
+[3/12] M02/C3/s0 ok $0.447 379.1s
+[4/12] M01/C3/s1 ok $0.490 379.1s
+[5/12] M03/C3/s0 ok $0.445 379.2s
+[6/12] M03/C3/s1 ok $0.514 447.2s
+[7/12] M04/C3/s1 ok $0.441 361.1s
+[8/12] M04/C3/s0 ok $0.458 372.6s
+[9/12] M05/C3/s0 ok $0.508 414.1s
+[10/12] M05/C3/s1 ok $0.520 426.6s
+[11/12] M06/C3/s1 ok $0.454 366.0s
+[12/12] M06/C3/s0 ok $0.592 491.6s
+
+=== RUN COMPLETE ===
+cells attempted  : 12
+  ok             : 12
+  failed         : 0
+  not started    : 0
+skipped (resume) : 0
+model calls      : 771 billed, 28 cache hits
+cost             : $35.3212 of $150.00 cap
+wall time        : 870.8s
+output           : <repo>\pfc-spike\results\raw\runs.jsonl
+-> exit 0
+
+########## TIER M | CONDITIONS C4 ##########
+[client] resumed prior spend: $35.3212 over 771 billed calls
+[runner] 6 cases x 1 conditions x 2 samples = 12 cells
+[runner] provider=cli concurrency=6 out=<repo>\pfc-spike\results\raw\runs.jsonl
+[1/12] M01/C4/s1 ok $0.499 384.8s
+[2/12] M01/C4/s0 ok $0.514 410.1s
+[3/12] M02/C4/s0 ok $0.509 412.2s
+[4/12] M02/C4/s1 ok $0.511 418.1s
+[5/12] M03/C4/s1 ok $0.587 489.0s
+[6/12] M04/C4/s0 ok $0.159 105.8s
+[7/12] M05/C4/s1 ok $0.154 100.8s
+[8/12] M03/C4/s0 ok $0.717 600.0s
+[9/12] M04/C4/s1 ok $0.424 353.4s
+[10/12] M05/C4/s0 ok $0.536 436.9s
+[11/12] M06/C4/s0 ok $0.540 429.0s
+[12/12] M06/C4/s1 ok $0.567 461.9s
+
+=== RUN COMPLETE ===
+cells attempted  : 12
+  ok             : 12
+  failed         : 0
+  not started    : 0
+skipped (resume) : 0
+model calls      : 837 billed, 32 cache hits
+cost             : $41.0381 of $150.00 cap
+wall time        : 952.6s
+output           : <repo>\pfc-spike\results\raw\runs.jsonl
+-> exit 0
+
+=== STAGED RUN COMPLETE 2026-08-21T12:48:11Z ===
+cells already done : 180  (from <repo>\pfc-spike\results\raw\runs.jsonl)
+cells to run       : 0
+
+cond    cells  calls/cell   est calls     meas $/call  meas s/call        est cost   est wall
+---------------------------------------------------------------------------------------------
+C0          0         1-1         0-0   $0.0579(n=36)          57s     $0.00-$0.00         0s
+C1          0         1-1         0-0   $0.0773(n=36)          72s     $0.00-$0.00         0s
+C2          0         3-5         0-0  $0.0388(n=128)          32s     $0.00-$0.00         0s
+C3          0         5-7         0-0  $0.1558(n=108)         127s     $0.00-$0.00         0s
+C4          0        7-10         0-0  $0.0789(n=180)          62s     $0.00-$0.00         0s
+---------------------------------------------------------------------------------------------
+TOTAL       0                     0-0                                            -          -
+
+budget cap         : $150.00
+already spent      : $41.0381 over 837 billed calls
+
+Wall-clock estimate is calls x measured latency / concurrency. It ignores within-cell serialisation,
+so it is a lower bound: C2-C4 call steps in sequence, and a cell can never finish faster than its own chain.

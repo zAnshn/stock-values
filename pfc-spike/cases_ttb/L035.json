@@ -1,0 +1,16 @@
+{
+ "id": "L035",
+ "domain": "packaging manufacture",
+ "case_text": "At PolyPac, a leading manufacturer of sustainable packaging solutions, the management team is grappling with how to respond to the recent introduction of the Extended Producer Responsibility (EPR) regulation, which requires manufacturers to pay for the waste management of their products. The regulation is expected to increase costs for PolyPac, and the team is considering two options to mitigate this impact. \n\nThe first option, proposed by Production Manager, Rachel Lee, is to invest in a new recycling technology that would allow PolyPac to reclaim and reuse a significant portion of its packaging materials, reducing waste and the associated EPR costs. The technology would require an upfront investment of $1.2 million and would take several months to implement. If successful, it would reduce EPR costs by $800,000 per year. However, if the technology fails to deliver the expected benefits, PolyPac would lose $350,000 in wasted investment.\n\nThe second option, favored by Sales Director, Michael Patel, is to pass on the increased costs to customers through a price increase. This would be a more straightforward approach, but it risks alienating customers and potentially losing market share. According to Michael, a 5% price increase would be sufficient to cover the increased EPR costs, but it could lead to a 2% reduction in sales volume.\n\nCEO, Emily Chen, is concerned about the potential impact on PolyPac's reputation and customer relationships if the company passes on the costs. She is also worried about the potential loss of investment if the recycling technology fails. Emily has asked her team to weigh the pros and cons of each option and make a recommendation.\n\nThe team estimates that the EPR regulation will increase PolyPac's costs by $1.5 million per year. The company's current profit margin is 10%, and the team is keen to maintain this level of profitability. \n\nShould PolyPac invest in the new recycling technology or pass on the increased EPR costs to its customers?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": false,
+  "counterparty": false,
+  "recovery": false,
+  "precedent": false,
+  "shock": true,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

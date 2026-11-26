@@ -1,0 +1,16 @@
+{
+ "id": "L013",
+ "domain": "specialty retail",
+ "case_text": "Bridgetown Cycles, a specialty retail chain with 15 locations, is considering whether to launch a new product line of high-end electric bicycles. The company's management team is divided on the potential demand for these products. Marketing manager, Emily Chen, estimates that the company can sell at least 500 units per quarter, citing growing consumer interest in eco-friendly transportation and the increasing popularity of cycling as a hobby. In contrast, sales director, David Lee, forecasts that the company will be lucky to sell 200 units per quarter, pointing to the high price point of the electric bicycles and the limited appeal to Bridgetown Cycles' traditional customer base.\n\nThe product line is scheduled to be unveiled at a major industry trade show on March 15th, and the company needs to place orders with suppliers by February 20th to ensure timely delivery. The trade show is expected to attract over 10,000 attendees, including industry professionals, media, and consumers, providing a valuable opportunity for Bridgetown Cycles to showcase its new product line and generate buzz.\n\nBridgetown Cycles' CEO, Rachel Patel, has asked her team to provide a recommendation on whether to proceed with the launch by February 15th, so that she can make a final decision before the ordering deadline. The company has already invested $150,000 in market research and product development, and will need to spend an additional $200,000 to launch the product line, including marketing and advertising expenses.\n\nThe marketing team, led by Emily, believes that the new product line will appeal to a younger demographic and help to drive sales growth, while the sales team, led by David, is concerned that the high price point will be a barrier to entry for many customers. Rachel must weigh the competing views of her team and make a decision that will impact the company's future sales and revenue.\n\nShould Bridgetown Cycles proceed with the launch of the high-end electric bicycle product line by placing orders with suppliers by February 20th?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": true,
+  "counterparty": false,
+  "recovery": false,
+  "precedent": false,
+  "shock": false,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

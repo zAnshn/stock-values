@@ -1,0 +1,63 @@
+######## 1. Schwierigkeits-Labels (k=5, Sample-Uneinigkeit) ########
+cases: 108   k=5   model=meta-llama/llama-3.3-70b-instruct
+  [50/540]
+  [100/540]
+  [150/540]
+  [200/540]
+  [250/540]
+  [300/540]
+  [350/540]
+  [400/540]
+  [450/540]
+  [500/540]
+
+disagreement: min=0.000 median=0.237 max=0.817
+labels: HARD=54  EASY=54  (median split is balanced by construction)
+wrote <repo>\pfc-spike\results\ttb\difficulty.json
+stats: {'spent_usd': 0.7311, 'billed_calls': 4004, 'cache_hits': 540, 'cap_usd': 10.0, 'provider': 'openrouter'}
+-> exit 0
+######## 2. Cue-Extraktion + LOO-Validitaeten ########
+cases=108  labelled=108  HARD=54 EASY=54
+  cues [20/108]
+  cues [40/108]
+  cues [60/108]
+  cues [80/108]
+  cues [100/108]
+
+extraction: 107/108 cases
+spans verified: 495/856 = 58%
+
+=== EXTRACTION ACCURACY vs dictated truth (623 checkable points) ===
+  overall accuracy 94.5%   precision 90.6%   recall 99.7%
+    precedent_stated        89/ 89 = 100%
+    external_shock          89/ 89 = 100%
+    quantified_downside     89/ 89 = 100%
+    deadline_stated         88/ 89 = 99%
+    recovery_stated         88/ 89 = 99%
+    single_counterparty     83/ 89 = 93%
+    numbers_conflict        63/ 89 = 71%
+
+cue base rates as EXTRACTED (a constant cue carries no information):
+  deadline_stated        present  54/107  modal 50%  
+  numbers_conflict       present  81/107  modal 76%  
+  single_counterparty    present  58/107  modal 54%  
+  recovery_stated        present  44/107  modal 59%  
+  precedent_stated       present  53/107  modal 50%  
+  multiple_objectives    present 104/107  modal 97%  DEGENERATE
+  external_shock         present  50/107  modal 53%  
+  quantified_downside    present  50/107  modal 53%  
+
+fitted cue validities (leave-none-out):
+  multiple_objectives    validity 1.000        discriminations   162  correct   162
+  precedent_stated       validity 0.637 (inv)  discriminations  1459  correct   529
+  single_counterparty    validity 0.621 (inv)  discriminations  1442  correct   546
+  external_shock         validity 0.620 (inv)  discriminations  1446  correct   550
+  deadline_stated        validity 0.565        discriminations  1437  correct   812
+  numbers_conflict       validity 0.557        discriminations  1056  correct   588
+  recovery_stated        validity 0.531        discriminations  1387  correct   736
+  quantified_downside    validity 0.509 (inv)  discriminations  1425  correct   700
+
+wrote <repo>\pfc-spike\results\ttb\context.json
+stats: {'spent_usd': 0.816, 'billed_calls': 4722, 'cache_hits': 144, 'cap_usd': 10.0, 'provider': 'openrouter'}
+-> exit 0
+######## FERTIG ########

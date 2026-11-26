@@ -1,0 +1,16 @@
+{
+ "id": "L062",
+ "domain": "pharmacy chain",
+ "case_text": "MedCare Pharmacy Chain is considering a proposal to invest $1.2 million in a new automated dispensing system for its largest store, which accounts for 20% of the chain's total sales. The system would be provided by TechHealth, a company that MedCare has worked with before on a smaller scale. In fact, MedCare's CEO, Rachel Lee, had previously implemented a similar system at a rival pharmacy chain before joining MedCare. The new system is expected to reduce labor costs by $300,000 per year and improve inventory management, which would lead to additional savings of $150,000 per year. However, the system's implementation would require a one-time payment of $1.2 million, which could be recovered, resold, or redeployed if the project fails. \n\nMedCare's CFO, Michael Patel, is concerned that the investment might not pay off, citing the risk that the system might not integrate well with the store's existing infrastructure. He estimates that if the system fails, MedCare would lose $750,000, which is the difference between the investment and the potential resale value of the system. On the other hand, MedCare's COO, Emily Chen, believes that the investment is necessary to stay competitive and improve customer satisfaction. She argues that the benefits of the system, including improved accuracy and faster dispensing, would lead to increased customer loyalty and retention. \n\nRachel Lee has asked Michael and Emily to review the proposal and provide their recommendations. Michael is inclined to reject the proposal, citing the potential loss of $750,000, while Emily is in favor of moving forward with the investment. The decision ultimately rests on whether MedCare can trust TechHealth to deliver a functional system that meets their needs. Should MedCare invest $1.2 million in the automated dispensing system provided by TechHealth?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": false,
+  "counterparty": true,
+  "recovery": true,
+  "precedent": true,
+  "shock": false,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

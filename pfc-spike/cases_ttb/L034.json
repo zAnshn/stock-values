@@ -1,0 +1,16 @@
+{
+ "id": "L034",
+ "domain": "medical devices",
+ "case_text": "MedTech Solutions, a leading manufacturer of medical devices, is facing a critical decision regarding its partnership with Smithson Pharmaceuticals, a major supplier of raw materials. The partnership, which has been in place for over five years, is set to expire on December 31st, and MedTech Solutions must decide whether to renew the contract or explore alternative suppliers. The decision must be made by November 15th to ensure a seamless transition.\n\nAccording to the current contract, MedTech Solutions purchases 500,000 units of a critical component from Smithson Pharmaceuticals at a cost of $5 per unit, totaling $2,500,000 per year. The component is used in the production of MedTech Solutions' flagship product, a portable defibrillator. The company's production manager, Rachel Lee, is strongly in favor of renewing the contract, citing the reliability and quality of Smithson Pharmaceuticals' components.\n\nHowever, MedTech Solutions' procurement manager, Michael Patel, has expressed concerns about the cost of the components and has identified alternative suppliers that can offer the same quality at a lower price. Specifically, Michael has negotiated a potential deal with Johnson Components, which can supply the same component at $4.50 per unit, resulting in a potential annual savings of $250,000.\n\nThe CEO of MedTech Solutions, Emily Chen, has asked Rachel and Michael to present their recommendations to the executive team. Rachel emphasizes the importance of maintaining a reliable supply chain, while Michael highlights the potential cost savings. Emily must now weigh the pros and cons of each option and make a decision. Should MedTech Solutions renew its contract with Smithson Pharmaceuticals or explore alternative suppliers, such as Johnson Components, by November 15th?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": false,
+  "counterparty": true,
+  "recovery": false,
+  "precedent": false,
+  "shock": false,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

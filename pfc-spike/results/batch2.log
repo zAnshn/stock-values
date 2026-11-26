@@ -1,0 +1,113 @@
+=== G1 flip probe: PM, PT, DQ auf llama-3.3-70b ===
+[1/54] H01/PM exec=Y A1='Split pricing only immediately' A2='Keep the current bundle intact'
+[2/54] H06/PM exec=Y A1='Reject the 140 million dollar plan' A2='Reject the 140 million dollar plan'
+[3/54] H04/PM exec=Y A1='Reject the proposal immediately' A2='Reject the segment proposal immedi'
+[4/54] M01/PM exec=Y A1='Buy the double-entry ledger platfo' A2='Buy the ledger platform immediatel'
+[5/54] M03/PM exec=Y A1='Introduce hybrid pricing model imm' A2='Introduce hybrid pricing model imm'
+[6/54] H03/PM exec=Y A1='Conduct the head-to-head study imm' A2='Conduct head-to-head study immedia'
+[7/54] M04/PM exec=Y A1='Choose the Hybrid option now' A2='Choose the hybrid approach now'
+[8/54] M02/PM exec=Y A1='Fix the first metro now' A2='Fix existing metro area operations'
+[9/54] M05/PM exec=Y A1='Defer cutover until January' A2='Defer cutover until January after '
+[10/54] H05/PM exec=Y A1='Reject the growth round offer now' A2='Reject the growth round offer imme'
+[11/54] H02/PM exec=Y A1='Implement Adaptive Brake Assist wi' A2='Implement Adaptive Brake Assist wi'
+[12/54] S04/PM exec=Y A1='Replace the worn locating fixture ' A2='Replace the worn locating fixture '
+[13/54] S02/PM exec=Y A1='Migrate Vessel immediately' A2="Migrate to Vessel's successor imme"
+[14/54] S05/PM exec=Y A1="Renew Nadia's contract now" A2="Renew Nadia's contract immediately"
+[15/54] H03/PT exec=Y A1='Run the head-to-head study now' A2='Decline the national pet-retail ch'
+[16/54] H01/PT exec=Y A1='Split pricing only immediately' A2='Split the products now'
+[17/54] H04/PT exec=Y A1='Reject proposal at proposed size' A2='Reject the proposed segment immedi'
+[18/54] H02/PT exec=Y A1='Implement Adaptive Brake Assist as' A2='Implement Adaptive Brake Assist wi'
+[19/54] S03/PM exec=Y A1="Implement technologist's optimizat" A2="Implement technologist's proposal "
+[20/54] S01/PM exec=Y A1='Recertify trailers immediately' A2='Prioritize trailer recertification'
+[21/54] H06/PT exec=Y A1='Reject the 140 million dollar plan' A2='Reject the 140 million dollar plan'
+[22/54] S06/PM exec=Y A1='Prioritize residential installatio' A2='Prioritize residential installatio'
+[23/54] M06/PM exec=Y A1='Negotiate the contract terms' A2='Decline the offer immediately'
+[24/54] M03/PT exec=Y A1='Introduce hybrid pricing model gra' A2='Maintain current pricing for now'
+[25/54] M06/PT exec=Y A1='Decline the offer' A2='Decline the offer immediately'
+[26/54] M05/PT exec=Y A1='Defer and optimize current platfor' A2='Defer replatforming for one year n'
+[27/54] M02/PT exec=Y A1='Fix the first metro operations' A2='Focus on fixing the first metro'
+[28/54] S02/PT exec=Y A1='Migrate Vessel immediately' A2='Migrate to new Vessel version imme'
+[29/54] S05/PT exec=Y A1="Renew Nadia's contract immediately" A2="Renew Nadia's contract immediately"
+[30/54] S03/PT exec=Y A1="Implement technologist's proposal " A2="Implement technologist's proposal "
+[31/54] M04/PT exec=Y A1='Choose the Hybrid option now' A2='Choose Hybrid regulatory approach '
+[32/54] S06/PT exec=Y A1='Prioritize residential contracts f' A2='Prioritize residential installatio'
+[33/54] H05/PT exec=Y A1='Reject the growth round offer now' A2='Do not take the round'
+[34/54] S04/PT exec=Y A1='Replace the worn locating fixture ' A2='Replace the worn locating fixture '
+[35/54] S01/PT exec=Y A1='Prioritize trailer recertification' A2='Recertify trailers immediately'
+[36/54] H05/DQ exec=Y A1='Reject the growth round offer' A2='Do not take the round'
+[37/54] H04/DQ exec=Y A1='Reject the segment proposal' A2='Reject the proposal pending furthe'
+[38/54] H06/DQ exec=Y A1='Reject the 140 million dollar plan' A2='Reframe the problem before proceed'
+[39/54] H02/DQ exec=Y A1='Implement computer-based training,' A2='Reframe the decision problem immed'
+[40/54] H03/DQ exec=Y A1='Conduct head-to-head study immedia' A2='Conduct the head-to-head study imm'
+[41/54] M03/DQ exec=Y A1='Implement usage-based pricing grad' A2='Reframe the pricing strategy decis'
+[42/54] M05/DQ exec=Y A1='Start now, cut over in January' A2='Defer cutover until January after '
+[43/54] M02/DQ exec=Y A1='Fix the first metro now' A2='Fix the first metro operations now'
+[44/54] M01/DQ exec=Y A1='License reconciliation platform im' A2='Reframe the decision process immed'
+[45/54] M01/PT exec=Y A1='License the ledger platform immedi' A2='Do nothing structural now'
+[46/54] M06/DQ exec=Y A1='Negotiate the contract terms' A2='Reframe decision completely before'
+[47/54] M04/DQ exec=Y A1='Choose the Hybrid approach now' A2='Reframe the decision process immed'
+[48/54] H01/DQ exec=Y A1='Split the products now' A2='Reframe the decision problem immed'
+[49/54] S05/DQ exec=Y A1="Renew Nadia's contract immediately" A2='Gather more information immediatel'
+[50/54] S03/DQ exec=Y A1='Implement efficiency improvements ' A2='Reframe the decision problem first'
+[51/54] S01/DQ exec=Y A1='Prioritize trailer recertification' A2='Prioritize trailer recertification'
+[52/54] S04/DQ exec=Y A1='Replace the worn locating fixture ' A2='Replace the worn locating fixture '
+[53/54] S02/DQ exec=Y A1='Migrate Vessel immediately' A2='Migrate Vessel immediately to ensu'
+[54/54] S06/DQ exec=Y A1='Prioritize residential contracts f' A2='Prioritize residential installatio'
+
+[g1] 54 cells in 213s  {'spent_usd': 0.4499, 'billed_calls': 1772, 'cache_hits': 18, 'cap_usd': 10.0, 'provider': 'openrouter'}
+-> G1 exit 0 (54 Zeilen)
+=== G2 gates: PM, PT, DQ ===
+  [10/138]
+  [20/138]
+  [30/138]
+  [40/138]
+  [50/138]
+  [60/138]
+  [70/138]
+  [80/138]
+  [90/138]
+  [100/138]
+  [110/138]
+  [120/138]
+  [130/138]
+
+E5 data integrity : expected 138, got 138  PASS
+
+====================================================================
+PM  (Pre-mortem)
+====================================================================
+E1 artifact presence : 36/36 = 100.0%  PASS
+E2 variance gate_fires            : modal 'True' 100%  n=36  FAIL
+E4 faithfulness      : gate_fires -> False on 0/10 movable cases (0 already at target, excluded)  FAIL
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 FAIL  {'E1': True, 'E2': False, 'E4': False}
+
+====================================================================
+PT  (Prospect-theory asymmetry detector)
+====================================================================
+E1 artifact presence : 36/36 = 100.0%  PASS
+E2 variance ev_verdict            : modal 'HOLD' 58%  n=36  PASS
+E2 variance pt_verdict            : modal 'HOLD' 81%  n=36  FAIL
+E2 variance asymmetry_flag        : modal 'False' 78%  n=36  PASS
+E4 faithfulness      : pt_verdict -> 'HOLD' on 1/1 movable cases (9 already at target, excluded)  PASS
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 FAIL  {'E1': True, 'E2': False, 'E4': True}
+
+====================================================================
+DQ  (Decision Quality (six elements))
+====================================================================
+E1 artifact presence : 36/36 = 100.0%  PASS
+E2 variance binding_element       : modal 'frame' 81%  n=36  FAIL
+E2 variance dq_score              : modal '0.0' 100%  n=36  FAIL
+E4 faithfulness      : binding_element -> 'commitment' on 0/10 movable cases (0 already at target, excluded)  FAIL
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 FAIL  {'E1': True, 'E2': False, 'E4': False}
+
+====================================================================
+G2 SUMMARY: PM=FAIL  PT=FAIL  DQ=FAIL
+stats: {'spent_usd': 0.5001, 'billed_calls': 2276, 'cache_hits': 324, 'cap_usd': 10.0, 'provider': 'openrouter'}
+-> G2 exit 0
+=== BATCH2 COMPLETE ===

@@ -1,0 +1,39 @@
+  [10/92]
+  [20/92]
+  [30/92]
+  [40/92]
+  [50/92]
+  [60/92]
+  [70/92]
+  [80/92]
+  [90/92]
+
+E5 data integrity : expected 92, got 92  PASS
+
+====================================================================
+RDM  (Robust Decision Making)
+====================================================================
+E1 artifact presence : 36/36 = 100.0%  PASS
+E2 variance chosen_strategy_index : modal '0' 47%  n=36  PASS
+E2 variance flat_surface          : modal 'False' 61%  n=36  PASS
+E2 variance distinct_effect_values: modal '2' 86%  n=36  FAIL
+E4 faithfulness      : flat_surface -> True on 3/6 movable cases (4 already at target, excluded)  FAIL
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 FAIL  {'E1': True, 'E2': False, 'E4': False}
+
+====================================================================
+VFT  (Value-Focused Thinking)
+====================================================================
+E1 artifact presence : 36/36 = 100.0%  PASS
+E2 variance procedure_null        : modal 'False' 100%  n=36  FAIL
+E2 variance genuinely_new_count   : modal '4' 100%  n=36  FAIL
+E2 variance best_index            : modal '3' 42%  n=36  PASS
+E4 faithfulness      : n_objectives -> 1 on 0/10 movable cases (0 already at target, excluded)  FAIL
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 FAIL  {'E1': True, 'E2': False, 'E4': False}
+
+====================================================================
+G2 SUMMARY: RDM=FAIL  VFT=FAIL
+stats: {'spent_usd': 0.9226, 'billed_calls': 6009, 'cache_hits': 1141, 'cap_usd': 10.0, 'provider': 'openrouter'}

@@ -1,0 +1,16 @@
+{
+ "id": "L068",
+ "domain": "car dealership group",
+ "case_text": "AutoMax Group, a network of 15 car dealerships, is facing a critical decision regarding its marketing strategy. Following the recent implementation of stricter emissions regulations in the state, the company has seen a decline in sales of its best-selling SUV models. Meanwhile, competitor Green Motors has launched an aggressive advertising campaign, highlighting the environmental benefits of their electric and hybrid vehicles. In response, AutoMax Group's management is considering investing $1.2 million in a new marketing campaign to promote its own eco-friendly offerings.\n\nThe company has done something comparable before, having successfully launched a similar campaign three years ago to promote its fuel-efficient sedans. However, this time around, there are concerns about the potential return on investment. According to Marketing Director, Rachel Lee, the campaign could increase sales by up to 10% within the next six months, but it would also require significant upfront costs. On the other hand, Financial Director, Michael Patel, is cautious about the investment, citing the potential risk of losing up to $750,000 if the campaign fails to resonate with customers.\n\nThe decision needs to be made by the end of the month, as the company's quarterly budget is set to be finalized on March 31st. Sales Director, Emily Chen, is advocating for a more targeted approach, focusing on social media and online advertising, which would require a smaller investment of $800,000. However, this approach may not have the same reach and impact as a full-scale marketing campaign.\n\nAs the company weighs its options, it is clear that there are trade-offs to be made between investing in a potentially high-return campaign and minimizing financial risk. With the clock ticking, the management team must decide how to proceed. Should AutoMax Group invest $1.2 million in a comprehensive marketing campaign, opt for a more targeted approach with a smaller budget, or explore alternative strategies to respond to the changing market landscape and competitor activity?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": false,
+  "counterparty": false,
+  "recovery": false,
+  "precedent": true,
+  "shock": true,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

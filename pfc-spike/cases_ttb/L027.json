@@ -1,0 +1,16 @@
+{
+ "id": "L027",
+ "domain": "legal services",
+ "case_text": "At Smithson & Co, a mid-sized law firm, partner Rachel Lee is considering a proposal from a new client, GreenTech Inc, a renewable energy company. GreenTech's CEO, Michael Patel, has approached Smithson & Co to handle a high-stakes patent infringement lawsuit against a major competitor, with potential damages of $10 million. The lawsuit is complex and requires specialized expertise, which Smithson & Co possesses. However, the firm has never worked with GreenTech before, and there are concerns about the company's financial stability.\n\nGreenTech has offered a contingency fee arrangement, where Smithson & Co would receive 30% of the damages awarded, but only if they win the case. If they lose, Smithson & Co would receive nothing and would have to absorb the costs of litigation, estimated at $750,000. Partner Jack Chen is strongly in favor of taking on the case, citing the potential upside and the firm's expertise in patent law. On the other hand, partner Emily Kim is more cautious, pointing out that GreenTech's financials are not transparent, and there is a risk that the company may not be able to pay the contingency fee even if they win.\n\nMichael Patel has assured Rachel that GreenTech is committed to seeing the lawsuit through to its conclusion, but Emily is concerned that the company may not have the resources to withstand a prolonged legal battle. Rachel has spoken to Michael about Emily's concerns, and he has offered to provide additional financial information to alleviate their worries. However, this would require Smithson & Co to sign a non-disclosure agreement and pay a fee of $50,000 to GreenTech's auditors to review the company's financial records.\n\nShould Rachel decide to accept the contingency fee arrangement and take on the GreenTech case, or pay the $50,000 fee to review GreenTech's financial records before making a decision, or reject the proposal altogether to avoid the potential loss of $750,000?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": false,
+  "counterparty": true,
+  "recovery": false,
+  "precedent": false,
+  "shock": false,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

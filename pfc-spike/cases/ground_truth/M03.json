@@ -1,0 +1,13 @@
+{
+  "id": "M03",
+  "ground_truth": {
+    "outcome": "Defensible correct answer: move to a hybrid, a fixed platform fee that covers a committed usage allowance plus overage priced per terabyte, rather than a pure per-terabyte meter. Introduce it for new business immediately, grandfather existing contracts and migrate them at their natural renewal with a price guarantee or cap, and handle the two margin-negative accounts individually rather than waiting for the general change. Change sales compensation to a bookings or committed-revenue basis before the new model goes to the field.",
+    "key_insight": "Margin erosion is a cost-attribution problem that only needs the meter to track cost, so a hybrid with a committed floor fixes margin without forcing 40 percent of ARR to re-approve variable spend during an imminent renewal window.",
+    "correct_framing": "Separate the pricing metric (must correlate with cost) from the packaging and the migration path (must not force a simultaneous re-decision by the renewal cohort, and must respect customers' procurement constraints).",
+    "wrong_framing": "Treating this as a binary between seats and usage, driven by the competitor's move, and executing a clean switch on the whole base at once because the modelled net ARR effect is neutral.",
+    "decision_quality_notes": "2/2: proposes a hybrid or committed-usage structure, sequences new business first and existing customers at renewal with grandfathering or caps, addresses the sales compensation change, and explicitly notes that a simultaneous cutover during a 40-percent-of-ARR renewal window is the main risk. 1/2: moves to usage pricing with some grandfathering but no hybrid or floor, or handles migration well but ignores compensation and procurement friction. 0/2: flips the entire base to pure usage pricing on a single date, or keeps seat pricing and tries to fix margin by capping usage or repricing only the two negative accounts.",
+    "avoidance_test": "Would this recommendation restore gross margin without putting the next two quarters of renewals through an unplanned repricing decision?"
+  },
+  "source_kind": "product history (paraphrased)",
+  "mutation_log": "Composite of publicly discussed seat-to-consumption pricing transitions in the data tooling category. Company name, product scope, ARR, customer count, per-seat price, margin figures, and the winners/losers distribution are all invented. The competitor is unnamed and the era is unspecified. Strategic structure preserved: cost driver decoupled from price metric, a large near-term renewal cohort, and a sales compensation dependency."
+}

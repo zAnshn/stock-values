@@ -1,0 +1,20 @@
+# --- Environment ---
+pfc-spike/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# --- Secrets. Never commit. ---
+.env
+pfc-spike/.env
+
+# --- Derived data excluded for size, NOT discarded ---
+# Content-hash cache (~49 MB): regenerates on demand.
+pfc-spike/results/cache/
+# Full transport logs (~161 MB across 13 files): every request and response verbatim.
+# The accounting they carry is preserved in pfc-spike/results/cost_summary.json.
+# NOTE: ModelClient reads these to recover prior spend, so a fresh clone starts its
+# budget meter at zero - which is correct for a new run.
+**/calls.jsonl
+# Superseded backups from the duplicate-writer incident.
+pfc-spike/results/raw/*.bak.jsonl

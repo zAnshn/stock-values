@@ -1,0 +1,16 @@
+{
+ "id": "L036",
+ "domain": "rail freight",
+ "case_text": "At RailCorp, a mid-sized rail freight operator, the management team is considering a significant investment in new infrastructure to increase capacity on the busy East Coast corridor. The decision needs to be made by December 15th, as construction would need to commence by January 1st to meet the projected demand increase. RailCorp has experience with similar expansion projects, having successfully upgraded their Midwest corridor infrastructure two years ago. \n\nThe proposed investment of $120 million would increase capacity by 20%, allowing RailCorp to capture a larger share of the growing demand driven by the recent surge in e-commerce, which has led to a 15% increase in freight volumes over the past year. This growth has been further accelerated by the introduction of the new Hours of Service regulations, which have reduced the productivity of trucking operators and made rail a more attractive option for many shippers. \n\nHowever, the investment would also expose RailCorp to significant risk, particularly if the projected demand increase does not materialize. According to estimates, if the demand growth is lower than expected, RailCorp could lose up to $25 million per year in excess capacity costs. \n\nThe management team is divided on the issue, with CFO, Rachel Lee, advocating for a more cautious approach, suggesting that the company should wait for more concrete data on demand trends before making a decision. On the other hand, COO, Michael Patel, believes that the investment is essential to maintaining RailCorp's competitive position, particularly in light of the recent announcement by competitor, Norfolk Southern, to invest $500 million in their own East Coast corridor infrastructure. \n\nRecently, a severe weather event caused a derailment on a competitor's line, highlighting the potential risks associated with rail operations. The incident resulted in significant disruptions to supply chains and losses for affected shippers. \n\nAs the deadline for the decision approaches, CEO, James Davis, must weigh the potential benefits of the investment against the potential risks and decide whether to proceed with the expansion. Should RailCorp invest $120 million in new infrastructure on the East Coast corridor?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": false,
+  "counterparty": false,
+  "recovery": false,
+  "precedent": true,
+  "shock": true,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

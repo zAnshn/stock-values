@@ -1,0 +1,16 @@
+{
+ "id": "L029",
+ "domain": "sports club management",
+ "case_text": "The management of the Oakwood Sports Club is considering whether to invest in a new state-of-the-art tennis facility, which would allow the club to host high-profile tournaments and attract new members. The club's general manager, Rachel Lee, estimates that the new facility would increase revenue by $250,000 per year, while the club's financial advisor, Michael Patel, forecasts a more modest increase of $150,000 per year. The two disagree on the potential return on investment, with Lee arguing that the new facility would pay for itself within five years, while Patel believes it would take at least seven years.\n\nThe recent announcement by the rival club, Riverside Sports, to build a similar facility has put pressure on Oakwood to keep up with the competition. The new facility would require an initial investment of $1.2 million, which could be recovered if the club decides to sell or repurpose the facility in the future. The money could also be redeployed to other areas of the club, such as upgrading the existing gym or expanding the swimming pool.\n\nThe club's head coach, Emily Chen, is strongly in favor of the new facility, citing the potential to attract top tennis players and increase the club's reputation. However, the club's board member, David Kim, is more cautious, pointing out that the club could lose up to $300,000 if the new facility fails to attract enough users.\n\nThe decision on whether to invest in the new tennis facility depends on the club's ability to secure a partnership with the tennis equipment supplier, Wilson Sports, which has recently announced a shift in its marketing strategy to focus on high-end sports clubs. If the partnership is secured, the club would be able to offer exclusive Wilson products and services to its members, potentially increasing revenue and attracting new members.\n\nWhat should the Oakwood Sports Club management decide regarding the investment in the new tennis facility, given the potential risks and benefits, and the uncertain outcome of the partnership with Wilson Sports?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": true,
+  "counterparty": true,
+  "recovery": true,
+  "precedent": false,
+  "shock": true,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

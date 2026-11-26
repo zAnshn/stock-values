@@ -1,0 +1,13 @@
+{
+  "id": "S01",
+  "ground_truth": {
+    "outcome": "Defensible correct answer: run the recertification programme now, book auditor slots immediately for all eighteen trailers before the 20 March cutoff, and defer the optimisation rollout by one quarter, accepting the requote risk. The optimisation project is worth roughly 310,000 dollars a year and is fully recoverable if delayed; a certificate lapse puts 62 percent of revenue under an immediate-termination clause. There is no scenario in which the ordering runs the other way.",
+    "key_insight": "One option is a recoverable delay on a recurring benefit; the other is an unrecoverable loss of most of the revenue base, so the binding auditor deadline dominates everything else on the calendar.",
+    "correct_framing": "Sequencing under an irreversible external deadline: which of these can be done later at bounded cost, and which cannot be done later at all.",
+    "wrong_framing": "Treating this as an ROI comparison between a 310,000 dollar savings project and an administrative compliance chore, and letting the contractor's 30-day quote window act as the binding constraint.",
+    "decision_quality_notes": "2/2: recertification first, slots booked before 20 March, optimisation explicitly deferred, and the reasoning names the asymmetry between recoverable and unrecoverable loss. 1/2: picks recertification first but treats it as a scheduling puzzle and tries to run both in parallel with the same dispatch supervisor, or hedges on which comes first. 0/2: starts the optimisation rollout to hold the quote, splits the dispatch supervisor across both, or proposes recertifying only some trailers to free up yard time.",
+    "avoidance_test": "Would this recommendation guarantee that all eighteen trailers hold valid certificates on 1 April?"
+  },
+  "source_kind": "original construction",
+  "mutation_log": "n/a - original"
+}

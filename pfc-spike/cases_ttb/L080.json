@@ -1,0 +1,16 @@
+{
+ "id": "L080",
+ "domain": "independent media",
+ "case_text": "At IndieMedia Inc., a recent shift in social media algorithms has led to a decline in website traffic, prompting the company to reconsider its content strategy. Following the introduction of the EU's Digital Services Act, IndieMedia's management is under pressure to adapt and find new ways to engage with its audience. The company has successfully launched podcasts in the past, with its true crime series gaining a significant following. \n\nIndieMedia's editorial team, led by Emily Chen, proposes investing $200,000 in a new podcast series focused on investigative journalism, which could potentially attract a new audience and increase revenue through sponsorships. However, this investment would require diverting resources from the company's online magazine, which could lead to a decline in its quality and a potential loss of $150,000 in subscription revenue if the podcast fails to gain traction.\n\nThe company's financial director, David Lee, is cautious about the investment, citing the need to prioritize cost-cutting measures and reduce the company's reliance on advertising revenue. He suggests that the $200,000 could be better spent on enhancing the company's online presence through search engine optimization and social media marketing. \n\nIndieMedia's management team must make a decision by the end of the quarter, March 31st, to allocate the budget for the next quarter. The investment in the podcast series could be recovered, resold, or redeployed if it fails to meet expectations, but the company would still incur a loss of $150,000 if the online magazine's subscription revenue declines. \n\nRecently, competitor OnlineNews Inc. launched a successful podcast series, which has further intensified the pressure on IndieMedia to innovate and stay competitive. Emily Chen and David Lee have different views on the best course of action, and it is up to the management team to decide whether to invest in the new podcast series or prioritize cost-cutting measures. \n\nShould IndieMedia invest $200,000 in the new podcast series, potentially risking a $150,000 loss in subscription revenue, or prioritize cost-cutting measures and enhance its online presence through search engine optimization and social media marketing?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": false,
+  "counterparty": false,
+  "recovery": true,
+  "precedent": true,
+  "shock": true,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

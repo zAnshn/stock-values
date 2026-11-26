@@ -1,0 +1,16 @@
+{
+ "id": "L086",
+ "domain": "municipal services",
+ "case_text": "The municipal services department of the City of Oakdale is considering whether to invest in a new fleet of electric vehicles to replace its existing diesel-powered waste management trucks. The department's director, Maria Rodriguez, believes that the switch to electric vehicles will not only reduce the city's carbon footprint but also save on fuel costs in the long run. She estimates that the new fleet will cost $1.2 million to purchase and maintain over the next five years, but will save the city $250,000 per year in fuel costs.\n\nHowever, the city's finance director, John Lee, disagrees with Rodriguez's estimate. He believes that the actual cost of the new fleet will be closer to $1.5 million, and that the fuel savings will be more like $150,000 per year. Lee is concerned that the city may not be able to recoup its investment if the electric vehicles do not perform as expected.\n\nThe city has invested in similar alternative fuel projects in the past, including a biodiesel program that was launched five years ago. While that program had some initial setbacks, it has ultimately proven to be successful and the city was able to recover its investment by selling the biodiesel equipment to a private company. If the electric vehicle fleet does not work out, the city could potentially resell the vehicles or redeploy them to other departments.\n\nIf the city decides to invest in the electric vehicle fleet and it fails to deliver the expected fuel savings, the city stands to lose $200,000 per year for the next five years, for a total of $1 million. Rodriguez and Lee have discussed the possibility of phasing in the new fleet to minimize the risk, but they have not yet come to an agreement on the best course of action.\n\nShould the City of Oakdale invest in the new fleet of electric vehicles for its waste management department, potentially saving on fuel costs but also risking a significant loss if the project does not succeed?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": true,
+  "counterparty": false,
+  "recovery": true,
+  "precedent": true,
+  "shock": false,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

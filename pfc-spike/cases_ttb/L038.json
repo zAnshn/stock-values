@@ -1,0 +1,16 @@
+{
+ "id": "L038",
+ "domain": "hospital operations",
+ "case_text": "The management team at Oakwood Hospital is considering whether to relocate its outpatient clinic to a new wing, which would become available on January 15th. The hospital has done something comparable before, when it relocated its emergency department five years ago, which resulted in improved patient flow and reduced wait times. Dr. Smith, the Chief Medical Officer, believes that relocating the outpatient clinic would improve the overall patient experience and increase efficiency, as the new wing would have more examination rooms and better equipment. However, this would require the hospital to reduce the number of inpatient beds by 20, from 250 to 230, which could impact the hospital's ability to admit patients. \n\nThe hospital's Chief Operating Officer, Ms. Johnson, is concerned about the potential impact on inpatient admissions and suggests that the hospital should instead renovate the existing outpatient clinic, which would not require reducing the number of inpatient beds. However, this option would take longer to complete, with a projected finish date of June 1st, and would require the hospital to operate the clinic in a temporary location during the renovation period. The hospital's Chief Financial Officer, Mr. Thompson, estimates that relocating the clinic to the new wing would save the hospital $150,000 per year in maintenance costs, while renovating the existing clinic would cost $200,000. \n\nThe management team has until December 15th to make a decision, as construction and relocation plans need to be finalized by then to meet the January 15th deadline. Dr. Smith and Ms. Johnson have different views on which option is best, with Dr. Smith prioritizing the improvement in patient experience and Ms. Johnson prioritizing the potential impact on inpatient admissions. The hospital's CEO, Dr. Lee, needs to weigh these competing objectives and make a decision. Should the hospital relocate its outpatient clinic to the new wing, reducing the number of inpatient beds, or renovate the existing clinic, which would take longer and cost more, but would not impact inpatient admissions?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": false,
+  "counterparty": false,
+  "recovery": false,
+  "precedent": true,
+  "shock": false,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

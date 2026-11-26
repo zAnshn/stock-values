@@ -1,0 +1,16 @@
+{
+ "id": "L052",
+ "domain": "regional telecoms",
+ "case_text": "Regional Telecoms Inc, a mid-sized telecommunications provider, is considering whether to invest in upgrading its network infrastructure to support 5G services in rural areas. The company's Chief Technology Officer, Rachel Lee, estimates that the upgrade will cost around $15 million, but forecasts a significant increase in revenue from new customers and improved services. She predicts that the company will gain an additional $2 million in annual revenue.\n\nHowever, the company's Chief Financial Officer, Michael Patel, disagrees with Rachel's forecast. He estimates that the upgrade will cost closer to $20 million and predicts that the company will only gain an additional $500,000 in annual revenue. Michael is concerned that the investment may not pay off, especially given the recent announcement by the Federal Communications Commission to increase funding for rural broadband development, which may lead to increased competition in the area.\n\nRecently, a competitor, Nationwide Telecoms, announced its plans to expand its 5G network to rural areas, which has put pressure on Regional Telecoms Inc to respond. If the company decides to upgrade its network and the investment fails to generate the expected revenue, it is estimated that it will lose around $3 million. However, the equipment and assets purchased for the upgrade could be recovered, resold, or redeployed in other parts of the network, minimizing the potential loss.\n\nThe company's management team is aware that the decision to upgrade the network infrastructure is a critical one, and they need to weigh the potential benefits against the potential risks. Rachel and Michael have presented their estimates and forecasts, and now it is up to the management team to decide whether to proceed with the upgrade.\n\nShould Regional Telecoms Inc invest in upgrading its network infrastructure to support 5G services in rural areas?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": true,
+  "counterparty": false,
+  "recovery": true,
+  "precedent": false,
+  "shock": true,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

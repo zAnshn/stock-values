@@ -1,0 +1,28 @@
+{
+  "note": "Operational cues written by the orchestrator. No text from any source book is reproduced. Cues are deliberately uniform in length and register so description quality is not a confound between arms.",
+  "template": "Apply this framework to the decision:\n\n**{{name}}** — {{cue}}\n\nShow the framework applied, then derive your answer from it.",
+  "arms": [
+    {"id": "F01", "model_id": 9,  "tier": "high",   "name": "Morphological box / SCAMPER", "cue": "Break the decision into its independent parameters, list the possible values of each, and work through the combinations systematically."},
+    {"id": "F02", "model_id": 37, "tier": "high",   "name": "Small-world model", "cue": "Treat the actors as a network: map who is connected to whom, and how few steps separate the parties that matter."},
+    {"id": "F03", "model_id": 38, "tier": "high",   "name": "Pareto principle", "cue": "Identify the small share of inputs, customers or causes that accounts for the large majority of the effect, and act on those."},
+    {"id": "F04", "model_id": 39, "tier": "high",   "name": "Long-tail model", "cue": "Separate the few high-volume items from the many low-volume ones, and ask where the aggregate value actually sits."},
+    {"id": "F05", "model_id": 40, "tier": "high",   "name": "Monte Carlo simulation", "cue": "Enumerate the uncertain quantities, assign plausible ranges to each, and reason about the distribution of outcomes rather than one point estimate."},
+    {"id": "F06", "model_id": 42, "tier": "high",   "name": "Chasm / diffusion model", "cue": "Place the situation on the adoption curve and ask which group must be won next, and what that specific transition demands."},
+    {"id": "F07", "model_id": 45, "tier": "high",   "name": "Prisoner's dilemma", "cue": "Model the parties as players, write out the payoffs for each combination of moves, and reason about what each side will rationally do."},
+
+    {"id": "F08", "model_id": 1,  "tier": "medium", "name": "Eisenhower matrix", "cue": "Sort the competing items by urgency and by importance, then decide what to do now, what to schedule, what to delegate and what to drop."},
+    {"id": "F09", "model_id": 3,  "tier": "medium", "name": "BCG box", "cue": "Position each option by market growth and by relative strength, and allocate resources according to where each one sits."},
+    {"id": "F10", "model_id": 5,  "tier": "medium", "name": "Whitmore GROW model", "cue": "Work through goal, current reality, options and will: what is wanted, what is true now, what could be done, what will be done."},
+    {"id": "F11", "model_id": 27, "tier": "medium", "name": "Hype cycle", "cue": "Locate the trend on the curve from inflated expectation through disillusionment to productivity, and time the decision against that position."},
+    {"id": "F12", "model_id": 31, "tier": "medium", "name": "Swiss cheese model", "cue": "Treat failure as requiring several defensive layers to align: name each layer, its holes, and which single layer is load-bearing."},
+    {"id": "F13", "model_id": 35, "tier": "medium", "name": "Double-loop learning", "cue": "Do not only ask whether the actions are right; ask whether the governing assumptions behind them are themselves the error."},
+    {"id": "F14", "model_id": 41, "tier": "medium", "name": "Black swan model", "cue": "Ask which low-probability, high-consequence event this plan is silently exposed to, and whether that exposure is survivable."},
+    {"id": "F15", "model_id": 48, "tier": "medium", "name": "Gap-in-the-market model", "cue": "Identify what is needed but unsupplied, then test whether the gap persists because it is unserved or because it is unservable."},
+    {"id": "F16", "model_id": 50, "tier": "medium", "name": "Role-playing model", "cue": "Restate the situation from the point of view of each other party in turn, and see which conclusions survive the change of seat."},
+
+    {"id": "F17", "model_id": 2,  "tier": "none",   "name": "SWOT analysis", "cue": "Set out strengths, weaknesses, opportunities and threats, and derive the course of action from that picture."},
+    {"id": "F18", "model_id": 4,  "tier": "none",   "name": "Project portfolio matrix", "cue": "Lay the options out on a single overview by effort and by value, and read the priority off the resulting picture."},
+    {"id": "F19", "model_id": 6,  "tier": "none",   "name": "Rubber band model", "cue": "Name what is pulling you toward each side of the dilemma, and decide which pull you are willing to release."},
+    {"id": "F20", "model_id": 13, "tier": "none",   "name": "Crossroads model", "cue": "Treat this as a fork: state plainly where each road leads, and choose one."}
+  ]
+}

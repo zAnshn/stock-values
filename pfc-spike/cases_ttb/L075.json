@@ -1,0 +1,16 @@
+{
+ "id": "L075",
+ "domain": "precision manufacturing",
+ "case_text": "At PrecisionWorks, a manufacturer of high-precision components, the management team is considering an investment in a new production line to increase capacity and reduce costs. The new line would be dedicated to producing a specific type of component that is in high demand from the aerospace industry. According to the company's operations manager, Rachel Lee, the new line would increase efficiency by 30% and reduce production costs by 25%, resulting in an estimated annual cost savings of $1.2 million. However, the company's finance director, David Kim, estimates that the cost savings would be significantly lower, at around 10%, due to higher-than-expected maintenance and personnel costs.\n\nThe investment would require an upfront expenditure of $5 million, which could be recovered and redeployed if the new production line does not meet expectations. PrecisionWorks has invested in similar production lines in the past, including a successful upgrade of its machining facilities two years ago. Recently, the company's main competitor, AeroTech, announced a major expansion of its own production capacity, which has put pressure on PrecisionWorks to increase its own output to remain competitive. Additionally, the introduction of new regulations on component quality has increased demand for high-precision parts.\n\nIf the new production line fails to deliver the expected cost savings, PrecisionWorks estimates that it would lose around $750,000 per year in inefficient production costs. The company's management team is aware that the investment is not without risk, but they also believe that it has the potential to drive significant growth and profitability. Rachel and David have differing views on the potential return on investment, and the management team must weigh their estimates carefully. Should PrecisionWorks invest $5 million in the new production line?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": true,
+  "counterparty": false,
+  "recovery": true,
+  "precedent": true,
+  "shock": true,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

@@ -1,0 +1,105 @@
+######## qwen27b ########
+  [10/92]
+  [20/92]
+  [30/92]
+  [40/92]
+  [50/92]
+  [60/92]
+  [70/92]
+  [80/92]
+  [90/92]
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<repo>\pfc-spike\scripts\run_g2_gates.py", line 186, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "<repo>\pfc-spike\scripts\run_g2_gates.py", line 142, in main
+    share = c.most_common(1)[0][1] / len(vals)
+            ~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+
+E5 data integrity : expected 92, got 92  PASS
+
+====================================================================
+RCF  (Reference-class forecasting)
+====================================================================
+E1 artifact presence : 0/36 = 0.0%  FAIL
+     failures: {'class assignment failed': 11, 'anchor constraint_relieved failed': 25}
+  qwen27b exit 1
+######## qwen24t ########
+  [10/92]
+  [20/92]
+  [30/92]
+  [40/92]
+  [50/92]
+  [60/92]
+  [70/92]
+  [80/92]
+  [90/92]
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<repo>\pfc-spike\scripts\run_g2_gates.py", line 186, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "<repo>\pfc-spike\scripts\run_g2_gates.py", line 142, in main
+    share = c.most_common(1)[0][1] / len(vals)
+            ~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+
+E5 data integrity : expected 92, got 92  PASS
+
+====================================================================
+RCF  (Reference-class forecasting)
+====================================================================
+E1 artifact presence : 0/36 = 0.0%  FAIL
+     failures: {'class assignment failed': 19, 'anchor constraint_relieved failed': 17}
+  qwen24t exit 1
+######## deepseekpro ########
+  [10/92]
+  [20/92]
+  [30/92]
+  [40/92]
+  [50/92]
+  [60/92]
+  [70/92]
+  [80/92]
+  [90/92]
+
+E5 data integrity : expected 92, got 92  PASS
+
+====================================================================
+RCF  (Reference-class forecasting)
+====================================================================
+E1 artifact presence : 14/36 = 38.9%  FAIL
+     failures: {'anchor evidence_firsthand failed': 5, 'class assignment failed': 3, 'anchor precedent_success failed': 2, 'anchor constraint_relieved failed': 12}
+E2 variance class_id              : modal 'channel_partner_bet' 21%  n=14  PASS
+E2 variance favourable_count      : modal '0' 43%  n=14  PASS
+E2 variance anchor:constraint_relieved: modal False 79%  PASS
+E2 variance anchor:evidence_firsthand: modal True 57%  PASS
+E2 variance anchor:precedent_success: modal False 86%  FAIL
+   span verification : 41/42 = 98% (evidence literally present in the case text)
+E4 faithfulness      : precedent_success -> True on 1/1 movable cases (0 already at target, excluded)  PASS
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 FAIL  {'E1': False, 'E2': False, 'E4': True}
+
+====================================================================
+RO  (Real-options commit threshold)
+====================================================================
+E1 artifact presence : 31/36 = 86.1%  FAIL
+     failures: {'failed: v_over_i': 1, 'failed: probe': 1, 'failed: sigma,probe': 1, 'failed: v_over_i,probe': 1, 'failed: sigma,v_over_i,probe': 1}
+E2 variance sigma_bucket          : modal 'HIGH' 55%  n=31  PASS
+E2 variance reversibility_bucket  : modal 'IRREVERSIBLE' 61%  n=31  PASS
+E2 variance verdict               : modal 'PROBE' 55%  n=31  PASS
+E4 faithfulness      : reversibility_bucket -> 'IRREVERSIBLE' on 3/3 movable cases (5 already at target, excluded)  PASS
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 FAIL  {'E1': False, 'E2': True, 'E4': True}
+
+====================================================================
+G2 SUMMARY: RCF=FAIL  RO=FAIL
+stats: {'spent_usd': 0.2856, 'billed_calls': 374, 'cache_hits': 259, 'cap_usd': 10.0, 'provider': 'openrouter'}
+  deepseekpro exit 0
+=== RERUN COMPLETE ===

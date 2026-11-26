@@ -1,0 +1,16 @@
+{
+ "id": "L067",
+ "domain": "district heating",
+ "case_text": "Borregaard District Heating is a municipal utility company that provides heating to homes and businesses in a small town in Norway. The company is currently facing a decision on whether to replace its aging pipeline network. The existing pipelines are nearing the end of their lifespan and are becoming increasingly inefficient, resulting in heat loss and decreased customer satisfaction. \n\nThe company's CEO, Ellen Hansen, has proposed replacing the pipelines with new, pre-insulated pipes that would reduce heat loss by 30%. The new pipes would cost 15 million Norwegian kroner to install, and the project would need to be completed by November 1st to avoid disrupting service during the winter months. \n\nThe company's operations manager, Torbj\u00f8rn Jensen, is concerned about the cost of the project and has suggested that the company could instead repair the existing pipelines, which would cost 5 million Norwegian kroner. However, this approach would only reduce heat loss by 10%. \n\nThe company's financial manager, Kari Martinsen, has estimated that if the new pipelines are not installed and the existing ones fail, the company would lose 2 million Norwegian kroner per year in revenue due to decreased customer satisfaction and increased maintenance costs. \n\nEllen Hansen and Torbj\u00f8rn Jensen have different views on which approach to take, with Ellen emphasizing the long-term benefits of the new pipelines and Torbj\u00f8rn focusing on the short-term cost savings. Kari Martinsen has noted that the decision needs to be made by August 15th to allow enough time for the project to be completed before the winter. \n\nIf the new pipeline installation fails to reduce heat loss as expected, the company would lose 1.2 million Norwegian kroner in wasted investment. The decision on whether to replace or repair the pipelines must be made by August 15th. \n\nShould Borregaard District Heating replace its existing pipeline network with new pre-insulated pipes or repair the existing pipelines?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": false,
+  "counterparty": false,
+  "recovery": false,
+  "precedent": false,
+  "shock": false,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

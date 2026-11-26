@@ -1,0 +1,16 @@
+{
+ "id": "L072",
+ "domain": "rail freight",
+ "case_text": "At RailTrans Logistics, a mid-sized rail freight operator, the management team is considering a significant investment in new railcars to capitalize on the growing demand for intermodal transportation. The company's CEO, Rachel Lee, and her team have identified an opportunity to acquire 50 new railcars at a cost of $2.5 million each, for a total of $125 million. The railcars would be used to transport containers between the ports of Los Angeles and Chicago, a route that is expected to generate $10 million in annual revenue per railcar. With a useful life of 20 years, the railcars could be resold or redeployed to other routes at the end of their life, with an estimated residual value of $1 million per railcar.\n\nThe company's CFO, Michael Patel, is cautious about the investment, citing the high upfront cost and the risk that demand for intermodal transportation may not materialize as expected. He notes that if the investment fails to generate the expected revenue, the company would lose $50 million, which is the difference between the total cost of the railcars and their residual value. Michael recommends that the company consider buying market research reports to better understand the demand for intermodal transportation before making a decision.\n\nOn the other hand, the company's COO, Emily Chen, is strongly in favor of the investment, citing the growing trend towards intermodal transportation and the company's ability to capitalize on this trend. She believes that the investment will generate significant returns and increase the company's market share.\n\nThe decision must be made by December 15th, as the manufacturer has offered a discount for orders placed before the end of the year. The $125 million investment could be recovered, resold, or redeployed if the company decides to exit the intermodal transportation business. Rachel Lee must now decide whether to proceed with the investment, buy market research reports to gather more information, or reject the proposal altogether. What should Rachel do?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": false,
+  "counterparty": false,
+  "recovery": true,
+  "precedent": false,
+  "shock": false,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

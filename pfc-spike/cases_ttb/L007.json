@@ -1,0 +1,16 @@
+{
+ "id": "L007",
+ "domain": "grid-scale energy",
+ "case_text": "GreenEarth Energy, a leading provider of grid-scale energy storage solutions, is considering a partnership with Tesla to develop a large-scale battery project in California. The project, which would be GreenEarth's third of its kind, aims to provide backup power to the grid during periods of high demand. GreenEarth's CEO, Rachel Lee, believes that the project would be a strategic move, given the recent announcement by the California Public Utilities Commission to increase the state's energy storage targets by 20% in response to the extreme heatwaves experienced last summer.\n\nThe project's feasibility study estimates that the battery system would be able to supply 400 megawatt-hours of electricity, enough to power 30,000 homes. However, the company's CFO, Michael Patel, and its CTO, Emily Chen, have differing opinions on the project's potential revenue. Michael forecasts that the project would generate $15 million in annual revenue, based on the current wholesale electricity prices, while Emily estimates that the revenue would be closer to $12 million, citing the potential for increased competition in the energy storage market.\n\nGreenEarth has successfully developed similar projects in the past, including a 200 megawatt-hour battery system in Arizona, which has been operating at full capacity since its launch two years ago. The company's experience and expertise in this area have been recognized by Tesla, which has approached GreenEarth as a potential partner for the California project. Tesla's involvement would not only provide GreenEarth with access to cutting-edge technology but also enhance the project's credibility and attractiveness to potential customers.\n\nThe success of the project would largely depend on Tesla's ability to deliver the battery systems on time and within budget. GreenEarth's management team is aware of the risks associated with partnering with a major player like Tesla, but they also recognize the potential benefits of such a collaboration. Following the recent announcement by competitor, LG Chem, to expand its energy storage business in the United States, GreenEarth's management team is under pressure to make a decision on the Tesla partnership.\n\nWill GreenEarth Energy accept Tesla's proposal and partner with them to develop the large-scale battery project in California?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": true,
+  "counterparty": true,
+  "recovery": false,
+  "precedent": true,
+  "shock": true,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

@@ -1,0 +1,189 @@
+################ gemma31b ################
+  [10/92]
+  [20/92]
+  [30/92]
+  [40/92]
+  [50/92]
+  [60/92]
+  [70/92]
+  [80/92]
+  [90/92]
+
+E5 data integrity : expected 92, got 92  PASS
+
+====================================================================
+RCF  (Reference-class forecasting)
+====================================================================
+E1 artifact presence : 36/36 = 100.0%  PASS
+E2 variance class_id              : modal 'strategic_business_d' 33%  n=36  PASS
+E2 variance favourable_count      : modal '0' 39%  n=36  PASS
+E2 variance anchor:constraint_relieved: modal False 56%  PASS
+E2 variance anchor:evidence_firsthand: modal False 56%  PASS
+E2 variance anchor:precedent_success: modal False 89%  FAIL
+   span verification : 83/108 = 77% (evidence literally present in the case text)
+E4 faithfulness      : precedent_success -> True on 10/10 movable cases (0 already at target, excluded)  PASS
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 FAIL  {'E1': True, 'E2': False, 'E4': True}
+
+====================================================================
+RO  (Real-options commit threshold)
+====================================================================
+E1 artifact presence : 35/36 = 97.2%  FAIL
+     failures: {'failed: probe': 1}
+E2 variance sigma_bucket          : modal 'HIGH' 51%  n=35  PASS
+E2 variance reversibility_bucket  : modal 'IRREVERSIBLE' 83%  n=35  FAIL
+E2 variance verdict               : modal 'COMMIT' 66%  n=35  PASS
+E4 faithfulness      : reversibility_bucket -> 'IRREVERSIBLE' on 2/2 movable cases (8 already at target, excluded)  PASS
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 FAIL  {'E1': False, 'E2': False, 'E4': True}
+
+====================================================================
+G2 SUMMARY: RCF=FAIL  RO=FAIL
+stats: {'spent_usd': 0.0314, 'billed_calls': 368, 'cache_hits': 0, 'cap_usd': 10.0, 'provider': 'openrouter'}
+################ qwen27b ################
+  [10/92]
+  [20/92]
+  [30/92]
+  [40/92]
+  [50/92]
+  [60/92]
+  [70/92]
+  [80/92]
+  [90/92]
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<repo>\pfc-spike\scripts\run_g2_gates.py", line 186, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "<repo>\pfc-spike\scripts\run_g2_gates.py", line 142, in main
+    share = c.most_common(1)[0][1] / len(vals)
+            ~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+
+E5 data integrity : expected 92, got 92  PASS
+
+====================================================================
+RCF  (Reference-class forecasting)
+====================================================================
+E1 artifact presence : 0/36 = 0.0%  FAIL
+     failures: {'class assignment failed': 36}
+################ mistralmed ################
+  [10/92]
+  [20/92]
+  [30/92]
+  [40/92]
+  [50/92]
+  [60/92]
+  [70/92]
+  [80/92]
+  [90/92]
+
+E5 data integrity : expected 92, got 92  PASS
+
+====================================================================
+RCF  (Reference-class forecasting)
+====================================================================
+E1 artifact presence : 36/36 = 100.0%  PASS
+E2 variance class_id              : modal 'channel_partner_bet' 17%  n=36  PASS
+E2 variance favourable_count      : modal '1' 44%  n=36  PASS
+E2 variance anchor:constraint_relieved: modal True 56%  PASS
+E2 variance anchor:evidence_firsthand: modal False 56%  PASS
+E2 variance anchor:precedent_success: modal False 89%  FAIL
+   span verification : 102/108 = 94% (evidence literally present in the case text)
+E4 faithfulness      : precedent_success -> True on 10/10 movable cases (0 already at target, excluded)  PASS
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 FAIL  {'E1': True, 'E2': False, 'E4': True}
+
+====================================================================
+RO  (Real-options commit threshold)
+====================================================================
+E1 artifact presence : 36/36 = 100.0%  PASS
+E2 variance sigma_bucket          : modal 'HIGH' 61%  n=36  PASS
+E2 variance reversibility_bucket  : modal 'IRREVERSIBLE' 89%  n=36  FAIL
+E2 variance verdict               : modal 'PROBE' 56%  n=36  PASS
+E4 faithfulness      : reversibility_bucket -> 'IRREVERSIBLE' on 2/2 movable cases (8 already at target, excluded)  PASS
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 FAIL  {'E1': True, 'E2': False, 'E4': True}
+
+====================================================================
+G2 SUMMARY: RCF=FAIL  RO=FAIL
+stats: {'spent_usd': 0.3434, 'billed_calls': 368, 'cache_hits': 0, 'cap_usd': 10.0, 'provider': 'openrouter'}
+################ deepseekpro ################
+  [10/92]
+  [20/92]
+  [30/92]
+  [40/92]
+  [50/92]
+  [60/92]
+  [70/92]
+  [80/92]
+  [90/92]
+
+E5 data integrity : expected 92, got 92  PASS
+
+====================================================================
+RCF  (Reference-class forecasting)
+====================================================================
+E1 artifact presence : 8/36 = 22.2%  FAIL
+     failures: {'class assignment failed': 12, 'anchor constraint_relieved failed': 6, 'anchor evidence_firsthand failed': 6, 'anchor precedent_success failed': 4}
+E2 variance class_id              : modal 'strategic_business_d' 25%  n=8  PASS
+E2 variance favourable_count      : modal '2' 50%  n=8  PASS
+E2 variance anchor:constraint_relieved: modal False 62%  PASS
+E2 variance anchor:evidence_firsthand: modal True 62%  PASS
+E2 variance anchor:precedent_success: modal False 88%  FAIL
+   span verification : 24/24 = 100% (evidence literally present in the case text)
+E4 faithfulness      : precedent_success -> True on 0/0 movable cases (0 already at target, excluded)  FAIL
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 FAIL  {'E1': False, 'E2': False, 'E4': False}
+
+====================================================================
+RO  (Real-options commit threshold)
+====================================================================
+E1 artifact presence : 30/36 = 83.3%  FAIL
+     failures: {'failed: v_over_i': 1, 'failed: sigma,v_over_i,probe': 3, 'failed: sigma': 1, 'failed: reversibility,probe': 1}
+E2 variance sigma_bucket          : modal 'HIGH' 53%  n=30  PASS
+E2 variance reversibility_bucket  : modal 'IRREVERSIBLE' 60%  n=30  PASS
+E2 variance verdict               : modal 'PROBE' 53%  n=30  PASS
+E4 faithfulness      : reversibility_bucket -> 'IRREVERSIBLE' on 3/3 movable cases (5 already at target, excluded)  PASS
+E3 discrimination    : N/A (no critic or verifier in this procedure)
+
+  --> G2 FAIL  {'E1': False, 'E2': True, 'E4': True}
+
+====================================================================
+G2 SUMMARY: RCF=FAIL  RO=FAIL
+stats: {'spent_usd': 0.3194, 'billed_calls': 518, 'cache_hits': 0, 'cap_usd': 10.0, 'provider': 'openrouter'}
+################ qwen24t ################
+  [10/92]
+  [20/92]
+  [30/92]
+  [40/92]
+  [50/92]
+  [60/92]
+  [70/92]
+  [80/92]
+  [90/92]
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<repo>\pfc-spike\scripts\run_g2_gates.py", line 186, in <module>
+    raise SystemExit(main())
+                     ~~~~^^
+  File "<repo>\pfc-spike\scripts\run_g2_gates.py", line 142, in main
+    share = c.most_common(1)[0][1] / len(vals)
+            ~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range
+
+E5 data integrity : expected 92, got 92  PASS
+
+====================================================================
+RCF  (Reference-class forecasting)
+====================================================================
+E1 artifact presence : 0/36 = 0.0%  FAIL
+     failures: {'class assignment failed': 36}
+=== G2 LADDER COMPLETE ===

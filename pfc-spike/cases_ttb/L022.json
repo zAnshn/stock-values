@@ -1,0 +1,16 @@
+{
+ "id": "L022",
+ "domain": "food processing",
+ "case_text": "At Sunnydale Foods, a medium-sized food processing company, the management team is considering whether to invest in a new production line for aseptically packaged fruit purees. The company's operations manager, Rachel Lee, believes that this new line would increase efficiency and reduce costs in the long run. She estimates that the new line would save the company $150,000 per year in labor and packaging costs. The initial investment for the new production line would be $500,000, which could be recovered and resold if the project does not work out. Alternatively, the equipment could be redeployed to other production lines within the company.\n\nThe company's financial manager, Michael Patel, is more cautious and thinks that the investment might not be worth the risk. He points out that if the new production line fails to meet expectations, the company would lose $200,000 in wasted equipment and resources. On the other hand, if the project is successful, the company could potentially increase its market share and revenues.\n\nSunnydale Foods' CEO, Emily Chen, is weighing the opinions of her team members and considering the potential outcomes. She knows that the food processing industry is highly competitive, and the company needs to stay ahead of the curve to remain profitable. The company has the financial resources to invest in the new production line, and the money could be recovered and redeployed if the project does not work out.\n\nThe new production line would be designed to meet the growing demand for aseptically packaged fruit purees, which are used in a variety of applications, including baby food and yogurt production. Sunnydale Foods has a strong reputation for quality and safety, and the new production line would help the company to maintain its high standards.\n\nRachel Lee and Michael Patel have different views on the potential return on investment, but they both agree that the company needs to make a decision soon. Emily Chen needs to decide whether to invest in the new production line, and she must consider the potential risks and benefits. Should Sunnydale Foods invest $500,000 in the new production line for aseptically packaged fruit purees?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": false,
+  "counterparty": false,
+  "recovery": true,
+  "precedent": false,
+  "shock": false,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

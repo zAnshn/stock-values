@@ -1,0 +1,13 @@
+{
+  "id": "S03",
+  "ground_truth": {
+    "outcome": "Defensible correct answer: build the two extra prep bays and hire the dedicated contrast nurse first. The scanner is not the constraint; it is idle 4.2 hours a day waiting on prep bays and nursing. Roughly 205,000 dollars in the first year buys back most of the lost capacity in six weeks. Revisit the second scanner only after the magnet is running near its schedulable ceiling and demand still exceeds it.",
+    "key_insight": "The scanner is not the bottleneck, so buying a second scanner buys a second idle scanner; the constraint is prep bays and the shared contrast nurse.",
+    "correct_framing": "Locate the actual constraint from the time study, relieve it first, and only then ask whether the now-saturated resource needs duplicating.",
+    "wrong_framing": "Reading a three-week backlog as scanner scarcity and treating the choice as a capital-versus-cost-cutting question, with the expiring vendor financing adding urgency.",
+    "decision_quality_notes": "2/2: chooses prep bays plus the nurse, names the 4.2 idle hours as the reason, and explicitly defers the second scanner until the magnet is saturated. 1/2: chooses the cheaper option mainly on cost or payback period without identifying the bottleneck, or proposes both simultaneously. 0/2: buys the second scanner, or treats the expiring financing as decisive.",
+    "avoidance_test": "Would this recommendation raise daily MRI acquisition hours before committing 1.9 million dollars of capital?"
+  },
+  "source_kind": "original construction",
+  "mutation_log": "n/a - original"
+}

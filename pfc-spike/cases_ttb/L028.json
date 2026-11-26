@@ -1,0 +1,16 @@
+{
+ "id": "L028",
+ "domain": "architectural practice",
+ "case_text": "Architects Unlimited, a mid-sized architectural practice, is facing a critical decision regarding its partnership with construction company, GreenBuild Inc. The partnership, led by Architects Unlimited's founder, Emily Chen, and GreenBuild's CEO, Michael Patel, has been successful in delivering several high-profile projects in the past two years. However, with the recent introduction of the new Building Sustainability Code, which came into effect on January 1st, 2023, the dynamics of the partnership have changed. The code requires all new construction projects to meet stringent sustainability standards, and GreenBuild Inc. has announced its intention to specialize in sustainable construction, investing heavily in new equipment and training for its staff.\n\nAs a result, Michael Patel has approached Emily Chen with a proposal to renegotiate the terms of their partnership, requiring Architects Unlimited to commit to designing only sustainable buildings, using specific materials and techniques, for the next three years. The proposed agreement must be signed by March 15th, 2023, to ensure that both companies can capitalize on the new code and secure upcoming projects. Emily Chen is hesitant, as this would require significant changes to their design process and might limit their creative freedom. On the other hand, her business development manager, David Lee, is strongly in favor of the proposal, citing the potential loss of $1.2 million in revenue if they fail to adapt to the new sustainability standards.\n\nThe new code has already led to a shift in the market, with several major clients announcing their intention to only work with companies that can demonstrate a strong commitment to sustainability. Emily Chen's team has estimated that if they do not sign the agreement with GreenBuild Inc., they risk losing a significant portion of their client base. With the deadline for the decision approaching, Emily Chen must weigh the potential benefits of the partnership against the potential risks and limitations. Will she sign the proposed agreement with GreenBuild Inc. by March 15th, 2023?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": false,
+  "counterparty": true,
+  "recovery": false,
+  "precedent": false,
+  "shock": true,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "L049",
+ "domain": "specialty retail",
+ "case_text": "Emma Taylor, the CEO of Green Earth Outfitters, a specialty retail chain focused on outdoor gear and apparel, is facing a crucial decision regarding the company's partnership with suppliers. The recent announcement by Patagonia to switch to entirely sustainable materials by 2025 has put pressure on other industry players to follow suit. Green Earth Outfitters has been considering a similar move, and their main supplier, Johnson Textiles, has expressed willingness to adapt their production to meet this new standard. However, this would require a significant upfront investment from Green Earth Outfitters to cover the costs of Johnson Textiles' transition.\n\nThe company's CFO, Michael Lee, estimates that the investment would be around $750,000, which could be recovered through the resale of existing inventory that does not meet the new sustainability standards. The inventory in question is valued at $1 million and could be resold to discount retailers or redeployed for use in other products. Michael believes that making this investment is essential to maintaining the company's reputation and competitive edge.\n\nOn the other hand, the company's COO, Sarah Kim, is more cautious and suggests that the company should wait and see how the market reacts to Patagonia's move before making any decisions. She points out that the investment could be used for other purposes, such as expanding the company's e-commerce platform or opening new stores.\n\nThe decision needs to be made by December 15th, as Johnson Textiles requires a commitment from Green Earth Outfitters by then to ensure a timely transition. Emma Taylor must now weigh the potential benefits of investing in sustainable materials against the potential risks and decide whether to partner with Johnson Textiles. Should Emma Taylor approve the $750,000 investment to support Johnson Textiles' transition to sustainable materials by December 15th?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": false,
+  "counterparty": true,
+  "recovery": true,
+  "precedent": false,
+  "shock": true,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "L069",
+ "domain": "language-learning platform",
+ "case_text": "LinguaFirm, a leading language-learning platform, is considering a strategic partnership with Cambridge University Press to develop a new English language proficiency test. The test, which would be integrated into LinguaFirm's platform, is expected to attract a significant number of students preparing for higher education in English-speaking countries. LinguaFirm's CEO, Rachel Kim, believes that this partnership would not only enhance the platform's offerings but also provide a competitive edge, especially after the recent announcement by Duolingo to launch a similar test.\n\nThe proposed partnership would require LinguaFirm to invest $1.2 million in development costs, which would be borne entirely by the company. In return, Cambridge University Press would provide academic expertise and validation for the test. LinguaFirm's CFO, Michael Patel, is cautious about the investment, citing the company's previous experience with a similar partnership that resulted in a $750,000 loss due to lower-than-expected adoption rates. However, he acknowledges that the market has shifted significantly since then, with the COVID-19 pandemic accelerating the demand for online language learning.\n\nLinguaFirm's CTO, Dr. Sophia Rodriguez, is more optimistic, pointing out that the company has successfully developed and integrated similar tests in the past, such as the Spanish language proficiency test, which has been well-received by users. She believes that the partnership with Cambridge University Press would provide a unique selling proposition and attract high-paying customers. The recent introduction of stricter visa requirements for international students in the UK has also created a growing demand for English language proficiency tests, which LinguaFirm could capitalize on.\n\nIf the partnership fails to deliver the expected results, LinguaFirm stands to lose $1.8 million, including the development costs and potential losses from diverted resources. The decision to proceed with the partnership rests on the ability of Cambridge University Press to deliver a high-quality test that meets the needs of LinguaFirm's users. Should LinguaFirm proceed with the partnership with Cambridge University Press, or should it explore alternative options to develop its English language proficiency test?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": false,
+  "counterparty": true,
+  "recovery": false,
+  "precedent": true,
+  "shock": true,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

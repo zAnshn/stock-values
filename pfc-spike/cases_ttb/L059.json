@@ -1,0 +1,16 @@
+{
+ "id": "L059",
+ "domain": "aviation maintenance",
+ "case_text": "Aerotech Maintenance Services is facing a critical decision regarding the maintenance of a Boeing 737 aircraft owned by their long-time customer, Royal Wings Airlines. The aircraft is due for a major overhaul, which includes replacing the engines, and Aerotech has been tasked with completing the work by January 15th. Royal Wings has made it clear that if the aircraft is not ready by this date, they will have to cancel several flights, resulting in a loss of $1.2 million in revenue.\n\nAerotech's maintenance team, led by John Lee, estimates that the overhaul will take approximately 12 weeks to complete, which would put the completion date at January 12th, just three days before the deadline. However, the company's operations manager, Emily Patel, disagrees with this estimate, citing that a similar overhaul they performed last year on a Boeing 737 took 14 weeks to complete. Emily forecasts that the current project will also take 14 weeks, which would put the completion date at January 26th, 11 days past the deadline.\n\nAerotech has performed several overhauls on Boeing 737 aircraft in the past, including one for Royal Wings two years ago, which was completed on time. However, the company has never worked under such a tight deadline before. John and Emily have reviewed the project plan and resources, but they still cannot agree on the feasibility of meeting the January 15th deadline.\n\nRoyal Wings' fleet manager, Michael Kim, has made it clear that they are counting on Aerotech to deliver the aircraft on time, and any delay would be unacceptable. Aerotech's management team must now decide whether to commit to the tight deadline and risk not meeting it, or to negotiate a later completion date with Royal Wings. Should Aerotech commit to completing the overhaul by January 15th, or should they negotiate a later completion date with Royal Wings?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": true,
+  "counterparty": true,
+  "recovery": false,
+  "precedent": true,
+  "shock": false,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

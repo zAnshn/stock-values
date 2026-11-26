@@ -1,0 +1,13 @@
+{
+  "id": "S05",
+  "ground_truth": {
+    "outcome": "Defensible correct answer: put the next 90 days into securing Nadia Brandt's renewal, using the senior producers and your own time on the negotiation and the development slate she asked about. Diversification is the right long-run goal, but launching three shows with a one-in-six historical hit rate does not replace 68 percent of revenue on any timeline that matters, and losing the show while the replacements are unproven removes the cash that funds diversification at all.",
+    "key_insight": "Diversification is a real goal but it cannot be executed in the 74 days before the contract expires, so the only sequence that survives is renew first, then diversify from a stable base.",
+    "correct_framing": "Protect the cash-generating asset within the window in which it can be lost, then fund diversification out of it; the two goals are sequential, not competing.",
+    "wrong_framing": "Reading the concentration risk as the problem to solve now and concluding that spending the money on new shows reduces dependency, when it actually raises the chance of losing the anchor before any replacement exists.",
+    "decision_quality_notes": "2/2: prioritises the renewal, names the 74-day window and the historical launch hit rate as the reason diversification cannot substitute, and keeps diversification as a funded follow-on. 1/2: renews but frames it only as protecting revenue, with no account of why the diversification argument fails on timing, or tries to run the renewal and three launches with the same two producers. 0/2: skips or slow-walks the renewal to fund the launches, or opens the negotiation with a lowball on the grounds that the network must reduce dependency.",
+    "avoidance_test": "Would this recommendation have The Foundry Hour still under contract 74 days from now?"
+  },
+  "source_kind": "original construction",
+  "mutation_log": "n/a - original"
+}

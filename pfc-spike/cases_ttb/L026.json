@@ -1,0 +1,16 @@
+{
+ "id": "L026",
+ "domain": "pharmacy chain",
+ "case_text": "MediCare Pharmacy Chain is considering a proposal from its supplier, Johnson Wholesale, to stock a new line of natural health supplements. The proposal requires MediCare to commit to purchasing a minimum of 500 units per month for the next 6 months, at a cost of $5 per unit. The supplements would be sold at $10 per unit, generating a profit of $5 per unit. The deadline for making a decision is October 15th, as Johnson Wholesale needs to finalize its production schedule for the upcoming quarter.\n\nThe supplements would be stocked in 20 of MediCare's 50 locations, and would require an initial investment of $25,000 to modify the store displays and train staff. If the supplements do not sell as expected, the display fixtures could be resold for $10,000, and the staff training costs could be redeployed to other product lines. However, if the supplements fail to generate sufficient sales, MediCare would lose $75,000 in unsold inventory and unrecovered costs.\n\nSamantha Lee, MediCare's Category Manager, is in favor of the proposal, citing the growing demand for natural health products and the potential to attract new customers. She believes that the supplements could generate an additional $100,000 in revenue per month. On the other hand, Michael Patel, MediCare's CFO, is cautious about the investment, citing the risk of unsold inventory and the potential cannibalization of sales from existing product lines. He estimates that the supplements may only generate an additional $50,000 in revenue per month.\n\nJohnson Wholesale has offered to provide promotional support and in-store demos to help drive sales, but the success of the product ultimately depends on customer acceptance. If the supplements do not sell, MediCare could recover some of its losses by reselling the inventory to other retailers or online marketplaces. The money invested in display fixtures and staff training could also be redeployed to other product lines.\n\nShould MediCare's management team approve the proposal to stock the new line of natural health supplements from Johnson Wholesale by the October 15th deadline?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": false,
+  "counterparty": true,
+  "recovery": true,
+  "precedent": false,
+  "shock": false,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "L031",
+ "domain": "district heating",
+ "case_text": "Baltic Heat, a district heating company, is considering replacing its old pipeline in the city center with a new, more efficient one. The project needs to be decided on by December 15th, as the construction permits expire on December 31st and the company wants to avoid the costs and delays associated with renewing them. The new pipeline would allow Baltic Heat to reduce heat losses by 15%, resulting in annual savings of $1.2 million. The project's cost is estimated at $8 million, which is in line with the company's previous experience of replacing a similar pipeline in the suburbs two years ago, where the actual cost was $7.8 million.\n\nRecently, the government introduced a new regulation requiring district heating companies to reduce their carbon footprint by 20% by 2025. This move, combined with the increasing competition from green energy providers, has put pressure on Baltic Heat to improve its efficiency. The company's CEO, Maria Rodriguez, is in favor of the project, citing the long-term benefits and the company's ability to pass on the costs to its customers. However, the CFO, John Lee, is more cautious, pointing out that if the project fails to deliver the expected savings, the company would lose $1.5 million per year.\n\nThe project's success is not dependent on any single customer or supplier, and the company has already secured the necessary materials and labor. The recent announcement by competitor, Nordic Heat, to invest in a new biomass plant has also highlighted the need for Baltic Heat to stay competitive. If the new pipeline is not installed and the old one fails, the company would lose $2.5 million in revenue per year due to the necessary shutdowns and repairs. Baltic Heat's management team, including Maria and John, will meet on December 10th to discuss the project, and they need to decide whether to proceed with the replacement of the pipeline by December 15th. Should Baltic Heat replace the old pipeline with a new one?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": false,
+  "counterparty": false,
+  "recovery": false,
+  "precedent": true,
+  "shock": true,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

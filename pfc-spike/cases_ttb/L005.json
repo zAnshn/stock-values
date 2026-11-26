@@ -1,0 +1,16 @@
+{
+ "id": "L005",
+ "domain": "developer tooling",
+ "case_text": "At CodeCraft, a leading developer of integrated development environments, the management team is considering whether to invest $1.2 million in a new plugin for artificial intelligence-powered code review. The plugin, which would be developed in-house, is expected to increase the attractiveness of CodeCraft's flagship product to large enterprise customers. According to Emily Chen, CodeCraft's product manager, the plugin could increase sales by 15% within the first year, resulting in an additional $2.4 million in revenue. However, David Lee, the company's chief architect, is more cautious, estimating that the plugin will only increase sales by 5%, resulting in an additional $800,000 in revenue.\n\nBoth Emily and David agree that if the plugin fails to deliver the expected benefits, CodeCraft could recover approximately $600,000 by reselling the plugin as a standalone product or redeploying the development team to other projects. However, if the plugin is not successful, CodeCraft would still lose around $600,000, which is a significant amount for the company.\n\nCodeCraft has developed similar plugins in the past, such as the successful code analysis tool that was released two years ago. The company has a proven track record of developing high-quality plugins that meet the needs of its customers. The development team is confident that it can leverage its existing expertise to develop the new plugin.\n\nThe money invested in the plugin could be recovered or redeployed if the project is not successful, which reduces the risk of the investment. However, the decision is still not straightforward, as the potential benefits of the plugin are uncertain. Emily and David have different views on the potential return on investment, and the management team needs to weigh the potential benefits against the potential costs.\n\nShould CodeCraft invest $1.2 million in the development of the new plugin for artificial intelligence-powered code review?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": true,
+  "counterparty": false,
+  "recovery": true,
+  "precedent": true,
+  "shock": false,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

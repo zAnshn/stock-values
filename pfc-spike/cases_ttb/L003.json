@@ -1,0 +1,16 @@
+{
+ "id": "L003",
+ "domain": "precision manufacturing",
+ "case_text": "At PrecisionCraft Inc., a manufacturer of high-precision mechanical components, production director Rachel Lee is facing a critical decision. By December 15th, she must decide whether to invest $1.2 million in retooling their production line to meet the new specifications of their largest customer, Aerotech Ltd. Aerotech's procurement manager, David Kim, has informed PrecisionCraft that they will be switching to a new design for their flagship product, and PrecisionCraft must adapt to maintain their contract. \n\nThe new design requires tighter tolerances, which would necessitate significant changes to PrecisionCraft's machinery. Rachel's team estimates that the retooling will increase production costs by 15%, while Aerotech's engineering team estimates that the new design will actually reduce production costs by 5% due to improved efficiency. \n\nAerotech's CEO, Michael Patel, has assured Rachel that the new design will be a major success, and PrecisionCraft's investment will be secure. However, PrecisionCraft's financial controller, James Chen, is concerned about the risks, citing the recent bankruptcy of competitor, Nova Manufacturing, which had invested heavily in a similar retooling effort. \n\nThe machinery involved can be resold or redeployed if the investment does not pay off. The recent introduction of the \"Buy American\" act has led to increased demand for domestically produced components, which could benefit PrecisionCraft if they can meet the new specifications. \n\nAerotech's commitment to the new design is contingent on PrecisionCraft's ability to meet the new tolerances, and David Kim has made it clear that if PrecisionCraft cannot adapt, Aerotech will be forced to find another supplier. \n\nShould Rachel invest $1.2 million in retooling the production line to meet Aerotech's new specifications by December 15th?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": true,
+  "counterparty": true,
+  "recovery": true,
+  "precedent": false,
+  "shock": true,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

@@ -1,0 +1,16 @@
+{
+ "id": "L025",
+ "domain": "waste management",
+ "case_text": "GreenCycle, a waste management company, is considering a proposal to invest in a new recycling facility with its long-time partner, Smithson Industries. The facility would allow GreenCycle to increase its recycling capacity and improve the quality of its recyclables. The company's CEO, Rachel Lee, believes that the investment is necessary to stay competitive in the market and meet the growing demand for high-quality recyclables from Smithson Industries.\n\nThe estimated cost of the new facility is $1.2 million, which could be recovered through the sale of recyclables or redeployed to other projects if the partnership with Smithson Industries does not work out. GreenCycle has invested in similar facilities before, including a successful recycling plant in a nearby city.\n\nHowever, there are differing opinions within the company about the potential returns on investment. The company's financial analyst, David Kim, estimates that the new facility will generate an additional $250,000 in revenue per year, while the operations manager, Emily Patel, forecasts a more modest increase of $150,000 per year. David Kim believes that the higher estimate is more realistic, given the growing demand for recyclables and the efficiency of the new facility. Emily Patel, on the other hand, is more cautious, citing potential operational challenges and market fluctuations.\n\nThe success of the investment depends on Smithson Industries' continued commitment to purchasing recyclables from GreenCycle. The company has a long-standing relationship with Smithson Industries, and the partner has indicated its willingness to sign a multi-year contract for the purchase of recyclables from the new facility.\n\nIf the investment is made, the equipment and assets could be resold or redeployed to other projects if the partnership with Smithson Industries does not work out. GreenCycle has the option to recover its investment and minimize potential losses.\n\nShould GreenCycle invest $1.2 million in the new recycling facility with Smithson Industries?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": true,
+  "counterparty": true,
+  "recovery": true,
+  "precedent": true,
+  "shock": false,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

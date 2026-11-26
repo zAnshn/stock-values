@@ -1,0 +1,16 @@
+{
+ "id": "L024",
+ "domain": "textile production",
+ "case_text": "At TexWeave Inc., a medium-sized textile producer, the management team is considering a significant investment in new machinery to increase production capacity. The company's current production lines are operating at full capacity, and demand for their products is strong. The proposed investment is $1.2 million, which would be used to purchase a state-of-the-art weaving machine that would increase production capacity by 30%. The machine would be installed in the company's existing factory, and the necessary space and infrastructure are already available.\n\nAccording to the company's CFO, Rachel Lee, the new machine would generate an additional $600,000 in revenue per year, based on current market prices and demand. The machine has a useful life of 10 years, and the company's maintenance team estimates that annual maintenance costs would be around $50,000. If the machine is no longer needed or becomes obsolete, it could be resold for around $200,000.\n\nHowever, the company's production manager, Michael Patel, is concerned about the potential risks associated with the new machine. He points out that the machine uses a new, untested technology that may require significant adjustments to the company's production processes. He also notes that the company's existing workforce may need additional training to operate the new machine efficiently.\n\nThe company's CEO, Emily Chen, is considering two options: to proceed with the investment and purchase the new machine, or to delay the decision and conduct further research on the new technology and its potential impact on the company's operations. The $1.2 million investment could be recovered, resold, or redeployed if the project is not successful. Emily is discussing the options with her team, including Rachel and Michael, who hold different views on the best course of action.\n\nShould TexWeave Inc. proceed with the investment and purchase the new weaving machine, or should the company delay the decision and gather more information before making a choice?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": false,
+  "counterparty": false,
+  "recovery": true,
+  "precedent": false,
+  "shock": false,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

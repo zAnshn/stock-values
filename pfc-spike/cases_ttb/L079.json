@@ -1,0 +1,16 @@
+{
+ "id": "L079",
+ "domain": "grid-scale energy",
+ "case_text": "EnerCorp, a leading provider of grid-scale energy storage solutions, is considering a proposal to supply a large battery system to Pacific Utilities, a major electricity distributor in California. The proposal, valued at $15 million, requires EnerCorp to deliver the system by June 30th, in time for the summer peak demand period. EnerCorp's CEO, Rachel Lee, is keen to secure the deal, citing the company's successful delivery of a similar project to Arizona Public Service last year.\n\nHowever, EnerCorp's Chief Operating Officer, Michael Patel, has expressed concerns about the tight deadline, given the current production workload and the need to ensure quality control. He suggests that the company may need to outsource some components to meet the deadline, which could add to the costs. On the other hand, EnerCorp's Chief Financial Officer, Emily Chen, believes that the revenue from the project will help offset the costs of expanding the company's manufacturing capacity, which is essential for meeting the growing demand for energy storage solutions.\n\nThe proposal has taken on added urgency in light of a recent announcement by the California Public Utilities Commission to increase the state's energy storage targets by 50% by 2025. This move is expected to drive up demand for grid-scale energy storage solutions, and EnerCorp is well-positioned to capitalize on this trend. Pacific Utilities' procurement manager, David Kim, has indicated that his company is looking to partner with a reliable supplier who can deliver high-quality products on time.\n\nEnerCorp has a long-standing relationship with Pacific Utilities, having supplied smaller-scale energy storage systems to the company in the past. Given the company's experience and capabilities, Rachel Lee is confident that they can deliver the project successfully. The decision to accept or reject the proposal must be made by May 15th, to allow sufficient time for production and delivery.\n\nShould EnerCorp accept Pacific Utilities' proposal to supply the large battery system by June 30th?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": false,
+  "counterparty": true,
+  "recovery": false,
+  "precedent": true,
+  "shock": true,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

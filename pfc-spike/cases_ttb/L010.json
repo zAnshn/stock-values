@@ -1,0 +1,16 @@
+{
+ "id": "L010",
+ "domain": "civil construction",
+ "case_text": "Bridgestone Construction has been considering a proposal to build a new highway interchange in a rapidly growing suburban area. The company has a strong track record in civil construction, having completed a similar project five years ago for the local government. That project, which involved building a highway overpass, was completed on time and within budget, and it has been operating smoothly since its completion.\n\nThe new proposal involves building a complex interchange with multiple ramps and bridges, and it is expected to cost around $15 million to complete. The company's estimates suggest that the project will require around 20,000 cubic meters of concrete and 500 tons of steel. Bridgestone Construction's team, led by project manager, Rachel Lee, has been working on the proposal for several months and is confident that they can deliver the project successfully.\n\nHowever, some members of the team have expressed concerns about the project's viability. The company's financial controller, Michael Patel, has pointed out that the project's budget is tight and that any unexpected delays or cost overruns could have significant financial implications. On the other hand, the company's operations director, David Kim, is strongly in favor of the project, citing the potential long-term benefits for the company and the local community.\n\nBridgestone Construction's CEO, Emily Chen, has been reviewing the proposal and has sought input from various stakeholders. She has spoken to Rachel Lee, Michael Patel, and David Kim, and has also reviewed the company's financial reports and industry trends. The company has a strong balance sheet, with around $50 million in cash reserves, and a proven ability to manage complex construction projects.\n\nEmily Chen is now considering whether to proceed with the proposal. The project's costs are significant, but the potential benefits are also substantial. She must weigh the potential risks and rewards and make a decision that is in the best interests of the company. Should Bridgestone Construction proceed with the proposal to build the new highway interchange?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": false,
+  "counterparty": false,
+  "recovery": false,
+  "precedent": true,
+  "shock": false,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

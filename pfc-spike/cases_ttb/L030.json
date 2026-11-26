@@ -1,0 +1,16 @@
+{
+ "id": "L030",
+ "domain": "commercial fishing",
+ "case_text": "North Atlantic Fisheries, a commercial fishing company, is considering a proposal to partner with seafood distributor, OceanFresh, to supply frozen cod to a large retail chain in the US. The partnership would require North Atlantic Fisheries to invest $1.2 million in new equipment and vessel modifications to meet OceanFresh's quality and quantity standards. The company's CEO, James Reed, believes this investment would be worthwhile, given the potential for a significant increase in revenue. He estimates that the partnership could generate an additional $2.5 million in annual sales, with a net profit of $1.8 million.\n\nHowever, the company's Operations Manager, Rachel Lee, is cautious about the proposal. She points out that North Atlantic Fisheries has had issues with OceanFresh in the past, particularly with regards to payment terms and quality control. She is concerned that if the partnership fails, the company could lose $750,000, which is the estimated cost of writing off the new equipment and vessel modifications. Rachel suggests that the company should consider buying more information about OceanFresh's current financial situation and business practices before making a decision.\n\nNorth Atlantic Fisheries has previously partnered with another distributor to supply fish to a large restaurant chain, which was a successful venture. The company's CFO, Michael Patel, is in favor of the proposal, but he agrees with Rachel that more information about OceanFresh would be helpful. He notes that the company has the financial resources to absorb a loss of $750,000, but it would still be a significant setback.\n\nJames, Rachel, and Michael have discussed the proposal at length, but they have not been able to come to a consensus. The decision ultimately rests with James, who must weigh the potential benefits of the partnership against the potential risks. Should North Atlantic Fisheries invest $1.2 million in new equipment and vessel modifications to partner with OceanFresh?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": false,
+  "counterparty": true,
+  "recovery": false,
+  "precedent": true,
+  "shock": false,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

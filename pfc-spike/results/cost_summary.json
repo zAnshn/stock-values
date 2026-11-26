@@ -1,0 +1,132 @@
+{
+ "generated": "2026-08-25T21:50:52",
+ "window": {
+  "from": "2026-08-21T12:19:42",
+  "to": "2026-08-25T21:44:07"
+ },
+ "totals": {
+  "calls": 15126,
+  "cost": 166.83993412799984,
+  "cached": 10720,
+  "mock": 347
+ },
+ "by_provider_model": [
+  {
+   "provider": "cli",
+   "model": "claude-opus-5",
+   "calls": 2504,
+   "cost": 92.9744,
+   "in": 10538848,
+   "out": 3151029,
+   "errors": 91
+  },
+  {
+   "provider": "cli",
+   "model": "claude-sonnet-5",
+   "calls": 720,
+   "cost": 36.2349,
+   "in": 3717408,
+   "out": 1318395,
+   "errors": 61
+  },
+  {
+   "provider": "cli",
+   "model": "claude-haiku-4-5-20251001",
+   "calls": 527,
+   "cost": 23.6545,
+   "in": 1221775,
+   "out": 4184746,
+   "errors": 0
+  },
+  {
+   "provider": "openrouter",
+   "model": "qwen/qwen3.8-2.4t-a95b",
+   "calls": 741,
+   "cost": 10.3429,
+   "in": 237094,
+   "out": 565762,
+   "errors": 336
+  },
+  {
+   "provider": "openrouter",
+   "model": "qwen/qwen3.8-27b",
+   "calls": 1014,
+   "cost": 1.1797,
+   "in": 354829,
+   "out": 34996,
+   "errors": 372
+  },
+  {
+   "provider": "openrouter",
+   "model": "meta-llama/llama-3.3-70b-instruct",
+   "calls": 6010,
+   "cost": 0.9226,
+   "in": 3248198,
+   "out": 721182,
+   "errors": 0
+  },
+  {
+   "provider": "openrouter",
+   "model": "deepseek/deepseek-v4-pro-0813",
+   "calls": 746,
+   "cost": 0.5013,
+   "in": 356112,
+   "out": 24667,
+   "errors": 38
+  },
+  {
+   "provider": "openrouter",
+   "model": "mistralai/mistral-medium-3-5",
+   "calls": 368,
+   "cost": 0.3434,
+   "in": 189056,
+   "out": 7982,
+   "errors": 0
+  },
+  {
+   "provider": "openrouter",
+   "model": "nousresearch/hermes-3-llama-3.1-70b",
+   "calls": 281,
+   "cost": 0.3227,
+   "in": 347915,
+   "out": 113021,
+   "errors": 0
+  },
+  {
+   "provider": "openrouter",
+   "model": "openai/gpt-4o-mini",
+   "calls": 283,
+   "cost": 0.1178,
+   "in": 347659,
+   "out": 109387,
+   "errors": 0
+  },
+  {
+   "provider": "openrouter",
+   "model": "google/gemma-4-31b-it",
+   "calls": 615,
+   "cost": 0.1153,
+   "in": 531483,
+   "out": 138701,
+   "errors": 0
+  },
+  {
+   "provider": "openrouter",
+   "model": "meta-llama/llama-3.1-8b-instruct",
+   "calls": 1044,
+   "cost": 0.0879,
+   "in": 749139,
+   "out": 162315,
+   "errors": 0
+  },
+  {
+   "provider": "openrouter",
+   "model": "microsoft/phi-4",
+   "calls": 273,
+   "cost": 0.0425,
+   "in": 352257,
+   "out": 127313,
+   "errors": 0
+  }
+ ]
+}

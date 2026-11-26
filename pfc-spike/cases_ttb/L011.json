@@ -1,0 +1,16 @@
+{
+ "id": "L011",
+ "domain": "vocational education",
+ "case_text": "At the Central Valley Institute of Technology, a vocational education provider, the management team is considering whether to launch a new program in renewable energy technology. The program would require an investment of $750,000 in equipment and instructor training, and is expected to generate $1.2 million in revenue in the first year. The institute has successfully launched similar programs in the past, such as the automotive technology program, which has been running for five years and has consistently met its enrollment targets.\n\nThe new program is expected to attract 50 students in the first year, and the institute has already received expressions of interest from 30 potential students. However, there is a risk that the program may not attract enough students to be viable, and if it fails to meet its enrollment target, the institute will lose $200,000. The program director, Rachel Lee, is strongly in favor of launching the program, citing the growing demand for renewable energy technicians and the potential for long-term growth. On the other hand, the financial controller, Michael Patel, is more cautious, and is concerned about the upfront investment and the risk of not meeting the enrollment target.\n\nThe institute's CEO, Emily Chen, needs to make a decision by December 15th, as the program needs to be launched in February to coincide with the start of the new semester. Emily has asked Rachel and Michael to provide their recommendations, and they have presented their cases. Rachel argues that the potential benefits of the program outweigh the risks, and that the institute has a strong track record of launching successful programs. Michael, on the other hand, recommends a more conservative approach, and suggests that the institute should wait until there is more demand for the program before investing in it.\n\nThe institute has a reputation for providing high-quality vocational education, and Emily is keen to maintain this reputation. She is also aware that the institute has a responsibility to provide programs that meet the needs of the local community. As she weighs up the options, she needs to consider the potential risks and benefits of launching the new program. Should she approve the launch of the renewable energy technology program, or should she exercise caution and wait for more evidence of demand?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": false,
+  "counterparty": false,
+  "recovery": false,
+  "precedent": true,
+  "shock": false,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

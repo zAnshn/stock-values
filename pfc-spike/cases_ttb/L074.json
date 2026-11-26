@@ -1,0 +1,16 @@
+{
+ "id": "L074",
+ "domain": "hospital operations",
+ "case_text": "The management team at Oakwood Hospital is considering whether to invest in a new outpatient surgery center, which would allow them to increase their capacity and reduce wait times for patients. The hospital has done something comparable before, having successfully opened a new wing for inpatient care five years ago. However, the team is divided on the potential financial benefits of the new surgery center. \n\nDr. Rachel Lee, the hospital's Chief Medical Officer, estimates that the new center will generate an additional $1.2 million in revenue per year, based on her analysis of patient demand and market trends. On the other hand, David Patel, the hospital's Chief Financial Officer, forecasts that the center will only bring in an additional $800,000 per year, citing higher-than-expected construction costs and lower-than-expected reimbursement rates from insurance companies.\n\nBoth estimates assume that the hospital will be able to staff the new center with existing personnel, but Dr. Lee believes that they will be able to attract more patients and increase their market share, while David Patel is more cautious, noting that the hospital will be competing with other healthcare providers in the area. If the new center fails to generate sufficient revenue, the hospital stands to lose $500,000 per year in operating costs. \n\nDr. Lee and David Patel have discussed their estimates with the hospital's CEO, Emily Chen, who is now weighing the potential benefits and risks of the investment. The hospital's experience with the new inpatient wing suggests that they have the capability to successfully launch a new facility, but the disagreement between Dr. Lee and David Patel has highlighted the uncertainty surrounding the potential financial returns. \n\nShould Emily Chen approve the investment in the new outpatient surgery center, or should she look for alternative ways to increase capacity and reduce wait times?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": true,
+  "counterparty": false,
+  "recovery": false,
+  "precedent": true,
+  "shock": false,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

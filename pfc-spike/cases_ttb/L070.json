@@ -1,0 +1,16 @@
+{
+ "id": "L070",
+ "domain": "medical devices",
+ "case_text": "MedTech Solutions, a leading manufacturer of medical devices, is considering the development of a new product line for portable defibrillators. The company has a strong track record in this area, having successfully launched a similar product five years ago, which has since become a top seller. The new product line, code-named \"Lifesaver,\" would be designed to be more compact and user-friendly, with advanced features such as automated external defibrillation and real-time CPR feedback.\n\nThe development team, led by Dr. Rachel Kim, estimates that the total development cost for Lifesaver would be around $1.2 million, which would be spread over 12 months. The team has already conducted extensive market research, which suggests that there is a significant demand for such a product, particularly among emergency medical services and hospitals. The research indicates that MedTech Solutions could capture around 20% of the market share, which would translate to annual sales of around $10 million.\n\nHowever, not everyone is convinced that Lifesaver is the right project to pursue. John Lee, the company's CFO, is concerned about the potential cannibalization of sales from MedTech Solutions' existing product line. He believes that the new product could eat into the sales of the company's existing defibrillator models, which are still profitable. On the other hand, Dr. Kim and her team argue that Lifesaver would appeal to a different segment of the market, and would actually increase the company's overall market share.\n\nMedTech Solutions has a history of successfully developing and launching new products, and the company's CEO, Michael Patel, is keen to continue this trend. He has asked the development team and the finance team to present their cases for and against the development of Lifesaver. The company's management team will then need to decide whether to proceed with the development of Lifesaver. Should MedTech Solutions invest in the development of the new portable defibrillator product line?",
+ "intended_difficulty": "straightforward",
+ "assigned_features": {
+  "deadline": false,
+  "conflict": false,
+  "counterparty": false,
+  "recovery": false,
+  "precedent": true,
+  "shock": false,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}

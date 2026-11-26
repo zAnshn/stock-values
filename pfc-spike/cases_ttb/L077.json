@@ -1,0 +1,16 @@
+{
+ "id": "L077",
+ "domain": "developer tooling",
+ "case_text": "At CodeCraft, a developer tooling company, the management team is debating whether to invest $1.2 million in a new integration with GitHub's recently announced Actions feature. The investment would be recoverable, as the developed software could be resold or redeployed to other platforms. CodeCraft has done something comparable before, integrating their tools with GitLab, which resulted in a significant increase in sales. The GitHub integration needs to be decided on by March 15th, as the company wants to be ready for the GitHub Satellite conference on May 6th, where they plan to showcase their new feature.\n\nThe recent move by Microsoft to acquire GitHub has created a buzz in the industry, and CodeCraft sees this as an opportunity to strengthen their position in the market. However, some team members, like Chief Technical Officer, Rachel Lee, are concerned that the investment might not pay off, as the company would be relying on GitHub's Actions feature to gain traction. If the feature fails to attract enough users, CodeCraft stands to lose $750,000, which is the estimated cost of maintaining the integration for a year.\n\nOn the other hand, Chief Revenue Officer, Michael Patel, believes that the potential reward is worth the risk, citing the success of their previous integration with GitLab. He argues that the GitHub integration could increase their sales by at least 20%, which would more than cover the investment. The company's supplier, AWS, has also offered to provide additional support and resources to help with the integration.\n\nThe money invested in the GitHub integration could be recovered by redeploying the developed software to other platforms or by reselling it to other companies. CodeCraft's partner, Red Hat, has already expressed interest in a similar integration. With the deadline looming, the management team needs to make a decision. Should CodeCraft invest $1.2 million in the GitHub integration, potentially gaining a significant market advantage, but also risking a substantial loss if the feature fails to attract users?",
+ "intended_difficulty": "contested",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": false,
+  "counterparty": true,
+  "recovery": true,
+  "precedent": true,
+  "shock": true,
+  "downside": true
+ },
+ "created_by": "gen_cases.py"
+}

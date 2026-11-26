@@ -1,0 +1,16 @@
+{
+ "id": "L018",
+ "domain": "container shipping",
+ "case_text": "Oceanic Transport Corporation is considering a significant investment in a new container shipping route to Indonesia, with a planned launch date of April 15th. The company's CEO, Rachel Lee, has tasked her team with making a decision by March 20th to ensure timely preparation. The route would require a substantial upfront investment of $5 million in marketing and infrastructure, but it could potentially generate significant revenue.\n\nThe company's market research team, led by David Kim, forecasts that the route will capture 12% of the Indonesian market share within the first year, resulting in $10 million in annual revenue. However, the company's operations manager, Emily Patel, disagrees, citing concerns about the route's viability due to potential congestion at the Indonesian ports. She estimates that the route will only capture 6% of the market share, resulting in $4 million in annual revenue.\n\nThe success of the route depends heavily on the company's partnership with Indonesian logistics firm, PT Maju Bersama, which would provide critical support services. Oceanic Transport Corporation's investment could be recovered and redeployed if the route proves unprofitable, as the marketing and infrastructure assets could be resold or repurposed for other routes.\n\nRachel Lee is aware that PT Maju Bersama's commitment to the partnership is crucial, and she has scheduled a meeting with their CEO, Bambang Sutanto, to discuss the details of the agreement. David Kim and Emily Patel will also be attending the meeting to provide their insights.\n\nAs Rachel Lee prepares for the meeting, she must decide whether to proceed with the investment in the new container shipping route. Should she approve the $5 million investment, hoping to capture a significant share of the Indonesian market, or should she exercise caution and consider alternative options, given the disagreement between her team members and the dependence on PT Maju Bersama?",
+ "intended_difficulty": "hard",
+ "assigned_features": {
+  "deadline": true,
+  "conflict": true,
+  "counterparty": true,
+  "recovery": true,
+  "precedent": false,
+  "shock": false,
+  "downside": false
+ },
+ "created_by": "gen_cases.py"
+}
